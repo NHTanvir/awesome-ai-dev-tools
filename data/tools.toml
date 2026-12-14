@@ -1,0 +1,1585 @@
+# Source of truth for the list. README.md and tools.json are generated from this file.
+
+[[tool]]
+name = "Aider"
+url = "https://github.com/Aider-AI/aider"
+category = "coding-agents"
+blurb = "Terminal pair programmer that edits files in your git repository using an LLM."
+pick_when = "You want AI edits as clean git commits from the terminal."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "OpenHands"
+url = "https://github.com/OpenHands/OpenHands"
+category = "coding-agents"
+blurb = "Open platform for software engineering agents that work inside a sandbox."
+pick_when = "You want an agent that takes on whole tasks and runs code safely."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Cline"
+url = "https://github.com/cline/cline"
+category = "coding-agents"
+blurb = "Coding agent for VS Code that asks before it edits files or runs commands."
+pick_when = "You want an agent inside VS Code with a step-by-step approval flow."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Continue"
+url = "https://github.com/continuedev/continue"
+category = "coding-agents"
+blurb = "Open source assistant for VS Code and JetBrains that works with the model you choose."
+pick_when = "You want chat and autocomplete in your editor with your own models."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Goose"
+url = "https://github.com/aaif-goose/goose"
+category = "coding-agents"
+blurb = "Local, extensible agent that runs tasks on your machine and connects to tools over MCP."
+pick_when = "You want a local agent that can use many tools through MCP."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Codex CLI"
+url = "https://github.com/openai/codex"
+category = "coding-agents"
+blurb = "OpenAI's coding agent for the terminal."
+pick_when = "You use OpenAI models and want an agent in the terminal."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Gemini CLI"
+url = "https://github.com/google-gemini/gemini-cli"
+category = "coding-agents"
+blurb = "Google's open source terminal agent for Gemini models."
+pick_when = "You use Gemini models and want an agent in the terminal."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Claude Code"
+url = "https://github.com/anthropics/claude-code"
+category = "coding-agents"
+blurb = "Anthropic's terminal coding agent with subagents, hooks and MCP support."
+pick_when = "You use Claude models and want an agent that works in your repository."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "SWE-agent"
+url = "https://github.com/SWE-agent/SWE-agent"
+category = "coding-agents"
+blurb = "Research agent that fixes issues in GitHub repositories and is used on SWE-bench."
+pick_when = "You want to study or reproduce an issue-fixing agent."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Zed"
+url = "https://github.com/zed-industries/zed"
+category = "coding-agents"
+blurb = "Fast code editor with built-in AI assistant and agent features."
+pick_when = "You want a native, fast editor with AI built in."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Cursor"
+url = "https://cursor.com"
+category = "coding-agents"
+blurb = "AI-first code editor built on VS Code."
+pick_when = "You want a polished AI editor and accept a closed, paid product."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "GitHub Copilot"
+url = "https://docs.github.com/en/copilot"
+category = "coding-agents"
+blurb = "GitHub's AI assistant for completions, chat and agent tasks in popular editors."
+pick_when = "You already work on GitHub and want AI inside your editor and pull requests."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Crush"
+url = "https://github.com/charmbracelet/crush"
+category = "coding-agents"
+blurb = "Terminal coding agent with a polished interface that works with many model providers."
+pick_when = "You want a terminal agent with a nice interface and model choice."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Kilo Code"
+url = "https://github.com/Kilo-Org/kilocode"
+category = "coding-agents"
+blurb = "Open source coding agent for VS Code with multiple modes and model providers."
+pick_when = "You want a VS Code agent with an open source codebase."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "LangGraph"
+url = "https://github.com/langchain-ai/langgraph"
+category = "agent-frameworks"
+blurb = "Library for building stateful, multi-step agents as graphs."
+pick_when = "You need control over loops, branches and state in an agent."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "LangChain"
+url = "https://github.com/langchain-ai/langchain"
+category = "agent-frameworks"
+blurb = "Framework of components for building LLM applications and agents."
+pick_when = "You want a large set of integrations and building blocks."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "LlamaIndex"
+url = "https://github.com/run-llama/llama_index"
+category = "agent-frameworks"
+blurb = "Framework for connecting models to your data with indexing and retrieval."
+pick_when = "You are building retrieval over your own documents."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "CrewAI"
+url = "https://github.com/crewAIInc/crewAI"
+category = "agent-frameworks"
+blurb = "Framework for teams of role-based agents that work together."
+pick_when = "You want to model a task as several cooperating agents."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "OpenAI Agents SDK"
+url = "https://github.com/openai/openai-agents-python"
+category = "agent-frameworks"
+blurb = "Lightweight Python SDK for agents with tools, handoffs and guardrails."
+pick_when = "You build agents around OpenAI models and want a small SDK."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "smolagents"
+url = "https://github.com/huggingface/smolagents"
+category = "agent-frameworks"
+blurb = "Small library from Hugging Face for agents that write and run code."
+pick_when = "You want a minimal agent library you can read in an afternoon."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Pydantic AI"
+url = "https://github.com/pydantic/pydantic-ai"
+category = "agent-frameworks"
+blurb = "Python agent framework built around typed inputs and outputs."
+pick_when = "You want type-checked agents in a Pydantic-style codebase."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Mastra"
+url = "https://github.com/mastra-ai/mastra"
+category = "agent-frameworks"
+blurb = "TypeScript framework for agents, workflows and retrieval."
+pick_when = "You build AI features in TypeScript and want one framework."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Agno"
+url = "https://github.com/agno-agi/agno"
+category = "agent-frameworks"
+blurb = "Python framework for agents with memory, knowledge and tools."
+pick_when = "You want a batteries-included Python agent framework."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Semantic Kernel"
+url = "https://github.com/microsoft/semantic-kernel"
+category = "agent-frameworks"
+blurb = "Microsoft's SDK for adding AI to C#, Python and Java applications."
+pick_when = "You build in .NET or Java and want an official SDK."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Haystack"
+url = "https://github.com/deepset-ai/haystack"
+category = "agent-frameworks"
+blurb = "Framework for building search and question answering pipelines."
+pick_when = "You build retrieval and search pipelines with clear components."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "DSPy"
+url = "https://github.com/stanfordnlp/dspy"
+category = "agent-frameworks"
+blurb = "Framework for programming models with modules and optimising their prompts."
+pick_when = "You want to optimise prompts against a metric instead of editing by hand."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Vercel AI SDK"
+url = "https://github.com/vercel/ai"
+category = "agent-frameworks"
+blurb = "TypeScript toolkit for streaming chat, tool calls and structured output."
+pick_when = "You build AI features in a TypeScript web app."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Google ADK"
+url = "https://github.com/google/adk-python"
+category = "agent-frameworks"
+blurb = "Google's Python toolkit for building and evaluating agents."
+pick_when = "You want a code-first agent toolkit with built-in evaluation."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Strands Agents"
+url = "https://github.com/strands-agents/harness-sdk"
+category = "agent-frameworks"
+blurb = "Python SDK for building agents with a model-driven loop and tools."
+pick_when = "You want a simple agent loop that works with several providers."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Claude Agent SDK"
+url = "https://github.com/anthropics/claude-agent-sdk-python"
+category = "agent-frameworks"
+blurb = "Python SDK for building agents on the same engine as Claude Code."
+pick_when = "You want to build on Claude Code's agent loop in your own program."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Instructor"
+url = "https://github.com/567-labs/instructor"
+category = "agent-frameworks"
+blurb = "Library for getting validated structured output from language models."
+pick_when = "You want typed, validated JSON from a model with retries."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Outlines"
+url = "https://github.com/dottxt-ai/outlines"
+category = "agent-frameworks"
+blurb = "Library that constrains model output to a schema or grammar."
+pick_when = "You need output that always matches a format."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "BAML"
+url = "https://github.com/BoundaryML/baml"
+category = "agent-frameworks"
+blurb = "Language for defining prompts as typed functions with generated clients."
+pick_when = "You want prompts as typed functions in several languages."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Guidance"
+url = "https://github.com/guidance-ai/guidance"
+category = "agent-frameworks"
+blurb = "Library for controlling model output with templates and constraints."
+pick_when = "You want to interleave generation with code and constraints."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Letta"
+url = "https://github.com/letta-ai/letta"
+category = "agent-frameworks"
+blurb = "Platform for agents with long-term, self-editing memory."
+pick_when = "You want agents that keep and manage memory across sessions."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MCP Servers"
+url = "https://github.com/modelcontextprotocol/servers"
+category = "mcp"
+blurb = "Reference collection of Model Context Protocol servers."
+pick_when = "You want working examples of MCP servers to learn from or run."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MCP Python SDK"
+url = "https://github.com/modelcontextprotocol/python-sdk"
+category = "mcp"
+blurb = "Official Python SDK for building MCP servers and clients."
+pick_when = "You build MCP servers or clients in Python."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MCP TypeScript SDK"
+url = "https://github.com/modelcontextprotocol/typescript-sdk"
+category = "mcp"
+blurb = "Official TypeScript SDK for building MCP servers and clients."
+pick_when = "You build MCP servers or clients in TypeScript."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MCP Go SDK"
+url = "https://github.com/modelcontextprotocol/go-sdk"
+category = "mcp"
+blurb = "Official Go SDK for the Model Context Protocol."
+pick_when = "You build MCP servers or clients in Go."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MCP Rust SDK"
+url = "https://github.com/modelcontextprotocol/rust-sdk"
+category = "mcp"
+blurb = "Official Rust SDK for the Model Context Protocol."
+pick_when = "You build MCP servers or clients in Rust."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MCP Java SDK"
+url = "https://github.com/modelcontextprotocol/java-sdk"
+category = "mcp"
+blurb = "Official Java SDK for the Model Context Protocol."
+pick_when = "You build MCP servers or clients on the JVM."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MCP Inspector"
+url = "https://github.com/modelcontextprotocol/inspector"
+category = "mcp"
+blurb = "Visual tool for testing and debugging MCP servers."
+pick_when = "You are developing an MCP server and want to try its tools."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "FastMCP"
+url = "https://github.com/PrefectHQ/fastmcp"
+category = "mcp"
+blurb = "High-level Python framework for building MCP servers quickly."
+pick_when = "You want the shortest path to a Python MCP server."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Playwright MCP"
+url = "https://github.com/microsoft/playwright-mcp"
+category = "mcp"
+blurb = "MCP server that lets a model control a browser through Playwright."
+pick_when = "You want an agent to browse and test web pages."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "GitHub MCP Server"
+url = "https://github.com/github/github-mcp-server"
+category = "mcp"
+blurb = "GitHub's official MCP server for repositories, issues and pull requests."
+pick_when = "You want an agent to work with GitHub through MCP."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Context7"
+url = "https://github.com/upstash/context7"
+category = "mcp"
+blurb = "MCP server that gives agents up-to-date library documentation."
+pick_when = "You want agents to read current docs instead of relying on memory."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Docker MCP Gateway"
+url = "https://github.com/docker/mcp-gateway"
+category = "mcp"
+blurb = "Docker's gateway for running and managing MCP servers in containers."
+pick_when = "You want MCP servers isolated in containers."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MCP Registry"
+url = "https://github.com/modelcontextprotocol/registry"
+category = "mcp"
+blurb = "Community registry service for discovering MCP servers."
+pick_when = "You want to publish or find MCP servers."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "LiteLLM"
+url = "https://github.com/BerriAI/litellm"
+category = "llm-gateways"
+blurb = "Proxy and Python SDK that calls many model providers through one OpenAI-style API."
+pick_when = "You want one interface, keys and budgets across providers."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Portkey Gateway"
+url = "https://github.com/Portkey-AI/gateway"
+category = "llm-gateways"
+blurb = "Open source AI gateway with routing, fallbacks and guardrails."
+pick_when = "You want routing and fallbacks across providers."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "OpenRouter"
+url = "https://openrouter.ai"
+category = "llm-gateways"
+blurb = "Hosted API that gives access to many models with one key."
+pick_when = "You want to try many models quickly without separate accounts."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Bifrost"
+url = "https://github.com/maximhq/bifrost"
+category = "llm-gateways"
+blurb = "Fast gateway written in Go that unifies access to many model providers."
+pick_when = "You want a low-overhead gateway you run yourself."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "LLM"
+url = "https://github.com/simonw/llm"
+category = "llm-gateways"
+blurb = "Command line tool and Python library for talking to many language models."
+pick_when = "You want to script models from the shell with plugins."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Cloudflare AI Gateway"
+url = "https://developers.cloudflare.com/ai-gateway/"
+category = "llm-gateways"
+blurb = "Hosted gateway that adds caching, rate limits and analytics to model calls."
+pick_when = "You already use Cloudflare and want caching and analytics."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Ollama"
+url = "https://github.com/ollama/ollama"
+category = "local-inference"
+blurb = "Runs open models locally behind an OpenAI-compatible API."
+pick_when = "You want local models with one command."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "llama.cpp"
+url = "https://github.com/ggml-org/llama.cpp"
+category = "local-inference"
+blurb = "C and C++ engine for running quantised models on CPUs and GPUs."
+pick_when = "You want maximum control and wide hardware support."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "vLLM"
+url = "https://github.com/vllm-project/vllm"
+category = "local-inference"
+blurb = "High-throughput serving engine for large language models."
+pick_when = "You serve models to many users on GPUs."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "LM Studio"
+url = "https://lmstudio.ai"
+category = "local-inference"
+blurb = "Desktop app for downloading and running open models locally."
+pick_when = "You want a friendly desktop app and accept closed source."
+pricing = "free"
+open_source = false
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "SGLang"
+url = "https://github.com/sgl-project/sglang"
+category = "local-inference"
+blurb = "Fast serving framework for large language and multimodal models."
+pick_when = "You need high-performance serving with structured generation."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "llamafile"
+url = "https://github.com/mozilla-ai/llamafile"
+category = "local-inference"
+blurb = "Packages a model and runtime into one executable file."
+pick_when = "You want to share a model that runs with a single download."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MLX"
+url = "https://github.com/ml-explore/mlx"
+category = "local-inference"
+blurb = "Array framework for machine learning on Apple silicon."
+pick_when = "You run and tune models on a Mac."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "LocalAI"
+url = "https://github.com/mudler/LocalAI"
+category = "local-inference"
+blurb = "Self-hosted, OpenAI-compatible API for text, image and audio models."
+pick_when = "You want a drop-in local replacement for hosted APIs."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Jan"
+url = "https://github.com/janhq/jan"
+category = "local-inference"
+blurb = "Open source desktop app that runs models locally."
+pick_when = "You want an open source desktop chat app for local models."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "GPT4All"
+url = "https://github.com/nomic-ai/gpt4all"
+category = "local-inference"
+blurb = "Desktop app for running models locally on everyday hardware."
+pick_when = "You want local chat without a GPU."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "TensorRT-LLM"
+url = "https://github.com/NVIDIA/TensorRT-LLM"
+category = "local-inference"
+blurb = "NVIDIA's library for fast model inference on its GPUs."
+pick_when = "You deploy on NVIDIA GPUs and need top speed."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "exo"
+url = "https://github.com/exo-explore/exo"
+category = "local-inference"
+blurb = "Runs large models across several everyday devices."
+pick_when = "You want to split one model across the machines you own."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "KoboldCpp"
+url = "https://github.com/LostRuins/koboldcpp"
+category = "local-inference"
+blurb = "Single-file llama.cpp distribution with a web interface."
+pick_when = "You want a simple local runner with a built-in interface."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Open WebUI"
+url = "https://github.com/open-webui/open-webui"
+category = "local-inference"
+blurb = "Self-hosted web interface for Ollama and OpenAI-compatible servers."
+pick_when = "You want a shared chat interface for local models."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "mistral.rs"
+url = "https://github.com/EricLBuehler/mistral.rs"
+category = "local-inference"
+blurb = "Fast inference engine written in Rust with an OpenAI-compatible server."
+pick_when = "You want a Rust-based engine for local serving."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Chroma"
+url = "https://github.com/chroma-core/chroma"
+category = "rag-and-data"
+blurb = "Open source vector database that is easy to embed in an application."
+pick_when = "You want a simple vector store for a prototype."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Qdrant"
+url = "https://github.com/qdrant/qdrant"
+category = "rag-and-data"
+blurb = "Vector search engine with filtering, written in Rust."
+pick_when = "You need fast vector search with metadata filters."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Milvus"
+url = "https://github.com/milvus-io/milvus"
+category = "rag-and-data"
+blurb = "Distributed vector database for large-scale similarity search."
+pick_when = "You expect billions of vectors and need a cluster."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Weaviate"
+url = "https://github.com/weaviate/weaviate"
+category = "rag-and-data"
+blurb = "Vector database with hybrid search and built-in modules."
+pick_when = "You want hybrid keyword and vector search in one system."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "pgvector"
+url = "https://github.com/pgvector/pgvector"
+category = "rag-and-data"
+blurb = "Vector similarity search inside PostgreSQL."
+pick_when = "You already use Postgres and want vectors next to your data."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "LanceDB"
+url = "https://github.com/lancedb/lancedb"
+category = "rag-and-data"
+blurb = "Embedded vector database built on the Lance data format."
+pick_when = "You want an embedded store that works on local files."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "FAISS"
+url = "https://github.com/facebookresearch/faiss"
+category = "rag-and-data"
+blurb = "Library for efficient similarity search over dense vectors."
+pick_when = "You want a fast in-process index without a server."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "RAGFlow"
+url = "https://github.com/infiniflow/ragflow"
+category = "rag-and-data"
+blurb = "Open source retrieval engine with deep document understanding."
+pick_when = "You want a ready retrieval system for complex documents."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Docling"
+url = "https://github.com/docling-project/docling"
+category = "rag-and-data"
+blurb = "Converts PDFs and other documents into structured text for retrieval."
+pick_when = "You need accurate parsing of PDFs with tables and layout."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Unstructured"
+url = "https://github.com/Unstructured-IO/unstructured"
+category = "rag-and-data"
+blurb = "Library for turning many document types into clean text elements."
+pick_when = "You ingest many file formats for retrieval."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MarkItDown"
+url = "https://github.com/microsoft/markitdown"
+category = "rag-and-data"
+blurb = "Converts office files, PDFs and more into Markdown."
+pick_when = "You want documents as Markdown for a model."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Marker"
+url = "https://github.com/datalab-to/marker"
+category = "rag-and-data"
+blurb = "Converts PDFs and images to Markdown or JSON with good layout handling."
+pick_when = "You want high-quality PDF to Markdown conversion."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "sentence-transformers"
+url = "https://github.com/huggingface/sentence-transformers"
+category = "rag-and-data"
+blurb = "Python library for text embeddings and semantic search."
+pick_when = "You want to create embeddings with open models."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "txtai"
+url = "https://github.com/neuml/txtai"
+category = "rag-and-data"
+blurb = "All-in-one embeddings database for search and language model workflows."
+pick_when = "You want search, embeddings and pipelines in one library."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "LightRAG"
+url = "https://github.com/HKUDS/LightRAG"
+category = "rag-and-data"
+blurb = "Graph-based retrieval-augmented generation that is simple and fast."
+pick_when = "You want retrieval that uses a knowledge graph."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Firecrawl"
+url = "https://github.com/firecrawl/firecrawl"
+category = "rag-and-data"
+blurb = "Turns websites into clean Markdown and structured data for models."
+pick_when = "You need to crawl sites to feed a model."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Crawl4AI"
+url = "https://github.com/unclecode/crawl4ai"
+category = "rag-and-data"
+blurb = "Open source web crawler that outputs Markdown for language models."
+pick_when = "You want a self-hosted crawler for retrieval data."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Mem0"
+url = "https://github.com/mem0ai/mem0"
+category = "rag-and-data"
+blurb = "Memory layer that lets agents remember users across sessions."
+pick_when = "You want agents to keep user preferences and facts."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Promptfoo"
+url = "https://github.com/promptfoo/promptfoo"
+category = "evals-and-red-teaming"
+blurb = "Tool for testing prompts and models and red teaming applications from the command line."
+pick_when = "You want repeatable prompt tests that run in CI."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "DeepEval"
+url = "https://github.com/confident-ai/deepeval"
+category = "evals-and-red-teaming"
+blurb = "Python framework for unit testing language model applications."
+pick_when = "You want pytest-style tests for LLM outputs."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Ragas"
+url = "https://github.com/vibrantlabsai/ragas"
+category = "evals-and-red-teaming"
+blurb = "Metrics and tooling for evaluating retrieval-augmented generation."
+pick_when = "You need to score a RAG pipeline."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "lm-evaluation-harness"
+url = "https://github.com/EleutherAI/lm-evaluation-harness"
+category = "evals-and-red-teaming"
+blurb = "Standard framework for running language models on many benchmarks."
+pick_when = "You want to compare models on established benchmarks."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "OpenAI Evals"
+url = "https://github.com/openai/evals"
+category = "evals-and-red-teaming"
+blurb = "Framework and registry for evaluating language models."
+pick_when = "You want a ready set of eval patterns to adapt."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Inspect AI"
+url = "https://github.com/UKGovernmentBEIS/inspect_ai"
+category = "evals-and-red-teaming"
+blurb = "Framework from the UK AI Security Institute for evaluating models and agents."
+pick_when = "You want a well-structured eval framework with agent support."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "autoevals"
+url = "https://github.com/braintrustdata/autoevals"
+category = "evals-and-red-teaming"
+blurb = "Library of ready-made scorers for model outputs."
+pick_when = "You want quick scorers for factuality, similarity and more."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Giskard"
+url = "https://github.com/Giskard-AI/giskard-oss"
+category = "evals-and-red-teaming"
+blurb = "Open source library for testing and scanning models and LLM agents."
+pick_when = "You want automated scans for hallucination and bias."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "garak"
+url = "https://github.com/NVIDIA/garak"
+category = "evals-and-red-teaming"
+blurb = "Scanner that probes language models for vulnerabilities."
+pick_when = "You want to scan a model for weaknesses before release."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "TruLens"
+url = "https://github.com/truera/trulens"
+category = "evals-and-red-teaming"
+blurb = "Library for evaluating and tracking LLM application experiments."
+pick_when = "You want feedback functions to compare app versions."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "lighteval"
+url = "https://github.com/huggingface/lighteval"
+category = "evals-and-red-teaming"
+blurb = "Hugging Face's toolkit for evaluating language models."
+pick_when = "You want a fast, flexible evaluation toolkit."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "SWE-bench"
+url = "https://github.com/SWE-bench/SWE-bench"
+category = "evals-and-red-teaming"
+blurb = "Benchmark of real GitHub issues for testing coding agents."
+pick_when = "You want to measure how well an agent fixes real issues."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Langfuse"
+url = "https://github.com/langfuse/langfuse"
+category = "observability"
+blurb = "Open source platform for tracing, prompts and evaluation of LLM apps."
+pick_when = "You want tracing and prompt management you can self-host."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Arize Phoenix"
+url = "https://github.com/Arize-ai/phoenix"
+category = "observability"
+blurb = "Open source tool for tracing and evaluating LLM applications."
+pick_when = "You want local tracing and evaluation while developing."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "OpenLLMetry"
+url = "https://github.com/traceloop/openllmetry"
+category = "observability"
+blurb = "OpenTelemetry-based instrumentation for LLM applications."
+pick_when = "You want LLM traces in your existing OpenTelemetry stack."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Helicone"
+url = "https://github.com/Helicone/helicone"
+category = "observability"
+blurb = "Open source platform for logging and monitoring LLM requests."
+pick_when = "You want request logging with a proxy and a dashboard."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Opik"
+url = "https://github.com/comet-ml/opik"
+category = "observability"
+blurb = "Open source platform for tracing and evaluating LLM applications."
+pick_when = "You want tracing and evals from the Comet team."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MLflow"
+url = "https://github.com/mlflow/mlflow"
+category = "observability"
+blurb = "Platform for experiment tracking, model registry and LLM tracing."
+pick_when = "You already use MLflow and want LLM tracing in it."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Weave"
+url = "https://github.com/wandb/weave"
+category = "observability"
+blurb = "Weights and Biases toolkit for tracing and evaluating LLM applications."
+pick_when = "You use Weights and Biases and want LLM traces there."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Logfire"
+url = "https://github.com/pydantic/logfire"
+category = "observability"
+blurb = "Pydantic's observability platform with OpenTelemetry and LLM tracing."
+pick_when = "You want one tool for app and LLM traces in Python."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "OpenLIT"
+url = "https://github.com/openlit/openlit"
+category = "observability"
+blurb = "OpenTelemetry-native monitoring for LLMs, vector databases and GPUs."
+pick_when = "You want monitoring that includes GPU and vector database metrics."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "AgentOps"
+url = "https://github.com/AgentOps-AI/agentops"
+category = "observability"
+blurb = "Observability for agents with session replay and cost tracking."
+pick_when = "You want to replay agent sessions and track cost."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "LangSmith"
+url = "https://smith.langchain.com"
+category = "observability"
+blurb = "LangChain's hosted platform for tracing, evals and prompt management."
+pick_when = "You use LangChain or LangGraph and accept a hosted service."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Guardrails AI"
+url = "https://github.com/guardrails-ai/guardrails"
+category = "guardrails-and-privacy"
+blurb = "Framework for validating and correcting model inputs and outputs."
+pick_when = "You want validators on model output with automatic retries."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "NeMo Guardrails"
+url = "https://github.com/NVIDIA-NeMo/Guardrails"
+category = "guardrails-and-privacy"
+blurb = "NVIDIA toolkit for adding programmable rules to conversational systems."
+pick_when = "You want to constrain what a chat application may discuss."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Presidio"
+url = "https://github.com/data-privacy-stack/presidio"
+category = "guardrails-and-privacy"
+blurb = "Detects and anonymises personal data in text and images."
+pick_when = "You must find and mask personal data before it leaves your system."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "PurpleLlama"
+url = "https://github.com/meta-llama/PurpleLlama"
+category = "guardrails-and-privacy"
+blurb = "Meta's collection of trust and safety tools and benchmarks for LLMs."
+pick_when = "You want safety classifiers and security benchmarks for open models."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Gitleaks"
+url = "https://github.com/gitleaks/gitleaks"
+category = "guardrails-and-privacy"
+blurb = "Scans repositories for hard-coded secrets."
+pick_when = "You want to stop secrets from reaching your repository."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "TruffleHog"
+url = "https://github.com/trufflesecurity/trufflehog"
+category = "guardrails-and-privacy"
+blurb = "Finds and verifies leaked credentials across code and other sources."
+pick_when = "You want leaked keys found and checked for validity."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Semgrep"
+url = "https://github.com/semgrep/semgrep"
+category = "guardrails-and-privacy"
+blurb = "Fast static analysis with rules you can write yourself."
+pick_when = "You want to check AI-written code with custom rules."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Invariant"
+url = "https://github.com/invariantlabs-ai/invariant"
+category = "guardrails-and-privacy"
+blurb = "Rule-based guardrails and analysis for agent traces and tool use."
+pick_when = "You want to enforce rules on what an agent may do."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Unsloth"
+url = "https://github.com/unslothai/unsloth"
+category = "fine-tuning"
+blurb = "Fine-tune open models faster and with less memory."
+pick_when = "You fine-tune on a single GPU and want speed."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Axolotl"
+url = "https://github.com/axolotl-ai-cloud/axolotl"
+category = "fine-tuning"
+blurb = "Config-driven tool for fine-tuning many open models."
+pick_when = "You want repeatable fine-tuning runs from a YAML file."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "LLaMA-Factory"
+url = "https://github.com/hiyouga/LlamaFactory"
+category = "fine-tuning"
+blurb = "Unified toolkit and web interface for fine-tuning many models."
+pick_when = "You want a UI and a broad list of supported methods."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "TRL"
+url = "https://github.com/huggingface/trl"
+category = "fine-tuning"
+blurb = "Hugging Face library for supervised tuning and reinforcement learning of models."
+pick_when = "You want preference tuning and RL methods on Hugging Face models."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "PEFT"
+url = "https://github.com/huggingface/peft"
+category = "fine-tuning"
+blurb = "Parameter-efficient fine-tuning methods such as LoRA."
+pick_when = "You want to adapt a large model with few trainable parameters."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "torchtune"
+url = "https://github.com/meta-pytorch/torchtune"
+category = "fine-tuning"
+blurb = "PyTorch-native library for fine-tuning language models."
+pick_when = "You want clear PyTorch code for tuning recipes."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Transformers"
+url = "https://github.com/huggingface/transformers"
+category = "fine-tuning"
+blurb = "The standard library of open model architectures and training tools."
+pick_when = "You want the common base for working with open models."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "DeepSpeed"
+url = "https://github.com/deepspeedai/DeepSpeed"
+category = "fine-tuning"
+blurb = "Library for training and serving very large models efficiently."
+pick_when = "You train across many GPUs and need memory savings."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "MLX LM"
+url = "https://github.com/ml-explore/mlx-lm"
+category = "fine-tuning"
+blurb = "Run and fine-tune language models on Apple silicon with MLX."
+pick_when = "You tune models on a Mac."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "verl"
+url = "https://github.com/verl-project/verl"
+category = "fine-tuning"
+blurb = "Reinforcement learning library for training large language models."
+pick_when = "You train models with reinforcement learning at scale."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "n8n"
+url = "https://github.com/n8n-io/n8n"
+category = "workflows"
+blurb = "Workflow automation with a visual editor and AI nodes."
+pick_when = "You want visual automations that you can self-host."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Dify"
+url = "https://github.com/langgenius/dify"
+category = "workflows"
+blurb = "Platform for building and running LLM apps and agents with a visual editor."
+pick_when = "You want a ready app builder with a UI and an API."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Langflow"
+url = "https://github.com/langflow-ai/langflow"
+category = "workflows"
+blurb = "Visual builder for agents and retrieval flows built on LangChain."
+pick_when = "You want to prototype flows visually and export them."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Activepieces"
+url = "https://github.com/activepieces/activepieces"
+category = "workflows"
+blurb = "Open source automation tool with many integrations and AI steps."
+pick_when = "You want an automation tool that can run on your servers."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Windmill"
+url = "https://github.com/windmill-labs/windmill"
+category = "workflows"
+blurb = "Platform for turning scripts into workflows and internal tools."
+pick_when = "You want code-first workflows with a UI."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Temporal"
+url = "https://github.com/temporalio/temporal"
+category = "workflows"
+blurb = "Durable execution engine for long-running, reliable workflows."
+pick_when = "You need agents and jobs that survive failures and restarts."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Inngest"
+url = "https://github.com/inngest/inngest"
+category = "workflows"
+blurb = "Event-driven durable functions for background jobs and agent workflows."
+pick_when = "You want durable steps with retries in a serverless app."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Rivet"
+url = "https://github.com/Ironclad/rivet"
+category = "workflows"
+blurb = "Visual programming environment for building AI agent graphs."
+pick_when = "You want to design agent graphs visually and run them in code."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Browser Use"
+url = "https://github.com/browser-use/browser-use"
+category = "browser-agents"
+blurb = "Python library that lets a model control a web browser."
+pick_when = "You want an agent that uses websites like a person."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Playwright"
+url = "https://github.com/microsoft/playwright"
+category = "browser-agents"
+blurb = "Browser automation library used by many agent tools."
+pick_when = "You need reliable browser control for tests or agents."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Stagehand"
+url = "https://github.com/browserbase/stagehand"
+category = "browser-agents"
+blurb = "Framework that mixes code and natural language for browser automation."
+pick_when = "You want to drive a browser with a mix of code and prompts."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Skyvern"
+url = "https://github.com/Skyvern-AI/skyvern"
+category = "browser-agents"
+blurb = "Automates browser workflows using vision models."
+pick_when = "You want to automate sites that change often."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Open Interpreter"
+url = "https://github.com/openinterpreter/openinterpreter"
+category = "browser-agents"
+blurb = "Lets a model run code and control your computer from a chat interface."
+pick_when = "You want a local agent that can run code on your machine."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Steel Browser"
+url = "https://github.com/steel-dev/steel-browser"
+category = "browser-agents"
+blurb = "Open source browser API built for AI agents."
+pick_when = "You want a self-hosted browser service for agents."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
+
+[[tool]]
+name = "Browserbase"
+url = "https://www.browserbase.com"
+category = "browser-agents"
+blurb = "Hosted headless browsers for agents and automation."
+pick_when = "You want managed browsers and accept a paid service."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = false
+
+[[tool]]
+name = "Midscene"
+url = "https://github.com/web-infra-dev/midscene"
+category = "browser-agents"
+blurb = "Drive and test interfaces with natural language and vision models."
+pick_when = "You want vision-based UI automation for web and mobile."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false
