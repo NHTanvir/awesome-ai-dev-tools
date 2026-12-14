@@ -1,0 +1,59 @@
+[[category]]
+id = "coding-agents"
+title = "Coding Agents"
+intro = "Assistants and agents that read, edit and run code in your terminal or editor."
+
+[[category]]
+id = "agent-frameworks"
+title = "Agent Frameworks and SDKs"
+intro = "Libraries for building agents, calling models and getting structured output."
+
+[[category]]
+id = "mcp"
+title = "Model Context Protocol"
+intro = "Servers, SDKs and tools for the Model Context Protocol (MCP)."
+
+[[category]]
+id = "llm-gateways"
+title = "LLM Gateways and Clients"
+intro = "One interface for many model providers, with routing, keys and budgets."
+
+[[category]]
+id = "local-inference"
+title = "Local Inference"
+intro = "Run open models on your own machine or servers."
+
+[[category]]
+id = "rag-and-data"
+title = "RAG and Data"
+intro = "Vector search, document parsing, crawling and memory for retrieval."
+
+[[category]]
+id = "evals-and-red-teaming"
+title = "Evals and Red Teaming"
+intro = "Measure model and application quality, and test them for weaknesses."
+
+[[category]]
+id = "observability"
+title = "Observability"
+intro = "Tracing, logging and monitoring for LLM applications."
+
+[[category]]
+id = "guardrails-and-privacy"
+title = "Guardrails and Privacy"
+intro = "Validate inputs and outputs, find secrets and protect personal data."
+
+[[category]]
+id = "fine-tuning"
+title = "Fine-Tuning and Training"
+intro = "Train and adapt open models."
+
+[[category]]
+id = "workflows"
+title = "Workflows and Orchestration"
+intro = "Visual builders and durable engines for AI workflows."
+
+[[category]]
+id = "browser-agents"
+title = "Browser and Computer Use"
+intro = "Let a model drive a browser or a computer."

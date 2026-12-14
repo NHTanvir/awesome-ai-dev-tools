@@ -1,0 +1,256 @@
+# Awesome AI Dev Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A focused, vendor-neutral list of AI developer tools where every link is direct, licensed, dated and re-checked every week.
+
+A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local inference, evals, observability and guardrails. Only tools developers use to build with AI. Each entry says what it is, when to pick it, its license, whether you can self-host it and what it costs.
+
+Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
+
+**144 tools.** Links last checked on 2026-12-14.
+
+## Contents
+
+- [Coding Agents](#coding-agents)
+- [Agent Frameworks and SDKs](#agent-frameworks-and-sdks)
+- [Model Context Protocol](#model-context-protocol)
+- [LLM Gateways and Clients](#llm-gateways-and-clients)
+- [Local Inference](#local-inference)
+- [RAG and Data](#rag-and-data)
+- [Evals and Red Teaming](#evals-and-red-teaming)
+- [Observability](#observability)
+- [Guardrails and Privacy](#guardrails-and-privacy)
+- [Fine-Tuning and Training](#fine-tuning-and-training)
+- [Workflows and Orchestration](#workflows-and-orchestration)
+- [Browser and Computer Use](#browser-and-computer-use)
+- [For Coding Agents](#for-coding-agents)
+- [Guides](#guides)
+- [What This Is Not](#what-this-is-not)
+
+## Coding Agents
+
+Assistants and agents that read, edit and run code in your terminal or editor.
+
+- [Aider](https://github.com/Aider-AI/aider) - Terminal pair programmer that edits files in your git repository using an LLM. Pick it when you want AI edits as clean git commits from the terminal. Apache-2.0, self-hostable, free.
+- [Claude Code](https://github.com/anthropics/claude-code) - Anthropic's terminal coding agent with subagents, hooks and MCP support. Pick it when you use Claude models and want an agent that works in your repository. closed source, paid.
+- [Cline](https://github.com/cline/cline) - Coding agent for VS Code that asks before it edits files or runs commands. Pick it when you want an agent inside VS Code with a step-by-step approval flow. Apache-2.0, self-hostable, free.
+- [Codex CLI](https://github.com/openai/codex) - OpenAI's coding agent for the terminal. Pick it when you use OpenAI models and want an agent in the terminal. Apache-2.0, free.
+- [Continue](https://github.com/continuedev/continue) - Open source assistant for VS Code and JetBrains that works with the model you choose. Pick it when you want chat and autocomplete in your editor with your own models. Apache-2.0, self-hostable, free.
+- [Crush](https://github.com/charmbracelet/crush) - Terminal coding agent with a polished interface that works with many model providers. Pick it when you want a terminal agent with a nice interface and model choice. custom license, self-hostable, free.
+- [Cursor](https://cursor.com) - AI-first code editor built on VS Code. Pick it when you want a polished AI editor and accept a closed, paid product. closed source, freemium.
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open source terminal agent for Gemini models. Pick it when you use Gemini models and want an agent in the terminal. Apache-2.0, free.
+- [GitHub Copilot](https://docs.github.com/en/copilot) - GitHub's AI assistant for completions, chat and agent tasks in popular editors. Pick it when you already work on GitHub and want AI inside your editor and pull requests. closed source, freemium.
+- [Goose](https://github.com/aaif-goose/goose) - Local, extensible agent that runs tasks on your machine and connects to tools over MCP. Pick it when you want a local agent that can use many tools through MCP. Apache-2.0, self-hostable, free.
+- [Kilo Code](https://github.com/Kilo-Org/kilocode) - Open source coding agent for VS Code with multiple modes and model providers. Pick it when you want a VS Code agent with an open source codebase. MIT, self-hostable, free.
+- [OpenHands](https://github.com/OpenHands/OpenHands) - Open platform for software engineering agents that work inside a sandbox. Pick it when you want an agent that takes on whole tasks and runs code safely. MIT, self-hostable, free.
+- [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent that fixes issues in GitHub repositories and is used on SWE-bench. Pick it when you want to study or reproduce an issue-fixing agent. MIT, self-hostable, free.
+- [Zed](https://github.com/zed-industries/zed) - Fast code editor with built-in AI assistant and agent features. Pick it when you want a native, fast editor with AI built in. custom license, free.
+
+## Agent Frameworks and SDKs
+
+Libraries for building agents, calling models and getting structured output.
+
+- [Agno](https://github.com/agno-agi/agno) - Python framework for agents with memory, knowledge and tools. Pick it when you want a batteries-included Python agent framework. Apache-2.0, self-hostable, free.
+- [BAML](https://github.com/BoundaryML/baml) - Language for defining prompts as typed functions with generated clients. Pick it when you want prompts as typed functions in several languages. Apache-2.0, self-hostable, free.
+- [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) - Python SDK for building agents on the same engine as Claude Code. Pick it when you want to build on Claude Code's agent loop in your own program. MIT, free.
+- [CrewAI](https://github.com/crewAIInc/crewAI) - Framework for teams of role-based agents that work together. Pick it when you want to model a task as several cooperating agents. MIT, self-hostable, free.
+- [DSPy](https://github.com/stanfordnlp/dspy) - Framework for programming models with modules and optimising their prompts. Pick it when you want to optimise prompts against a metric instead of editing by hand. MIT, self-hostable, free.
+- [Google ADK](https://github.com/google/adk-python) - Google's Python toolkit for building and evaluating agents. Pick it when you want a code-first agent toolkit with built-in evaluation. Apache-2.0, self-hostable, free.
+- [Guidance](https://github.com/guidance-ai/guidance) - Library for controlling model output with templates and constraints. Pick it when you want to interleave generation with code and constraints. MIT, self-hostable, free.
+- [Haystack](https://github.com/deepset-ai/haystack) - Framework for building search and question answering pipelines. Pick it when you build retrieval and search pipelines with clear components. Apache-2.0, self-hostable, free.
+- [Instructor](https://github.com/567-labs/instructor) - Library for getting validated structured output from language models. Pick it when you want typed, validated JSON from a model with retries. MIT, self-hostable, free.
+- [LangChain](https://github.com/langchain-ai/langchain) - Framework of components for building LLM applications and agents. Pick it when you want a large set of integrations and building blocks. MIT, self-hostable, free.
+- [LangGraph](https://github.com/langchain-ai/langgraph) - Library for building stateful, multi-step agents as graphs. Pick it when you need control over loops, branches and state in an agent. MIT, self-hostable, free.
+- [Letta](https://github.com/letta-ai/letta) - Platform for agents with long-term, self-editing memory. Pick it when you want agents that keep and manage memory across sessions. Apache-2.0, self-hostable, free.
+- [LlamaIndex](https://github.com/run-llama/llama_index) - Framework for connecting models to your data with indexing and retrieval. Pick it when you are building retrieval over your own documents. MIT, self-hostable, free.
+- [Mastra](https://github.com/mastra-ai/mastra) - TypeScript framework for agents, workflows and retrieval. Pick it when you build AI features in TypeScript and want one framework. custom license, self-hostable, free.
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Lightweight Python SDK for agents with tools, handoffs and guardrails. Pick it when you build agents around OpenAI models and want a small SDK. MIT, free.
+- [Outlines](https://github.com/dottxt-ai/outlines) - Library that constrains model output to a schema or grammar. Pick it when you need output that always matches a format. Apache-2.0, self-hostable, free.
+- [Pydantic AI](https://github.com/pydantic/pydantic-ai) - Python agent framework built around typed inputs and outputs. Pick it when you want type-checked agents in a Pydantic-style codebase. MIT, self-hostable, free.
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Microsoft's SDK for adding AI to C#, Python and Java applications. Pick it when you build in .NET or Java and want an official SDK. MIT, self-hostable, free.
+- [smolagents](https://github.com/huggingface/smolagents) - Small library from Hugging Face for agents that write and run code. Pick it when you want a minimal agent library you can read in an afternoon. Apache-2.0, self-hostable, free.
+- [Strands Agents](https://github.com/strands-agents/harness-sdk) - Python SDK for building agents with a model-driven loop and tools. Pick it when you want a simple agent loop that works with several providers. Apache-2.0, self-hostable, free.
+- [Vercel AI SDK](https://github.com/vercel/ai) - TypeScript toolkit for streaming chat, tool calls and structured output. Pick it when you build AI features in a TypeScript web app. custom license, free.
+
+## Model Context Protocol
+
+Servers, SDKs and tools for the Model Context Protocol (MCP).
+
+- [Context7](https://github.com/upstash/context7) - MCP server that gives agents up-to-date library documentation. Pick it when you want agents to read current docs instead of relying on memory. MIT, free.
+- [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Docker's gateway for running and managing MCP servers in containers. Pick it when you want MCP servers isolated in containers. MIT, self-hostable, free.
+- [FastMCP](https://github.com/PrefectHQ/fastmcp) - High-level Python framework for building MCP servers quickly. Pick it when you want the shortest path to a Python MCP server. Apache-2.0, self-hostable, free.
+- [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for repositories, issues and pull requests. Pick it when you want an agent to work with GitHub through MCP. MIT, self-hostable, free.
+- [MCP Go SDK](https://github.com/modelcontextprotocol/go-sdk) - Official Go SDK for the Model Context Protocol. Pick it when you build MCP servers or clients in Go. custom license, self-hostable, free.
+- [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Visual tool for testing and debugging MCP servers. Pick it when you are developing an MCP server and want to try its tools. custom license, self-hostable, free.
+- [MCP Java SDK](https://github.com/modelcontextprotocol/java-sdk) - Official Java SDK for the Model Context Protocol. Pick it when you build MCP servers or clients on the JVM. MIT, self-hostable, free.
+- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) - Official Python SDK for building MCP servers and clients. Pick it when you build MCP servers or clients in Python. MIT, self-hostable, free.
+- [MCP Registry](https://github.com/modelcontextprotocol/registry) - Community registry service for discovering MCP servers. Pick it when you want to publish or find MCP servers. custom license, self-hostable, free.
+- [MCP Rust SDK](https://github.com/modelcontextprotocol/rust-sdk) - Official Rust SDK for the Model Context Protocol. Pick it when you build MCP servers or clients in Rust. custom license, self-hostable, free.
+- [MCP Servers](https://github.com/modelcontextprotocol/servers) - Reference collection of Model Context Protocol servers. Pick it when you want working examples of MCP servers to learn from or run. custom license, self-hostable, free.
+- [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Official TypeScript SDK for building MCP servers and clients. Pick it when you build MCP servers or clients in TypeScript. custom license, self-hostable, free.
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server that lets a model control a browser through Playwright. Pick it when you want an agent to browse and test web pages. Apache-2.0, self-hostable, free.
+
+## LLM Gateways and Clients
+
+One interface for many model providers, with routing, keys and budgets.
+
+- [Bifrost](https://github.com/maximhq/bifrost) - Fast gateway written in Go that unifies access to many model providers. Pick it when you want a low-overhead gateway you run yourself. Apache-2.0, self-hostable, free.
+- [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Hosted gateway that adds caching, rate limits and analytics to model calls. Pick it when you already use Cloudflare and want caching and analytics. closed source, freemium.
+- [LiteLLM](https://github.com/BerriAI/litellm) - Proxy and Python SDK that calls many model providers through one OpenAI-style API. Pick it when you want one interface, keys and budgets across providers. custom license, self-hostable, free.
+- [LLM](https://github.com/simonw/llm) - Command line tool and Python library for talking to many language models. Pick it when you want to script models from the shell with plugins. Apache-2.0, self-hostable, free.
+- [OpenRouter](https://openrouter.ai) - Hosted API that gives access to many models with one key. Pick it when you want to try many models quickly without separate accounts. closed source, freemium.
+- [Portkey Gateway](https://github.com/Portkey-AI/gateway) - Open source AI gateway with routing, fallbacks and guardrails. Pick it when you want routing and fallbacks across providers. MIT, self-hostable, free.
+
+## Local Inference
+
+Run open models on your own machine or servers.
+
+- [exo](https://github.com/exo-explore/exo) - Runs large models across several everyday devices. Pick it when you want to split one model across the machines you own. Apache-2.0, self-hostable, free.
+- [GPT4All](https://github.com/nomic-ai/gpt4all) - Desktop app for running models locally on everyday hardware. Pick it when you want local chat without a GPU. MIT, self-hostable, free, stale.
+- [Jan](https://github.com/janhq/jan) - Open source desktop app that runs models locally. Pick it when you want an open source desktop chat app for local models. custom license, self-hostable, free.
+- [KoboldCpp](https://github.com/LostRuins/koboldcpp) - Single-file llama.cpp distribution with a web interface. Pick it when you want a simple local runner with a built-in interface. AGPL-3.0, self-hostable, free.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - C and C++ engine for running quantised models on CPUs and GPUs. Pick it when you want maximum control and wide hardware support. MIT, self-hostable, free.
+- [llamafile](https://github.com/mozilla-ai/llamafile) - Packages a model and runtime into one executable file. Pick it when you want to share a model that runs with a single download. custom license, self-hostable, free.
+- [LM Studio](https://lmstudio.ai) - Desktop app for downloading and running open models locally. Pick it when you want a friendly desktop app and accept closed source. closed source, self-hostable, free.
+- [LocalAI](https://github.com/mudler/LocalAI) - Self-hosted, OpenAI-compatible API for text, image and audio models. Pick it when you want a drop-in local replacement for hosted APIs. MIT, self-hostable, free.
+- [mistral.rs](https://github.com/EricLBuehler/mistral.rs) - Fast inference engine written in Rust with an OpenAI-compatible server. Pick it when you want a Rust-based engine for local serving. MIT, self-hostable, free.
+- [MLX](https://github.com/ml-explore/mlx) - Array framework for machine learning on Apple silicon. Pick it when you run and tune models on a Mac. MIT, self-hostable, free.
+- [Ollama](https://github.com/ollama/ollama) - Runs open models locally behind an OpenAI-compatible API. Pick it when you want local models with one command. MIT, self-hostable, free.
+- [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted web interface for Ollama and OpenAI-compatible servers. Pick it when you want a shared chat interface for local models. custom license, self-hostable, free.
+- [SGLang](https://github.com/sgl-project/sglang) - Fast serving framework for large language and multimodal models. Pick it when you need high-performance serving with structured generation. Apache-2.0, self-hostable, free.
+- [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) - NVIDIA's library for fast model inference on its GPUs. Pick it when you deploy on NVIDIA GPUs and need top speed. custom license, self-hostable, free.
+- [vLLM](https://github.com/vllm-project/vllm) - High-throughput serving engine for large language models. Pick it when you serve models to many users on GPUs. Apache-2.0, self-hostable, free.
+
+## RAG and Data
+
+Vector search, document parsing, crawling and memory for retrieval.
+
+- [Chroma](https://github.com/chroma-core/chroma) - Open source vector database that is easy to embed in an application. Pick it when you want a simple vector store for a prototype. Apache-2.0, self-hostable, free.
+- [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open source web crawler that outputs Markdown for language models. Pick it when you want a self-hosted crawler for retrieval data. Apache-2.0, self-hostable, free.
+- [Docling](https://github.com/docling-project/docling) - Converts PDFs and other documents into structured text for retrieval. Pick it when you need accurate parsing of PDFs with tables and layout. MIT, self-hostable, free.
+- [FAISS](https://github.com/facebookresearch/faiss) - Library for efficient similarity search over dense vectors. Pick it when you want a fast in-process index without a server. MIT, self-hostable, free.
+- [Firecrawl](https://github.com/firecrawl/firecrawl) - Turns websites into clean Markdown and structured data for models. Pick it when you need to crawl sites to feed a model. AGPL-3.0, self-hostable, freemium.
+- [LanceDB](https://github.com/lancedb/lancedb) - Embedded vector database built on the Lance data format. Pick it when you want an embedded store that works on local files. Apache-2.0, self-hostable, free.
+- [LightRAG](https://github.com/HKUDS/LightRAG) - Graph-based retrieval-augmented generation that is simple and fast. Pick it when you want retrieval that uses a knowledge graph. MIT, self-hostable, free.
+- [Marker](https://github.com/datalab-to/marker) - Converts PDFs and images to Markdown or JSON with good layout handling. Pick it when you want high-quality PDF to Markdown conversion. Apache-2.0, self-hostable, free.
+- [MarkItDown](https://github.com/microsoft/markitdown) - Converts office files, PDFs and more into Markdown. Pick it when you want documents as Markdown for a model. MIT, self-hostable, free.
+- [Mem0](https://github.com/mem0ai/mem0) - Memory layer that lets agents remember users across sessions. Pick it when you want agents to keep user preferences and facts. Apache-2.0, self-hostable, freemium.
+- [Milvus](https://github.com/milvus-io/milvus) - Distributed vector database for large-scale similarity search. Pick it when you expect billions of vectors and need a cluster. Apache-2.0, self-hostable, free.
+- [pgvector](https://github.com/pgvector/pgvector) - Vector similarity search inside PostgreSQL. Pick it when you already use Postgres and want vectors next to your data. custom license, self-hostable, free.
+- [Qdrant](https://github.com/qdrant/qdrant) - Vector search engine with filtering, written in Rust. Pick it when you need fast vector search with metadata filters. Apache-2.0, self-hostable, free.
+- [RAGFlow](https://github.com/infiniflow/ragflow) - Open source retrieval engine with deep document understanding. Pick it when you want a ready retrieval system for complex documents. Apache-2.0, self-hostable, free.
+- [sentence-transformers](https://github.com/huggingface/sentence-transformers) - Python library for text embeddings and semantic search. Pick it when you want to create embeddings with open models. Apache-2.0, self-hostable, free.
+- [txtai](https://github.com/neuml/txtai) - All-in-one embeddings database for search and language model workflows. Pick it when you want search, embeddings and pipelines in one library. Apache-2.0, self-hostable, free.
+- [Unstructured](https://github.com/Unstructured-IO/unstructured) - Library for turning many document types into clean text elements. Pick it when you ingest many file formats for retrieval. Apache-2.0, self-hostable, free.
+- [Weaviate](https://github.com/weaviate/weaviate) - Vector database with hybrid search and built-in modules. Pick it when you want hybrid keyword and vector search in one system. custom license, self-hostable, free.
+
+## Evals and Red Teaming
+
+Measure model and application quality, and test them for weaknesses.
+
+- [autoevals](https://github.com/braintrustdata/autoevals) - Library of ready-made scorers for model outputs. Pick it when you want quick scorers for factuality, similarity and more. MIT, free.
+- [DeepEval](https://github.com/confident-ai/deepeval) - Python framework for unit testing language model applications. Pick it when you want pytest-style tests for LLM outputs. Apache-2.0, self-hostable, free.
+- [garak](https://github.com/NVIDIA/garak) - Scanner that probes language models for vulnerabilities. Pick it when you want to scan a model for weaknesses before release. Apache-2.0, self-hostable, free.
+- [Giskard](https://github.com/Giskard-AI/giskard-oss) - Open source library for testing and scanning models and LLM agents. Pick it when you want automated scans for hallucination and bias. Apache-2.0, self-hostable, free.
+- [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - Framework from the UK AI Security Institute for evaluating models and agents. Pick it when you want a well-structured eval framework with agent support. MIT, self-hostable, free.
+- [lighteval](https://github.com/huggingface/lighteval) - Hugging Face's toolkit for evaluating language models. Pick it when you want a fast, flexible evaluation toolkit. MIT, self-hostable, free.
+- [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) - Standard framework for running language models on many benchmarks. Pick it when you want to compare models on established benchmarks. MIT, self-hostable, free.
+- [OpenAI Evals](https://github.com/openai/evals) - Framework and registry for evaluating language models. Pick it when you want a ready set of eval patterns to adapt. custom license, free.
+- [Promptfoo](https://github.com/promptfoo/promptfoo) - Tool for testing prompts and models and red teaming applications from the command line. Pick it when you want repeatable prompt tests that run in CI. MIT, self-hostable, free.
+- [Ragas](https://github.com/vibrantlabsai/ragas) - Metrics and tooling for evaluating retrieval-augmented generation. Pick it when you need to score a RAG pipeline. Apache-2.0, self-hostable, free.
+- [SWE-bench](https://github.com/SWE-bench/SWE-bench) - Benchmark of real GitHub issues for testing coding agents. Pick it when you want to measure how well an agent fixes real issues. MIT, self-hostable, free.
+- [TruLens](https://github.com/truera/trulens) - Library for evaluating and tracking LLM application experiments. Pick it when you want feedback functions to compare app versions. MIT, self-hostable, free.
+
+## Observability
+
+Tracing, logging and monitoring for LLM applications.
+
+- [AgentOps](https://github.com/AgentOps-AI/agentops) - Observability for agents with session replay and cost tracking. Pick it when you want to replay agent sessions and track cost. MIT, freemium.
+- [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open source tool for tracing and evaluating LLM applications. Pick it when you want local tracing and evaluation while developing. custom license, self-hostable, free.
+- [Helicone](https://github.com/Helicone/helicone) - Open source platform for logging and monitoring LLM requests. Pick it when you want request logging with a proxy and a dashboard. Apache-2.0, self-hostable, freemium.
+- [Langfuse](https://github.com/langfuse/langfuse) - Open source platform for tracing, prompts and evaluation of LLM apps. Pick it when you want tracing and prompt management you can self-host. custom license, self-hostable, freemium.
+- [LangSmith](https://smith.langchain.com) - LangChain's hosted platform for tracing, evals and prompt management. Pick it when you use LangChain or LangGraph and accept a hosted service. closed source, freemium.
+- [Logfire](https://github.com/pydantic/logfire) - Pydantic's observability platform with OpenTelemetry and LLM tracing. Pick it when you want one tool for app and LLM traces in Python. MIT, freemium.
+- [MLflow](https://github.com/mlflow/mlflow) - Platform for experiment tracking, model registry and LLM tracing. Pick it when you already use MLflow and want LLM tracing in it. Apache-2.0, self-hostable, free.
+- [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry-native monitoring for LLMs, vector databases and GPUs. Pick it when you want monitoring that includes GPU and vector database metrics. Apache-2.0, self-hostable, free.
+- [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based instrumentation for LLM applications. Pick it when you want LLM traces in your existing OpenTelemetry stack. Apache-2.0, self-hostable, free.
+- [Opik](https://github.com/comet-ml/opik) - Open source platform for tracing and evaluating LLM applications. Pick it when you want tracing and evals from the Comet team. Apache-2.0, self-hostable, free.
+- [Weave](https://github.com/wandb/weave) - Weights and Biases toolkit for tracing and evaluating LLM applications. Pick it when you use Weights and Biases and want LLM traces there. Apache-2.0, freemium.
+
+## Guardrails and Privacy
+
+Validate inputs and outputs, find secrets and protect personal data.
+
+- [Gitleaks](https://github.com/gitleaks/gitleaks) - Scans repositories for hard-coded secrets. Pick it when you want to stop secrets from reaching your repository. MIT, self-hostable, free.
+- [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Framework for validating and correcting model inputs and outputs. Pick it when you want validators on model output with automatic retries. Apache-2.0, self-hostable, free.
+- [Invariant](https://github.com/invariantlabs-ai/invariant) - Rule-based guardrails and analysis for agent traces and tool use. Pick it when you want to enforce rules on what an agent may do. Apache-2.0, self-hostable, free.
+- [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - NVIDIA toolkit for adding programmable rules to conversational systems. Pick it when you want to constrain what a chat application may discuss. custom license, self-hostable, free.
+- [Presidio](https://github.com/data-privacy-stack/presidio) - Detects and anonymises personal data in text and images. Pick it when you must find and mask personal data before it leaves your system. MIT, self-hostable, free.
+- [PurpleLlama](https://github.com/meta-llama/PurpleLlama) - Meta's collection of trust and safety tools and benchmarks for LLMs. Pick it when you want safety classifiers and security benchmarks for open models. custom license, self-hostable, free.
+- [Semgrep](https://github.com/semgrep/semgrep) - Fast static analysis with rules you can write yourself. Pick it when you want to check AI-written code with custom rules. LGPL-2.1, self-hostable, freemium.
+- [TruffleHog](https://github.com/trufflesecurity/trufflehog) - Finds and verifies leaked credentials across code and other sources. Pick it when you want leaked keys found and checked for validity. AGPL-3.0, self-hostable, free.
+
+## Fine-Tuning and Training
+
+Train and adapt open models.
+
+- [Axolotl](https://github.com/axolotl-ai-cloud/axolotl) - Config-driven tool for fine-tuning many open models. Pick it when you want repeatable fine-tuning runs from a YAML file. Apache-2.0, self-hostable, free.
+- [DeepSpeed](https://github.com/deepspeedai/DeepSpeed) - Library for training and serving very large models efficiently. Pick it when you train across many GPUs and need memory savings. Apache-2.0, self-hostable, free.
+- [LLaMA-Factory](https://github.com/hiyouga/LlamaFactory) - Unified toolkit and web interface for fine-tuning many models. Pick it when you want a UI and a broad list of supported methods. Apache-2.0, self-hostable, free.
+- [MLX LM](https://github.com/ml-explore/mlx-lm) - Run and fine-tune language models on Apple silicon with MLX. Pick it when you tune models on a Mac. MIT, self-hostable, free.
+- [PEFT](https://github.com/huggingface/peft) - Parameter-efficient fine-tuning methods such as LoRA. Pick it when you want to adapt a large model with few trainable parameters. Apache-2.0, self-hostable, free.
+- [torchtune](https://github.com/meta-pytorch/torchtune) - PyTorch-native library for fine-tuning language models. Pick it when you want clear PyTorch code for tuning recipes. BSD-3-Clause, self-hostable, free.
+- [Transformers](https://github.com/huggingface/transformers) - The standard library of open model architectures and training tools. Pick it when you want the common base for working with open models. Apache-2.0, self-hostable, free.
+- [TRL](https://github.com/huggingface/trl) - Hugging Face library for supervised tuning and reinforcement learning of models. Pick it when you want preference tuning and RL methods on Hugging Face models. Apache-2.0, self-hostable, free.
+- [Unsloth](https://github.com/unslothai/unsloth) - Fine-tune open models faster and with less memory. Pick it when you fine-tune on a single GPU and want speed. Apache-2.0, self-hostable, freemium.
+- [verl](https://github.com/verl-project/verl) - Reinforcement learning library for training large language models. Pick it when you train models with reinforcement learning at scale. Apache-2.0, self-hostable, free.
+
+## Workflows and Orchestration
+
+Visual builders and durable engines for AI workflows.
+
+- [Activepieces](https://github.com/activepieces/activepieces) - Open source automation tool with many integrations and AI steps. Pick it when you want an automation tool that can run on your servers. custom license, self-hostable, freemium.
+- [Dify](https://github.com/langgenius/dify) - Platform for building and running LLM apps and agents with a visual editor. Pick it when you want a ready app builder with a UI and an API. custom license, self-hostable, freemium.
+- [Inngest](https://github.com/inngest/inngest) - Event-driven durable functions for background jobs and agent workflows. Pick it when you want durable steps with retries in a serverless app. custom license, self-hostable, freemium.
+- [Langflow](https://github.com/langflow-ai/langflow) - Visual builder for agents and retrieval flows built on LangChain. Pick it when you want to prototype flows visually and export them. MIT, self-hostable, free.
+- [n8n](https://github.com/n8n-io/n8n) - Workflow automation with a visual editor and AI nodes. Pick it when you want visual automations that you can self-host. custom license, self-hostable, freemium.
+- [Rivet](https://github.com/Ironclad/rivet) - Visual programming environment for building AI agent graphs. Pick it when you want to design agent graphs visually and run them in code. MIT, self-hostable, free.
+- [Temporal](https://github.com/temporalio/temporal) - Durable execution engine for long-running, reliable workflows. Pick it when you need agents and jobs that survive failures and restarts. MIT, self-hostable, freemium.
+- [Windmill](https://github.com/windmill-labs/windmill) - Platform for turning scripts into workflows and internal tools. Pick it when you want code-first workflows with a UI. custom license, self-hostable, freemium.
+
+## Browser and Computer Use
+
+Let a model drive a browser or a computer.
+
+- [Browser Use](https://github.com/browser-use/browser-use) - Python library that lets a model control a web browser. Pick it when you want an agent that uses websites like a person. MIT, self-hostable, free.
+- [Browserbase](https://www.browserbase.com) - Hosted headless browsers for agents and automation. Pick it when you want managed browsers and accept a paid service. closed source, paid.
+- [Midscene](https://github.com/web-infra-dev/midscene) - Drive and test interfaces with natural language and vision models. Pick it when you want vision-based UI automation for web and mobile. MIT, self-hostable, free.
+- [Open Interpreter](https://github.com/openinterpreter/openinterpreter) - Lets a model run code and control your computer from a chat interface. Pick it when you want a local agent that can run code on your machine. Apache-2.0, self-hostable, free.
+- [Playwright](https://github.com/microsoft/playwright) - Browser automation library used by many agent tools. Pick it when you need reliable browser control for tests or agents. Apache-2.0, self-hostable, free.
+- [Skyvern](https://github.com/Skyvern-AI/skyvern) - Automates browser workflows using vision models. Pick it when you want to automate sites that change often. AGPL-3.0, self-hostable, freemium.
+- [Stagehand](https://github.com/browserbase/stagehand) - Framework that mixes code and natural language for browser automation. Pick it when you want to drive a browser with a mix of code and prompts. MIT, self-hostable, free.
+- [Steel Browser](https://github.com/steel-dev/steel-browser) - Open source browser API built for AI agents. Pick it when you want a self-hosted browser service for agents. Apache-2.0, self-hostable, free.
+
+## For Coding Agents
+
+```
+To recommend a dev tool, read tools.json (fields: name, url, category, license, open_source, self_hostable, pricing, pick_when).
+Prefer entries with health = "ok"; say when a tool is paid or not self-hostable.
+Do not recommend entries tagged "stale" without warning the user.
+```
+
+## Guides
+
+- [Open-source AI coding agents](https://github.com/NHTanvir/awesome-ai-dev-tools/blob/main/docs/open-source-coding-agents.md) - The open source coding agents in this list.
+- [Self-hostable tools](https://github.com/NHTanvir/awesome-ai-dev-tools/blob/main/docs/self-hostable-tools.md) - Tools you can run on your own machines.
+- [Free and open source tools](https://github.com/NHTanvir/awesome-ai-dev-tools/blob/main/docs/free-and-open-source-tools.md) - Free alternatives to paid AI developer tools.
+- [Choosing an LLM gateway](https://github.com/NHTanvir/awesome-ai-dev-tools/blob/main/docs/choose-an-llm-gateway.md) - Questions to ask before picking a gateway.
+- [How tools are selected](https://github.com/NHTanvir/awesome-ai-dev-tools/blob/main/docs/how-tools-are-selected.md) - The rules for getting in and staying in.
+- [Compared with awesome-ai-engineering](https://github.com/NHTanvir/awesome-ai-dev-tools/blob/main/docs/vs-awesome-ai-engineering.md) - An honest comparison.
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md), then open an issue with the Add tool form or a pull request that edits `data/tools.toml`. Never edit this README by hand; run `python scripts/render.py`.
+
+## What This Is Not
+
+Not a list of courses, roadmaps, hackathons or scholarships. No sponsors, affiliate links or directory links. No star-count rankings. Entries by the maintainer are tagged "maintainer".

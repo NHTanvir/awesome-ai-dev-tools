@@ -1,0 +1,712 @@
+{
+  "checked": "2026-12-14",
+  "tools": {
+    "https://cursor.com": {
+      "state": "ok"
+    },
+    "https://developers.cloudflare.com/ai-gateway/": {
+      "state": "ok"
+    },
+    "https://docs.github.com/en/copilot": {
+      "state": "ok"
+    },
+    "https://github.com/567-labs/instructor": {
+      "license": "MIT",
+      "pushed_at": "2026-12-13T23:56:45Z",
+      "state": "ok"
+    },
+    "https://github.com/AgentOps-AI/agentops": {
+      "license": "MIT",
+      "pushed_at": "2026-06-25T08:25:03Z",
+      "state": "ok"
+    },
+    "https://github.com/Aider-AI/aider": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-05-22T14:02:20Z",
+      "state": "ok"
+    },
+    "https://github.com/Arize-ai/phoenix": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T02:53:36Z",
+      "state": "ok"
+    },
+    "https://github.com/BerriAI/litellm": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T05:45:52Z",
+      "state": "ok"
+    },
+    "https://github.com/BoundaryML/baml": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T04:10:01Z",
+      "state": "ok"
+    },
+    "https://github.com/EleutherAI/lm-evaluation-harness": {
+      "license": "MIT",
+      "pushed_at": "2026-12-09T16:12:08Z",
+      "state": "ok"
+    },
+    "https://github.com/EricLBuehler/mistral.rs": {
+      "license": "MIT",
+      "pushed_at": "2026-12-04T02:31:42Z",
+      "state": "ok"
+    },
+    "https://github.com/Giskard-AI/giskard-oss": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:24:51Z",
+      "state": "ok"
+    },
+    "https://github.com/HKUDS/LightRAG": {
+      "license": "MIT",
+      "pushed_at": "2026-12-13T22:23:26Z",
+      "state": "ok"
+    },
+    "https://github.com/Helicone/helicone": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T01:48:27Z",
+      "state": "ok"
+    },
+    "https://github.com/Ironclad/rivet": {
+      "license": "MIT",
+      "pushed_at": "2026-08-26T14:00:38Z",
+      "state": "ok"
+    },
+    "https://github.com/Kilo-Org/kilocode": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T02:11:00Z",
+      "state": "ok"
+    },
+    "https://github.com/LostRuins/koboldcpp": {
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-14T05:14:34Z",
+      "state": "ok"
+    },
+    "https://github.com/NVIDIA-NeMo/Guardrails": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-12T11:53:14Z",
+      "state": "ok"
+    },
+    "https://github.com/NVIDIA/TensorRT-LLM": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T05:45:30Z",
+      "state": "ok"
+    },
+    "https://github.com/NVIDIA/garak": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T21:06:21Z",
+      "state": "ok"
+    },
+    "https://github.com/OpenHands/OpenHands": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T02:27:00Z",
+      "state": "ok"
+    },
+    "https://github.com/Portkey-AI/gateway": {
+      "license": "MIT",
+      "pushed_at": "2026-11-20T03:19:48Z",
+      "state": "ok"
+    },
+    "https://github.com/PrefectHQ/fastmcp": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:47:08Z",
+      "state": "ok"
+    },
+    "https://github.com/SWE-agent/SWE-agent": {
+      "license": "MIT",
+      "pushed_at": "2026-12-08T00:01:24Z",
+      "state": "ok"
+    },
+    "https://github.com/SWE-bench/SWE-bench": {
+      "license": "MIT",
+      "pushed_at": "2026-09-18T05:08:56Z",
+      "state": "ok"
+    },
+    "https://github.com/Skyvern-AI/skyvern": {
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-14T05:17:01Z",
+      "state": "ok"
+    },
+    "https://github.com/UKGovernmentBEIS/inspect_ai": {
+      "license": "MIT",
+      "pushed_at": "2026-12-13T12:52:00Z",
+      "state": "ok"
+    },
+    "https://github.com/Unstructured-IO/unstructured": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-12T01:03:19Z",
+      "state": "ok"
+    },
+    "https://github.com/aaif-goose/goose": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T23:08:29Z",
+      "state": "ok"
+    },
+    "https://github.com/activepieces/activepieces": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T05:18:01Z",
+      "state": "ok"
+    },
+    "https://github.com/agno-agi/agno": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T01:06:40Z",
+      "state": "ok"
+    },
+    "https://github.com/anthropics/claude-agent-sdk-python": {
+      "license": "MIT",
+      "pushed_at": "2026-12-13T05:13:06Z",
+      "state": "ok"
+    },
+    "https://github.com/anthropics/claude-code": {
+      "license": null,
+      "pushed_at": "2026-12-13T09:45:04Z",
+      "state": "ok"
+    },
+    "https://github.com/axolotl-ai-cloud/axolotl": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T18:23:17Z",
+      "state": "ok"
+    },
+    "https://github.com/braintrustdata/autoevals": {
+      "license": "MIT",
+      "pushed_at": "2026-12-13T02:42:09Z",
+      "state": "ok"
+    },
+    "https://github.com/browser-use/browser-use": {
+      "license": "MIT",
+      "pushed_at": "2026-12-12T03:48:42Z",
+      "state": "ok"
+    },
+    "https://github.com/browserbase/stagehand": {
+      "license": "MIT",
+      "pushed_at": "2026-12-12T01:22:10Z",
+      "state": "ok"
+    },
+    "https://github.com/charmbracelet/crush": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T04:47:03Z",
+      "state": "ok"
+    },
+    "https://github.com/chroma-core/chroma": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T21:11:13Z",
+      "state": "ok"
+    },
+    "https://github.com/cline/cline": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-13T10:31:22Z",
+      "state": "ok"
+    },
+    "https://github.com/comet-ml/opik": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:24:07Z",
+      "state": "ok"
+    },
+    "https://github.com/confident-ai/deepeval": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-12T00:46:03Z",
+      "state": "ok"
+    },
+    "https://github.com/continuedev/continue": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-09T10:05:43Z",
+      "state": "ok"
+    },
+    "https://github.com/crewAIInc/crewAI": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T04:58:18Z",
+      "state": "ok"
+    },
+    "https://github.com/data-privacy-stack/presidio": {
+      "license": "MIT",
+      "pushed_at": "2026-12-13T05:32:37Z",
+      "state": "ok"
+    },
+    "https://github.com/datalab-to/marker": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T23:01:23Z",
+      "state": "ok"
+    },
+    "https://github.com/deepset-ai/haystack": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T18:01:15Z",
+      "state": "ok"
+    },
+    "https://github.com/deepspeedai/DeepSpeed": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:21:36Z",
+      "state": "ok"
+    },
+    "https://github.com/docker/mcp-gateway": {
+      "license": "MIT",
+      "pushed_at": "2026-11-19T17:01:41Z",
+      "state": "ok"
+    },
+    "https://github.com/docling-project/docling": {
+      "license": "MIT",
+      "pushed_at": "2026-12-12T03:27:59Z",
+      "state": "ok"
+    },
+    "https://github.com/dottxt-ai/outlines": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-01T20:01:07Z",
+      "state": "ok"
+    },
+    "https://github.com/exo-explore/exo": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-06T22:00:57Z",
+      "state": "ok"
+    },
+    "https://github.com/facebookresearch/faiss": {
+      "license": "MIT",
+      "pushed_at": "2026-12-12T16:31:37Z",
+      "state": "ok"
+    },
+    "https://github.com/firecrawl/firecrawl": {
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-14T00:56:22Z",
+      "state": "ok"
+    },
+    "https://github.com/ggml-org/llama.cpp": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T05:43:28Z",
+      "state": "ok"
+    },
+    "https://github.com/github/github-mcp-server": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T00:11:12Z",
+      "state": "ok"
+    },
+    "https://github.com/gitleaks/gitleaks": {
+      "license": "MIT",
+      "pushed_at": "2026-12-09T04:11:55Z",
+      "state": "ok"
+    },
+    "https://github.com/google-gemini/gemini-cli": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T01:16:10Z",
+      "state": "ok"
+    },
+    "https://github.com/google/adk-python": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-13T00:28:00Z",
+      "state": "ok"
+    },
+    "https://github.com/guardrails-ai/guardrails": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-08T17:23:10Z",
+      "state": "ok"
+    },
+    "https://github.com/guidance-ai/guidance": {
+      "license": "MIT",
+      "pushed_at": "2026-05-21T17:08:04Z",
+      "state": "ok"
+    },
+    "https://github.com/hiyouga/LlamaFactory": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T10:27:04Z",
+      "state": "ok"
+    },
+    "https://github.com/huggingface/lighteval": {
+      "license": "MIT",
+      "pushed_at": "2026-11-18T00:35:15Z",
+      "state": "ok"
+    },
+    "https://github.com/huggingface/peft": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T16:17:35Z",
+      "state": "ok"
+    },
+    "https://github.com/huggingface/sentence-transformers": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T09:00:56Z",
+      "state": "ok"
+    },
+    "https://github.com/huggingface/smolagents": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T17:08:56Z",
+      "state": "ok"
+    },
+    "https://github.com/huggingface/transformers": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:40:15Z",
+      "state": "ok"
+    },
+    "https://github.com/huggingface/trl": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:08:43Z",
+      "state": "ok"
+    },
+    "https://github.com/infiniflow/ragflow": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:37:58Z",
+      "state": "ok"
+    },
+    "https://github.com/inngest/inngest": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T05:34:06Z",
+      "state": "ok"
+    },
+    "https://github.com/invariantlabs-ai/invariant": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-01-12T12:50:28Z",
+      "state": "ok"
+    },
+    "https://github.com/janhq/jan": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-11-23T07:01:13Z",
+      "state": "ok"
+    },
+    "https://github.com/lancedb/lancedb": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T03:50:16Z",
+      "state": "ok"
+    },
+    "https://github.com/langchain-ai/langchain": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T05:11:16Z",
+      "state": "ok"
+    },
+    "https://github.com/langchain-ai/langgraph": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T05:12:56Z",
+      "state": "ok"
+    },
+    "https://github.com/langflow-ai/langflow": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T02:47:55Z",
+      "state": "ok"
+    },
+    "https://github.com/langfuse/langfuse": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T05:32:15Z",
+      "state": "ok"
+    },
+    "https://github.com/langgenius/dify": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T05:37:25Z",
+      "state": "ok"
+    },
+    "https://github.com/letta-ai/letta": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-10-18T22:28:04Z",
+      "state": "ok"
+    },
+    "https://github.com/mastra-ai/mastra": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T05:48:36Z",
+      "state": "ok"
+    },
+    "https://github.com/maximhq/bifrost": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:41:51Z",
+      "state": "ok"
+    },
+    "https://github.com/mem0ai/mem0": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T12:50:25Z",
+      "state": "ok"
+    },
+    "https://github.com/meta-llama/PurpleLlama": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-08T14:31:11Z",
+      "state": "ok"
+    },
+    "https://github.com/meta-pytorch/torchtune": {
+      "license": "BSD-3-Clause",
+      "pushed_at": "2026-11-19T19:07:55Z",
+      "state": "ok"
+    },
+    "https://github.com/microsoft/markitdown": {
+      "license": "MIT",
+      "pushed_at": "2026-12-03T04:59:30Z",
+      "state": "ok"
+    },
+    "https://github.com/microsoft/playwright": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-13T22:42:44Z",
+      "state": "ok"
+    },
+    "https://github.com/microsoft/playwright-mcp": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T23:07:44Z",
+      "state": "ok"
+    },
+    "https://github.com/microsoft/semantic-kernel": {
+      "license": "MIT",
+      "pushed_at": "2026-12-11T22:48:49Z",
+      "state": "ok"
+    },
+    "https://github.com/milvus-io/milvus": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T04:39:25Z",
+      "state": "ok"
+    },
+    "https://github.com/ml-explore/mlx": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T04:15:51Z",
+      "state": "ok"
+    },
+    "https://github.com/ml-explore/mlx-lm": {
+      "license": "MIT",
+      "pushed_at": "2026-12-11T21:25:38Z",
+      "state": "ok"
+    },
+    "https://github.com/mlflow/mlflow": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:49:28Z",
+      "state": "ok"
+    },
+    "https://github.com/modelcontextprotocol/go-sdk": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-13T16:54:37Z",
+      "state": "ok"
+    },
+    "https://github.com/modelcontextprotocol/inspector": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T05:30:38Z",
+      "state": "ok"
+    },
+    "https://github.com/modelcontextprotocol/java-sdk": {
+      "license": "MIT",
+      "pushed_at": "2026-12-11T17:03:39Z",
+      "state": "ok"
+    },
+    "https://github.com/modelcontextprotocol/python-sdk": {
+      "license": "MIT",
+      "pushed_at": "2026-12-12T11:10:49Z",
+      "state": "ok"
+    },
+    "https://github.com/modelcontextprotocol/registry": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-13T23:15:19Z",
+      "state": "ok"
+    },
+    "https://github.com/modelcontextprotocol/rust-sdk": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T01:32:39Z",
+      "state": "ok"
+    },
+    "https://github.com/modelcontextprotocol/servers": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-13T09:08:17Z",
+      "state": "ok"
+    },
+    "https://github.com/modelcontextprotocol/typescript-sdk": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-08T15:44:58Z",
+      "state": "ok"
+    },
+    "https://github.com/mozilla-ai/llamafile": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-13T23:08:06Z",
+      "state": "ok"
+    },
+    "https://github.com/mudler/LocalAI": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T05:07:23Z",
+      "state": "ok"
+    },
+    "https://github.com/n8n-io/n8n": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T04:39:47Z",
+      "state": "ok"
+    },
+    "https://github.com/neuml/txtai": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-13T23:54:29Z",
+      "state": "ok"
+    },
+    "https://github.com/nomic-ai/gpt4all": {
+      "license": "MIT",
+      "pushed_at": "2025-05-27T20:05:19Z",
+      "state": "stale",
+      "note": "last push 2025-05-27"
+    },
+    "https://github.com/ollama/ollama": {
+      "license": "MIT",
+      "pushed_at": "2026-12-13T19:51:45Z",
+      "state": "ok"
+    },
+    "https://github.com/open-webui/open-webui": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-13T20:31:16Z",
+      "state": "ok"
+    },
+    "https://github.com/openai/codex": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T03:17:53Z",
+      "state": "ok"
+    },
+    "https://github.com/openai/evals": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-04-14T15:29:57Z",
+      "state": "ok"
+    },
+    "https://github.com/openai/openai-agents-python": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T01:32:53Z",
+      "state": "ok"
+    },
+    "https://github.com/openinterpreter/openinterpreter": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T04:50:03Z",
+      "state": "ok"
+    },
+    "https://github.com/openlit/openlit": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T15:53:52Z",
+      "state": "ok"
+    },
+    "https://github.com/pgvector/pgvector": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-11T23:06:55Z",
+      "state": "ok"
+    },
+    "https://github.com/promptfoo/promptfoo": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T05:29:55Z",
+      "state": "ok"
+    },
+    "https://github.com/pydantic/logfire": {
+      "license": "MIT",
+      "pushed_at": "2026-12-11T00:10:31Z",
+      "state": "ok"
+    },
+    "https://github.com/pydantic/pydantic-ai": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T05:44:04Z",
+      "state": "ok"
+    },
+    "https://github.com/qdrant/qdrant": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:07:53Z",
+      "state": "ok"
+    },
+    "https://github.com/run-llama/llama_index": {
+      "license": "MIT",
+      "pushed_at": "2026-12-12T12:27:39Z",
+      "state": "ok"
+    },
+    "https://github.com/semgrep/semgrep": {
+      "license": "LGPL-2.1",
+      "pushed_at": "2026-12-14T00:02:40Z",
+      "state": "ok"
+    },
+    "https://github.com/sgl-project/sglang": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:46:30Z",
+      "state": "ok"
+    },
+    "https://github.com/simonw/llm": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-12T01:19:12Z",
+      "state": "ok"
+    },
+    "https://github.com/stanfordnlp/dspy": {
+      "license": "MIT",
+      "pushed_at": "2026-12-13T14:12:36Z",
+      "state": "ok"
+    },
+    "https://github.com/steel-dev/steel-browser": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T04:44:04Z",
+      "state": "ok"
+    },
+    "https://github.com/strands-agents/harness-sdk": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T23:00:33Z",
+      "state": "ok"
+    },
+    "https://github.com/temporalio/temporal": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T05:43:24Z",
+      "state": "ok"
+    },
+    "https://github.com/traceloop/openllmetry": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-13T15:43:13Z",
+      "state": "ok"
+    },
+    "https://github.com/truera/trulens": {
+      "license": "MIT",
+      "pushed_at": "2026-12-13T01:22:08Z",
+      "state": "ok"
+    },
+    "https://github.com/trufflesecurity/trufflehog": {
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-14T02:47:54Z",
+      "state": "ok"
+    },
+    "https://github.com/unclecode/crawl4ai": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-30T11:27:36Z",
+      "state": "ok"
+    },
+    "https://github.com/unslothai/unsloth": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:46:11Z",
+      "state": "ok"
+    },
+    "https://github.com/upstash/context7": {
+      "license": "MIT",
+      "pushed_at": "2026-12-12T21:45:52Z",
+      "state": "ok"
+    },
+    "https://github.com/vercel/ai": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-12T18:51:16Z",
+      "state": "ok"
+    },
+    "https://github.com/verl-project/verl": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:30:20Z",
+      "state": "ok"
+    },
+    "https://github.com/vibrantlabsai/ragas": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-14T03:06:20Z",
+      "state": "ok"
+    },
+    "https://github.com/vllm-project/vllm": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T05:40:33Z",
+      "state": "ok"
+    },
+    "https://github.com/wandb/weave": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-12T03:06:22Z",
+      "state": "ok"
+    },
+    "https://github.com/weaviate/weaviate": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T00:52:37Z",
+      "state": "ok"
+    },
+    "https://github.com/web-infra-dev/midscene": {
+      "license": "MIT",
+      "pushed_at": "2026-12-14T05:40:58Z",
+      "state": "ok"
+    },
+    "https://github.com/windmill-labs/windmill": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T02:10:45Z",
+      "state": "ok"
+    },
+    "https://github.com/zed-industries/zed": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T03:17:18Z",
+      "state": "ok"
+    },
+    "https://lmstudio.ai": {
+      "state": "ok"
+    },
+    "https://openrouter.ai": {
+      "state": "ok"
+    },
+    "https://smith.langchain.com": {
+      "state": "ok"
+    },
+    "https://www.browserbase.com": {
+      "state": "ok"
+    }
+  }
+}

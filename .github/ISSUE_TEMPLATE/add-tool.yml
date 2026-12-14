@@ -1,0 +1,51 @@
+name: Add tool
+description: Suggest an AI developer tool
+title: "Add: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Direct URL
+      description: The project's own repository or website. No shorteners or directory pages.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [coding-agents, agent-frameworks, mcp, llm-gateways, local-inference, rag-and-data, evals-and-red-teaming, observability, guardrails-and-privacy, fine-tuning, workflows, browser-agents]
+    validations:
+      required: true
+  - type: input
+    id: blurb
+    attributes:
+      label: What it is (one sentence, your own words)
+    validations:
+      required: true
+  - type: input
+    id: pick_when
+    attributes:
+      label: When to pick it (starts with "You")
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      options: [free, freemium, paid]
+    validations:
+      required: true
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Properties
+      options:
+        - label: Open source
+        - label: Self-hostable
+        - label: I maintain this project
