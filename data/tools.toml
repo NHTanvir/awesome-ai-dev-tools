@@ -1605,3 +1605,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = false
 maintainer = false
+
+[[tool]]
+name = "Health Vietnam"
+url = "https://github.com/healthvietnam/healthvietnam.com"
+category = "mcp"
+blurb = "Zero-auth health MCP server and 5 agent skills covering WHO Asia-Pacific cutoffs, clinical calculators, and Vietnam provider lookups."
+pick_when = "You want an agent to check Asia-Pacific clinical metrics or Vietnam care info over Remote MCP without API keys."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = true

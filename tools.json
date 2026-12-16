@@ -585,6 +585,19 @@
     "pick_when": "You build retrieval and search pipelines with clear components."
   },
   {
+    "name": "Health Vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Zero-auth health MCP server and 5 agent skills covering WHO Asia-Pacific cutoffs, clinical calculators, and Vietnam provider lookups.",
+    "pick_when": "You want an agent to check Asia-Pacific clinical metrics or Vietnam care info over Remote MCP without API keys."
+  },
+  {
     "name": "Helicone",
     "url": "https://github.com/Helicone/helicone",
     "category": "observability",
