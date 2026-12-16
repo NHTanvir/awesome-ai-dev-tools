@@ -1616,3 +1616,14 @@ pricing = "free"
 open_source = true
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Magic Hour MCP"
+url = "https://github.com/magichourhq/magic-hour-mcp"
+category = "mcp"
+blurb = "Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API."
+pick_when = "You want coding or creative agents to generate or edit video, image, and audio assets over Remote MCP."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = true

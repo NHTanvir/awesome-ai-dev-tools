@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**147 tools.** Links last checked on 2026-12-14.
+**148 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -81,6 +81,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - High-level Python framework for building MCP servers quickly. Pick it when you want the shortest path to a Python MCP server. Apache-2.0, self-hostable, free.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for repositories, issues and pull requests. Pick it when you want an agent to work with GitHub through MCP. MIT, self-hostable, free.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth health MCP server and 5 agent skills covering WHO Asia-Pacific cutoffs, clinical calculators, and Vietnam provider lookups. Pick it when you want an agent to check Asia-Pacific clinical metrics or Vietnam care info over Remote MCP without API keys. open source, free, maintainer.
+- [Magic Hour MCP](https://github.com/magichourhq/magic-hour-mcp) - Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API. Pick it when you want coding or creative agents to generate or edit video, image, and audio assets over Remote MCP. open source, freemium, maintainer.
 - [MCP Go SDK](https://github.com/modelcontextprotocol/go-sdk) - Official Go SDK for the Model Context Protocol. Pick it when you build MCP servers or clients in Go. custom license, self-hostable, free.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Visual tool for testing and debugging MCP servers. Pick it when you are developing an MCP server and want to try its tools. custom license, self-hostable, free.
 - [MCP Java SDK](https://github.com/modelcontextprotocol/java-sdk) - Official Java SDK for the Model Context Protocol. Pick it when you build MCP servers or clients on the JVM. MIT, self-hostable, free.

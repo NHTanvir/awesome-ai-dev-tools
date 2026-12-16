@@ -949,6 +949,19 @@
     "pick_when": "You want one tool for app and LLM traces in Python."
   },
   {
+    "name": "Magic Hour MCP",
+    "url": "https://github.com/magichourhq/magic-hour-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API.",
+    "pick_when": "You want coding or creative agents to generate or edit video, image, and audio assets over Remote MCP."
+  },
+  {
     "name": "Marker",
     "url": "https://github.com/datalab-to/marker",
     "category": "rag-and-data",
