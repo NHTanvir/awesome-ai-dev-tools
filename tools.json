@@ -1326,6 +1326,19 @@
     "pick_when": "You want tracing and evals from the Comet team."
   },
   {
+    "name": "Orkas",
+    "url": "https://github.com/Orkas-AI/Orkas",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Desktop app that coordinates coding agents such as Claude Code, Codex and OpenCode alongside its own agents.",
+    "pick_when": "You want several agents working on one project from a single desktop app."
+  },
+  {
     "name": "Outlines",
     "url": "https://github.com/dottxt-ai/outlines",
     "category": "agent-frameworks",
