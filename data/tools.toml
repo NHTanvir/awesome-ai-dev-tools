@@ -1604,4 +1604,4 @@ pick_when = "You want several agents working on one project from a single deskto
 pricing = "freemium"
 open_source = true
 self_hostable = false
-maintainer = true
+maintainer = false
