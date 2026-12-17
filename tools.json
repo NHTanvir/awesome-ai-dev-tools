@@ -182,6 +182,19 @@
     "pick_when": "You use Claude models and want an agent that works in your repository."
   },
   {
+    "name": "ClickHouse Loom",
+    "url": "https://github.com/ClickHouse/loom",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search.",
+    "pick_when": "You want lessons your coding agents save to stay tied to the code and get flagged when that code changes."
+  },
+  {
     "name": "Cline",
     "url": "https://github.com/cline/cline",
     "category": "coding-agents",

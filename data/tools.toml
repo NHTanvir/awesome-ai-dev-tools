@@ -1627,3 +1627,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "ClickHouse Loom"
+url = "https://github.com/ClickHouse/loom"
+category = "mcp"
+blurb = "Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search."
+pick_when = "You want lessons your coding agents save to stay tied to the code and get flagged when that code changes."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
