@@ -1573,6 +1573,19 @@
     "pick_when": "You want to design agent graphs visually and run them in code."
   },
   {
+    "name": "SeedTopic MCP",
+    "url": "https://github.com/Pocketaigc/seedtopic-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Zero-dependency Python 3.10+ stdio MCP server with 7 tools for Reddit rule pre-checks, deletion-risk previews, and --demo mode.",
+    "pick_when": "You want an AI agent to pre-check Reddit subreddit rules and deletion risk via MCP."
+  },
+  {
     "name": "Semantic Kernel",
     "url": "https://github.com/microsoft/semantic-kernel",
     "category": "agent-frameworks",

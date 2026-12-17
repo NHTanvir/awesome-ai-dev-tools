@@ -1649,3 +1649,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "SeedTopic MCP"
+url = "https://github.com/Pocketaigc/seedtopic-mcp"
+category = "mcp"
+blurb = "Zero-dependency Python 3.10+ stdio MCP server with 7 tools for Reddit rule pre-checks, deletion-risk previews, and --demo mode."
+pick_when = "You want an AI agent to pre-check Reddit subreddit rules and deletion risk via MCP."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
