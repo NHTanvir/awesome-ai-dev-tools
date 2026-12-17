@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**150 tools.** Links last checked on 2026-12-14.
+**151 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -92,6 +92,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - Reference collection of Model Context Protocol servers. Pick it when you want working examples of MCP servers to learn from or run. custom license, self-hostable, free.
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Official TypeScript SDK for building MCP servers and clients. Pick it when you build MCP servers or clients in TypeScript. custom license, self-hostable, free.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server that lets a model control a browser through Playwright. Pick it when you want an agent to browse and test web pages. Apache-2.0, self-hostable, free.
+- [SeedTopic MCP](https://github.com/Pocketaigc/seedtopic-mcp) - Zero-dependency Python 3.10+ stdio MCP server with 7 tools for Reddit rule pre-checks, deletion-risk previews, and --demo mode. Pick it when you want an AI agent to pre-check Reddit subreddit rules and deletion risk via MCP. open source, self-hostable, freemium, maintainer.
 
 ## LLM Gateways and Clients
 
