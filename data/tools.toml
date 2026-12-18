@@ -562,6 +562,17 @@ self_hostable = false
 maintainer = false
 
 [[tool]]
+name = "QCode"
+url = "https://qcode.cc"
+category = "llm-gateways"
+blurb = "Independent API service for AI coding tools supporting Anthropic Messages, OpenAI and Gemini with one key (from $9/30d or $4/7d)."
+pick_when = "You want one hosted key across Claude, GPT, Gemini and Chinese models for Claude Code, Codex CLI, Cursor or Cline."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "Bifrost"
 url = "https://github.com/maximhq/bifrost"
 category = "llm-gateways"
