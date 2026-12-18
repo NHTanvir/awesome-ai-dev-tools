@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**150 tools.** Links last checked on 2026-12-14.
+**151 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -103,6 +103,7 @@ One interface for many model providers, with routing, keys and budgets.
 - [LLM](https://github.com/simonw/llm) - Command line tool and Python library for talking to many language models. Pick it when you want to script models from the shell with plugins. Apache-2.0, self-hostable, free.
 - [OpenRouter](https://openrouter.ai) - Hosted API that gives access to many models with one key. Pick it when you want to try many models quickly without separate accounts. closed source, freemium.
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) - Open source AI gateway with routing, fallbacks and guardrails. Pick it when you want routing and fallbacks across providers. MIT, self-hostable, free.
+- [QCode](https://qcode.cc) - Independent API service for AI coding tools supporting Anthropic Messages, OpenAI and Gemini with one key (from $9/30d or $4/7d). Pick it when you want one hosted key across Claude, GPT, Gemini and Chinese models for Claude Code, Codex CLI, Cursor or Cline. closed source, paid, maintainer.
 
 ## Local Inference
 

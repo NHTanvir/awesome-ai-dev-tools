@@ -1521,6 +1521,19 @@
     "pick_when": "You want type-checked agents in a Pydantic-style codebase."
   },
   {
+    "name": "QCode",
+    "url": "https://qcode.cc",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Independent API service for AI coding tools supporting Anthropic Messages, OpenAI and Gemini with one key (from $9/30d or $4/7d).",
+    "pick_when": "You want one hosted key across Claude, GPT, Gemini and Chinese models for Claude Code, Codex CLI, Cursor or Cline."
+  },
+  {
     "name": "Qdrant",
     "url": "https://github.com/qdrant/qdrant",
     "category": "rag-and-data",
