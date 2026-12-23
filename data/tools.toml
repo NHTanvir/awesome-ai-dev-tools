@@ -1935,3 +1935,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Fruit AI Relay"
+url = "https://www.cscxigua.com/"
+category = "llm-gateways"
+blurb = "Pay-as-you-go AI API relay with one API key for Claude, GPT, Gemini and DeepSeek, OpenAI- and Anthropic-compatible."
+pick_when = "You want one prepaid key for Claude, GPT, Gemini and DeepSeek through OpenAI- or Anthropic-compatible endpoints."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true

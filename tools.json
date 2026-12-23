@@ -546,6 +546,19 @@
     "pick_when": "You need to crawl sites to feed a model."
   },
   {
+    "name": "Fruit AI Relay",
+    "url": "https://www.cscxigua.com/",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Pay-as-you-go AI API relay with one API key for Claude, GPT, Gemini and DeepSeek, OpenAI- and Anthropic-compatible.",
+    "pick_when": "You want one prepaid key for Claude, GPT, Gemini and DeepSeek through OpenAI- or Anthropic-compatible endpoints."
+  },
+  {
     "name": "garak",
     "url": "https://github.com/NVIDIA/garak",
     "category": "evals-and-red-teaming",
