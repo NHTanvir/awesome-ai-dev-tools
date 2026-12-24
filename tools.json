@@ -494,6 +494,19 @@
     "pick_when": "You want Claude Code, Cursor, or Codex to inspect APFS disk growth and safely reclaim Xcode, Docker, and AI tool caches."
   },
   {
+    "name": "Cuewheel",
+    "url": "https://github.com/mavisoh/cuewheel",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Windows radial-menu launcher for CLI coding agents like Claude Code and Codex, with session resume and a prompt library.",
+    "pick_when": "You juggle several CLI coding agents on Windows and want one gesture to switch between them."
+  },
+  {
     "name": "Cursor",
     "url": "https://cursor.com",
     "category": "coding-agents",

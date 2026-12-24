@@ -2133,3 +2133,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Cuewheel"
+url = "https://github.com/mavisoh/cuewheel"
+category = "coding-agents"
+blurb = "Windows radial-menu launcher for CLI coding agents like Claude Code and Codex, with session resume and a prompt library."
+pick_when = "You juggle several CLI coding agents on Windows and want one gesture to switch between them."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = true

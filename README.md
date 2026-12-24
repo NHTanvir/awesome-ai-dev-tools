@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**194 tools.** Links last checked on 2026-12-14.
+**195 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -38,6 +38,7 @@ Assistants and agents that read, edit and run code in your terminal or editor.
 - [Codex CLI](https://github.com/openai/codex) - OpenAI's coding agent for the terminal. Pick it when you use OpenAI models and want an agent in the terminal. Apache-2.0, free.
 - [Continue](https://github.com/continuedev/continue) - Open source assistant for VS Code and JetBrains that works with the model you choose. Pick it when you want chat and autocomplete in your editor with your own models. Apache-2.0, self-hostable, free.
 - [Crush](https://github.com/charmbracelet/crush) - Terminal coding agent with a polished interface that works with many model providers. Pick it when you want a terminal agent with a nice interface and model choice. custom license, self-hostable, free.
+- [Cuewheel](https://github.com/mavisoh/cuewheel) - Windows radial-menu launcher for CLI coding agents like Claude Code and Codex, with session resume and a prompt library. Pick it when you juggle several CLI coding agents on Windows and want one gesture to switch between them. open source, free, maintainer.
 - [Cursor](https://cursor.com) - AI-first code editor built on VS Code. Pick it when you want a polished AI editor and accept a closed, paid product. closed source, freemium.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open source terminal agent for Gemini models. Pick it when you use Gemini models and want an agent in the terminal. Apache-2.0, free.
 - [GitHub Copilot](https://docs.github.com/en/copilot) - GitHub's AI assistant for completions, chat and agent tasks in popular editors. Pick it when you already work on GitHub and want AI inside your editor and pull requests. closed source, freemium.
