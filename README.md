@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**181 tools.** Links last checked on 2026-12-14.
+**182 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -34,6 +34,7 @@ Assistants and agents that read, edit and run code in your terminal or editor.
 
 - [Aider](https://github.com/Aider-AI/aider) - Terminal pair programmer that edits files in your git repository using an LLM. Pick it when you want AI edits as clean git commits from the terminal. Apache-2.0, self-hostable, free.
 - [Claude Code](https://github.com/anthropics/claude-code) - Anthropic's terminal coding agent with subagents, hooks and MCP support. Pick it when you use Claude models and want an agent that works in your repository. closed source, paid.
+- [claude-kk](https://claude.kk666.best) - Desktop client (Xiaohei) by CLAUDECLUB that sets up a ready-to-use Claude Code environment in one click. Pick it when you want Claude Code configured for you instead of wiring up the environment by hand. closed source, paid, maintainer.
 - [Cline](https://github.com/cline/cline) - Coding agent for VS Code that asks before it edits files or runs commands. Pick it when you want an agent inside VS Code with a step-by-step approval flow. Apache-2.0, self-hostable, free.
 - [Codex CLI](https://github.com/openai/codex) - OpenAI's coding agent for the terminal. Pick it when you use OpenAI models and want an agent in the terminal. Apache-2.0, free.
 - [Continue](https://github.com/continuedev/continue) - Open source assistant for VS Code and JetBrains that works with the model you choose. Pick it when you want chat and autocomplete in your editor with your own models. Apache-2.0, self-hostable, free.

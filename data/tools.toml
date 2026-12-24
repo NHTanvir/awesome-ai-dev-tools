@@ -1990,3 +1990,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "claude-kk"
+url = "https://claude.kk666.best"
+category = "coding-agents"
+blurb = "Desktop client (Xiaohei) by CLAUDECLUB that sets up a ready-to-use Claude Code environment in one click."
+pick_when = "You want Claude Code configured for you instead of wiring up the environment by hand."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
