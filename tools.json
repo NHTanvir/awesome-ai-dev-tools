@@ -273,6 +273,19 @@
     "pick_when": "You use Claude models and want an agent that works in your repository."
   },
   {
+    "name": "claude-kk",
+    "url": "https://claude.kk666.best",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Desktop client (Xiaohei) by CLAUDECLUB that sets up a ready-to-use Claude Code environment in one click.",
+    "pick_when": "You want Claude Code configured for you instead of wiring up the environment by hand."
+  },
+  {
     "name": "ClickHouse Loom",
     "url": "https://github.com/ClickHouse/loom",
     "category": "mcp",
