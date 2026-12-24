@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**194 tools.** Links last checked on 2026-12-14.
+**195 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -133,6 +133,7 @@ One interface for many model providers, with routing, keys and budgets.
 - [Kunavo](https://kunavo.com/) - Prepaid gateway for GPT and Claude with OpenAI Chat Completions and Anthropic Messages endpoints. Pick it when you use both the OpenAI and Anthropic SDKs and want to share one prepaid balance. closed source, paid, maintainer.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Proxy and Python SDK that calls many model providers through one OpenAI-style API. Pick it when you want one interface, keys and budgets across providers. custom license, self-hostable, free.
 - [LLM](https://github.com/simonw/llm) - Command line tool and Python library for talking to many language models. Pick it when you want to script models from the shell with plugins. Apache-2.0, self-hostable, free.
+- [MartLLM](https://martllm.com/docs/mcp) - Hosted MCP server and API over a paid market of chat, image, video and speech models. Pick it when you want media models behind one key with a per-request cost ceiling. closed source, paid, maintainer.
 - [NodeHelix](https://nodehelix.io/) - Hosted OpenAI-compatible API for DeepSeek, GLM and Seed chat models, plus Seedream images and Seedance video, on one prepaid key. Pick it when you want DeepSeek, GLM and Seed on one pay-per-use key, topped up by card, QRIS or Indonesian bank transfer. closed source, paid, maintainer.
 - [OpenRouter](https://openrouter.ai) - Hosted API that gives access to many models with one key. Pick it when you want to try many models quickly without separate accounts. closed source, freemium.
 - [Outrun AI](https://outrun.to) - Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription. Pick it when you want one prepaid key for many text, image, video, and speech models without a monthly subscription. closed source, paid, maintainer.

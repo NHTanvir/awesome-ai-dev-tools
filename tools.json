@@ -1313,6 +1313,19 @@
     "pick_when": "You want documents as Markdown for a model."
   },
   {
+    "name": "MartLLM",
+    "url": "https://martllm.com/docs/mcp",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server and API over a paid market of chat, image, video and speech models.",
+    "pick_when": "You want media models behind one key with a per-request cost ceiling."
+  },
+  {
     "name": "Mastra",
     "url": "https://github.com/mastra-ai/mastra",
     "category": "agent-frameworks",

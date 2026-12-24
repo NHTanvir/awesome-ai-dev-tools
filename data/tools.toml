@@ -529,6 +529,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "MartLLM"
+url = "https://martllm.com/docs/mcp"
+category = "llm-gateways"
+blurb = "Hosted MCP server and API over a paid market of chat, image, video and speech models."
+pick_when = "You want media models behind one key with a per-request cost ceiling."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "LiteLLM"
 url = "https://github.com/BerriAI/litellm"
 category = "llm-gateways"
