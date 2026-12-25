@@ -2133,3 +2133,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "PiCode"
+url = "https://picode.ai"
+category = "llm-gateways"
+blurb = "Hosted API that provides usage-based access to multiple AI models."
+pick_when = "You want one usage-based API for multiple AI models."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = false
