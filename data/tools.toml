@@ -1915,6 +1915,17 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "MartLLM"
+url = "https://martllm.com"
+category = "llm-gateways"
+blurb = "Hosted key for image, video, music and audio models behind one MCP server, with each call priced and capped before it is charged."
+pick_when = "You want priced media generation behind an MCP server or a REST call an agent can budget."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "traxy MCP"
 url = "https://github.com/traxy-ai/traxy-plugin"
 category = "mcp"
