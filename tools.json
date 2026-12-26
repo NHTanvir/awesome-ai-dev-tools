@@ -156,6 +156,19 @@
     "pick_when": "You want an agent to find the right blank U.S. form or template and its official source."
   },
   {
+    "name": "Alook",
+    "url": "https://alook.ai",
+    "category": "workflows",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Open-source team chat workspace connecting local Claude Code, Codex, and OpenCode agents via @alook/daemon with zero per-seat fees.",
+    "pick_when": "You want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox."
+  },
+  {
     "name": "Arize Phoenix",
     "url": "https://github.com/Arize-ai/phoenix",
     "category": "observability",
@@ -544,6 +557,19 @@
     "health": "ok",
     "blurb": "Library for training and serving very large models efficiently.",
     "pick_when": "You train across many GPUs and need memory savings."
+  },
+  {
+    "name": "Depot MCP",
+    "url": "https://depot.dev/docs/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server for Depot builds and CI: investigate failed builds, inspect CI runs, compare usage and search the docs.",
+    "pick_when": "You use Depot and want your agent to find out why a build or CI run failed."
   },
   {
     "name": "Dify",
@@ -1456,6 +1482,19 @@
     "pick_when": "You want agents to keep user preferences and facts."
   },
   {
+    "name": "Memory Cloud",
+    "url": "https://www.memcloud.app/",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Shared cloud memory across coding Agents such as Claude Code, Codex and Cursor, with a stdio MCP server for recall and write.",
+    "pick_when": "You want a decision saved in one coding Agent to be recalled later in another."
+  },
+  {
     "name": "Memos MCP",
     "url": "https://memos.day/docs/integrations/mcp/",
     "category": "mcp",
@@ -1610,6 +1649,19 @@
     "health": "unchecked",
     "blurb": "Apache-2.0 CLI for locally verifying signatures and integrity of AI evidence archives.",
     "pick_when": "You need to check an exported NeoMundi evidence archive independently of the originating service."
+  },
+  {
+    "name": "NeuLume OCR",
+    "url": "https://ocr.neulume.ai/en/",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OCR with a local stdio MCP server and 7 Agent Skills for video subtitle OCR (SRT/WebVTT) and batch image OCR.",
+    "pick_when": "You want an agent to extract hardcoded subtitles or text from videos and batches of screenshots."
   },
   {
     "name": "NodeHelix",
@@ -1872,6 +1924,19 @@
     "pick_when": "You want an agent to browse and test web pages."
   },
   {
+    "name": "Portkey Admin MCP",
+    "url": "https://github.com/CodesWhat/portkey-admin-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MCP server for managing Portkey prompts, configs, keys, analytics and governance.",
+    "pick_when": "You run Portkey and want an agent to administer it."
+  },
+  {
     "name": "Portkey Gateway",
     "url": "https://github.com/Portkey-AI/gateway",
     "category": "llm-gateways",
@@ -2000,6 +2065,32 @@
     "health": "ok",
     "blurb": "Open source retrieval engine with deep document understanding.",
     "pick_when": "You want a ready retrieval system for complex documents."
+  },
+  {
+    "name": "ReadAnyDoc",
+    "url": "https://github.com/arpitpatel25/ReadAnyDoc",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Reads PDFs, scans and Office files with a vision model into Markdown or your schema, with the page position of most values.",
+    "pick_when": "You need to check extracted values against the page, or want to self-host behind Reducto client code."
+  },
+  {
+    "name": "RedactMint",
+    "url": "https://redactmint.pages.dev/",
+    "category": "guardrails-and-privacy",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Browser-local PII and secret redactor for AI prompts, logs, CSVs, and .env files with reversible placeholder restore.",
+    "pick_when": "You need to strip secrets and PII locally before pasting logs or prompts into an LLM without installing anything."
   },
   {
     "name": "ReMynd MCP",
@@ -2182,6 +2273,19 @@
     "health": "unchecked",
     "blurb": "Desktop app that runs Claude Code, Codex and Antigravity agents in parallel Git worktrees, with a built-in browser they can drive.",
     "pick_when": "You want one chat to split a job across several coding agents on macOS, or on Windows in beta."
+  },
+  {
+    "name": "Superaligned",
+    "url": "https://github.com/superaligned-to/superaligned",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Memory that Claude Code, Codex, Cursor and other tools share over MCP, stored on your own machine.",
+    "pick_when": "You want what you tell one coding agent to be known by the others, and old facts replaced when they change."
   },
   {
     "name": "Supposing",

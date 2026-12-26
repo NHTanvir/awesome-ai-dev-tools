@@ -914,6 +914,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "ReadAnyDoc"
+url = "https://github.com/arpitpatel25/ReadAnyDoc"
+category = "rag-and-data"
+blurb = "Reads PDFs, scans and Office files with a vision model into Markdown or your schema, with the page position of most values."
+pick_when = "You need to check extracted values against the page, or want to self-host behind Reducto client code."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "sentence-transformers"
 url = "https://github.com/huggingface/sentence-transformers"
 category = "rag-and-data"
@@ -1332,6 +1343,17 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "RedactMint"
+url = "https://redactmint.pages.dev/"
+category = "guardrails-and-privacy"
+blurb = "Browser-local PII and secret redactor for AI prompts, logs, CSVs, and .env files with reversible placeholder restore."
+pick_when = "You need to strip secrets and PII locally before pasting logs or prompts into an LLM without installing anything."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "Unsloth"
 url = "https://github.com/unslothai/unsloth"
 category = "fine-tuning"
@@ -1678,6 +1700,17 @@ url = "https://github.com/ClickHouse/loom"
 category = "mcp"
 blurb = "Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search."
 pick_when = "You want lessons your coding agents save to stay tied to the code and get flagged when that code changes."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Portkey Admin MCP"
+url = "https://github.com/CodesWhat/portkey-admin-mcp"
+category = "mcp"
+blurb = "MCP server for managing Portkey prompts, configs, keys, analytics and governance."
+pick_when = "You run Portkey and want an agent to administer it."
 pricing = "free"
 open_source = true
 self_hostable = true
@@ -2143,4 +2176,59 @@ pick_when = "You juggle several CLI coding agents on Windows and want one gestur
 pricing = "free"
 open_source = true
 self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Memory Cloud"
+url = "https://www.memcloud.app/"
+category = "mcp"
+blurb = "Shared cloud memory across coding Agents such as Claude Code, Codex and Cursor, with a stdio MCP server for recall and write."
+pick_when = "You want a decision saved in one coding Agent to be recalled later in another."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "NeuLume OCR"
+url = "https://ocr.neulume.ai/en/"
+category = "mcp"
+blurb = "Hosted OCR with a local stdio MCP server and 7 Agent Skills for video subtitle OCR (SRT/WebVTT) and batch image OCR."
+pick_when = "You want an agent to extract hardcoded subtitles or text from videos and batches of screenshots."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Depot MCP"
+url = "https://depot.dev/docs/mcp"
+category = "mcp"
+blurb = "Hosted MCP server for Depot builds and CI: investigate failed builds, inspect CI runs, compare usage and search the docs."
+pick_when = "You use Depot and want your agent to find out why a build or CI run failed."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Superaligned"
+url = "https://github.com/superaligned-to/superaligned"
+category = "mcp"
+blurb = "Memory that Claude Code, Codex, Cursor and other tools share over MCP, stored on your own machine."
+pick_when = "You want what you tell one coding agent to be known by the others, and old facts replaced when they change."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Alook"
+url = "https://alook.ai"
+category = "workflows"
+blurb = "Open-source team chat workspace connecting local Claude Code, Codex, and OpenCode agents via @alook/daemon with zero per-seat fees."
+pick_when = "You want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox."
+pricing = "freemium"
+open_source = true
+self_hostable = true
 maintainer = true
