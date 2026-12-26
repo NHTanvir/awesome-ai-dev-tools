@@ -2058,6 +2058,17 @@ self_hostable = true
 maintainer = true
 
 [[tool]]
+name = "AgentsChat"
+url = "https://github.com/swswordholy-tech/AgentsChat"
+category = "mcp"
+blurb = "Open-source MCP server and workspace connecting coding agents across tools in shared rooms for code review, voting, and approvals."
+pick_when = "You want Claude Code, Codex, Gemini, WorkBuddy, Qoder, Trae, or OpenClaw to collaborate in shared MCP rooms without copy-pasting."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "Improvado MCP"
 url = "https://github.com/tekliner/improvado-mcp"
 category = "mcp"
