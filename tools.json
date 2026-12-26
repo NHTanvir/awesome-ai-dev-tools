@@ -1326,6 +1326,19 @@
     "pick_when": "You build AI features in TypeScript and want one framework."
   },
   {
+    "name": "MCP Doctor",
+    "url": "https://github.com/chaladshop/mcp-doctor",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Zero-dependency Python CLI and stdio MCP server that audits MCP handshakes, latency, tool schemas, secret hygiene and Glama readiness.",
+    "pick_when": "You want to benchmark and CI-test local stdio MCP servers for protocol compliance and secret leaks without external dependencies."
+  },
+  {
     "name": "MCP Go SDK",
     "url": "https://github.com/modelcontextprotocol/go-sdk",
     "category": "mcp",

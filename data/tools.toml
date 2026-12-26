@@ -2133,3 +2133,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "MCP Doctor"
+url = "https://github.com/chaladshop/mcp-doctor"
+category = "mcp"
+blurb = "Zero-dependency Python CLI and stdio MCP server that audits MCP handshakes, latency, tool schemas, secret hygiene and Glama readiness."
+pick_when = "You want to benchmark and CI-test local stdio MCP servers for protocol compliance and secret leaks without external dependencies."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
