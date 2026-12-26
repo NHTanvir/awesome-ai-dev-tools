@@ -2067,6 +2067,19 @@
     "pick_when": "You need to check extracted values against the page, or want to self-host behind Reducto client code."
   },
   {
+    "name": "RedactMint",
+    "url": "https://redactmint.pages.dev/",
+    "category": "guardrails-and-privacy",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Browser-local PII and secret redactor for AI prompts, logs, CSVs, and .env files with reversible placeholder restore.",
+    "pick_when": "You need to strip secrets and PII locally before pasting logs or prompts into an LLM without installing anything."
+  },
+  {
     "name": "ReMynd MCP",
     "url": "https://github.com/move37-com/remynd-mcp",
     "category": "mcp",

@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**201 tools.** Links last checked on 2026-12-14.
+**202 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -242,6 +242,7 @@ Validate inputs and outputs, find secrets and protect personal data.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - NVIDIA toolkit for adding programmable rules to conversational systems. Pick it when you want to constrain what a chat application may discuss. custom license, self-hostable, free.
 - [Presidio](https://github.com/data-privacy-stack/presidio) - Detects and anonymises personal data in text and images. Pick it when you must find and mask personal data before it leaves your system. MIT, self-hostable, free.
 - [PurpleLlama](https://github.com/meta-llama/PurpleLlama) - Meta's collection of trust and safety tools and benchmarks for LLMs. Pick it when you want safety classifiers and security benchmarks for open models. custom license, self-hostable, free.
+- [RedactMint](https://redactmint.pages.dev/) - Browser-local PII and secret redactor for AI prompts, logs, CSVs, and .env files with reversible placeholder restore. Pick it when you need to strip secrets and PII locally before pasting logs or prompts into an LLM without installing anything. closed source, freemium, maintainer.
 - [Semgrep](https://github.com/semgrep/semgrep) - Fast static analysis with rules you can write yourself. Pick it when you want to check AI-written code with custom rules. LGPL-2.1, self-hostable, freemium.
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) - Finds and verifies leaked credentials across code and other sources. Pick it when you want leaked keys found and checked for validity. AGPL-3.0, self-hostable, free.
 

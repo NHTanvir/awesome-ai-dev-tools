@@ -1343,6 +1343,17 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "RedactMint"
+url = "https://redactmint.pages.dev/"
+category = "guardrails-and-privacy"
+blurb = "Browser-local PII and secret redactor for AI prompts, logs, CSVs, and .env files with reversible placeholder restore."
+pick_when = "You need to strip secrets and PII locally before pasting logs or prompts into an LLM without installing anything."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "Unsloth"
 url = "https://github.com/unslothai/unsloth"
 category = "fine-tuning"
