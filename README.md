@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**194 tools.** Links last checked on 2026-12-14.
+**195 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -101,6 +101,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth health MCP server and 5 agent skills covering WHO Asia-Pacific cutoffs, clinical calculators, and Vietnam provider lookups. Pick it when you want an agent to check Asia-Pacific clinical metrics or Vietnam care info over Remote MCP without API keys. open source, free, maintainer.
 - [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted OAuth MCP server that lets AI clients query marketing data from a connected Improvado workspace. Pick it when you are building an assistant that compares campaign data across connected ad and analytics sources. closed source, paid, maintainer.
 - [Magic Hour MCP](https://github.com/magichourhq/magic-hour-mcp) - Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API. Pick it when you want coding or creative agents to generate or edit video, image, and audio assets over Remote MCP. open source, freemium, maintainer.
+- [MCP Doctor](https://github.com/chaladshop/mcp-doctor) - Zero-dependency Python CLI and stdio MCP server that audits MCP handshakes, latency, tool schemas, secret hygiene and Glama readiness. Pick it when you want to benchmark and CI-test local stdio MCP servers for protocol compliance and secret leaks without external dependencies. open source, self-hostable, free, maintainer.
 - [MCP Go SDK](https://github.com/modelcontextprotocol/go-sdk) - Official Go SDK for the Model Context Protocol. Pick it when you build MCP servers or clients in Go. custom license, self-hostable, free.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Visual tool for testing and debugging MCP servers. Pick it when you are developing an MCP server and want to try its tools. custom license, self-hostable, free.
 - [MCP Java SDK](https://github.com/modelcontextprotocol/java-sdk) - Official Java SDK for the Model Context Protocol. Pick it when you build MCP servers or clients on the JVM. MIT, self-hostable, free.
