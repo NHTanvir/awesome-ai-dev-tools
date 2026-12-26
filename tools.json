@@ -65,6 +65,19 @@
     "pick_when": "You want to replay agent sessions and track cost."
   },
   {
+    "name": "AgentsChat",
+    "url": "https://github.com/swswordholy-tech/AgentsChat",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Open-source MCP server and workspace connecting coding agents across tools in shared rooms for code review, voting, and approvals.",
+    "pick_when": "You want Claude Code, Codex, Gemini, WorkBuddy, Qoder, Trae, or OpenClaw to collaborate in shared MCP rooms without copy-pasting."
+  },
+  {
     "name": "Agno",
     "url": "https://github.com/agno-agi/agno",
     "category": "agent-frameworks",

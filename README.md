@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**203 tools.** Links last checked on 2026-12-14.
+**204 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -85,6 +85,7 @@ Libraries for building agents, calling models and getting structured output.
 Servers, SDKs and tools for the Model Context Protocol (MCP).
 
 - [A7s Analytics](https://a7s.ai/docs/mcp) - Hosted Remote MCP server for web analytics, AI crawler tracking, Search Console SEO, and revenue attribution over Streamable HTTP. Pick it when you want coding agents to query live site traffic, AI bot visits, SEO queries, and revenue via OAuth 2.1 or an API key. closed source, freemium, maintainer.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source MCP server and workspace connecting coding agents across tools in shared rooms for code review, voting, and approvals. Pick it when you want Claude Code, Codex, Gemini, WorkBuddy, Qoder, Trae, or OpenClaw to collaborate in shared MCP rooms without copy-pasting. open source, self-hostable, freemium, maintainer.
 - [AI Fusion One](https://theaiworldnetwork.com) - Hosted remote MCP server and pay-per-call API with 366 live services for company and product lookups, supplier checks and public data. Pick it when you want an agent to pull sourced company, supplier or public-data evidence through one remote MCP endpoint. closed source, freemium, maintainer.
 - [All AI Data API](https://allai-api.allaihq.workers.dev) - Hosted remote MCP server and API with 1,000+ tools for PDF and Word documents, invoices, quotes and small-business calculators. Pick it when you want an agent to produce finished documents, invoices or quotes, with a free daily trial and prepaid credits. closed source, freemium, maintainer.
 - [ALL AI FORMS](https://allaiforms.com) - Hosted remote MCP server and free read-only API for 7,727 blank U.S. government and court forms, templates and guides. Pick it when you want an agent to find the right blank U.S. form or template and its official source. closed source, freemium, maintainer.
