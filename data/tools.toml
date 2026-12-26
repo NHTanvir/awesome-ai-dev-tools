@@ -2133,3 +2133,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "DropRouter"
+url = "https://droprouter.com/"
+category = "llm-gateways"
+blurb = "Hosted prepaid API for GPT, Claude, Gemini and other text, image and video models through OpenAI and Anthropic clients."
+pick_when = "You want to see each model's live price and switch models in Claude Code, Codex or your own app with one key."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
