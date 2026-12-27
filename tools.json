@@ -1326,6 +1326,19 @@
     "pick_when": "You want one tool for app and LLM traces in Python."
   },
   {
+    "name": "Lukas Labs Guardrails Playground",
+    "url": "https://lukaslabs.top/playground",
+    "category": "guardrails-and-privacy",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Client-side browser sandbox and MCP guardrails for e-commerce claims, C2PA/DQT photo forensics, AI GEO, 3-way PO math and Supabase RLS.",
+    "pick_when": "You want deterministic, zero-upload compliance, forensics or Supabase RLS checks in the browser before wiring optional paid Apify MCP tools."
+  },
+  {
     "name": "Magic Hour MCP",
     "url": "https://github.com/magichourhq/magic-hour-mcp",
     "category": "mcp",

@@ -2276,3 +2276,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Lukas Labs Guardrails Playground"
+url = "https://lukaslabs.top/playground"
+category = "guardrails-and-privacy"
+blurb = "Client-side browser sandbox and MCP guardrails for e-commerce claims, C2PA/DQT photo forensics, AI GEO, 3-way PO math and Supabase RLS."
+pick_when = "You want deterministic, zero-upload compliance, forensics or Supabase RLS checks in the browser before wiring optional paid Apify MCP tools."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true

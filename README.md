@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**207 tools.** Links last checked on 2026-12-14.
+**208 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -243,6 +243,7 @@ Validate inputs and outputs, find secrets and protect personal data.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Scans repositories for hard-coded secrets. Pick it when you want to stop secrets from reaching your repository. MIT, self-hostable, free.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Framework for validating and correcting model inputs and outputs. Pick it when you want validators on model output with automatic retries. Apache-2.0, self-hostable, free.
 - [Invariant](https://github.com/invariantlabs-ai/invariant) - Rule-based guardrails and analysis for agent traces and tool use. Pick it when you want to enforce rules on what an agent may do. Apache-2.0, self-hostable, free.
+- [Lukas Labs Guardrails Playground](https://lukaslabs.top/playground) - Client-side browser sandbox and MCP guardrails for e-commerce claims, C2PA/DQT photo forensics, AI GEO, 3-way PO math and Supabase RLS. Pick it when you want deterministic, zero-upload compliance, forensics or Supabase RLS checks in the browser before wiring optional paid Apify MCP tools. closed source, freemium, maintainer.
 - [Mario Radar](https://github.com/SimplibotAI/mario-plugin) - Plugin and MCP server that alert a coding agent to breaches and flaws in the services and packages a project uses. Pick it when you want your coding agent to hear about a vendor breach and act on it. open source, freemium, maintainer.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - NVIDIA toolkit for adding programmable rules to conversational systems. Pick it when you want to constrain what a chat application may discuss. custom license, self-hostable, free.
 - [Presidio](https://github.com/data-privacy-stack/presidio) - Detects and anonymises personal data in text and images. Pick it when you must find and mask personal data before it leaves your system. MIT, self-hostable, free.
