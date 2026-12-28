@@ -2364,3 +2364,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "sharp-poly-cli"
+url = "https://github.com/adityawirawan002/sharp-poly-cli"
+category = "mcp"
+blurb = "Zero-dependency MIT CLI and 11-tool stdio MCP server for Polymarket CLOB V2 whales, UMA disputes, and 89 Perps markets."
+pick_when = "You want AI agents to query live Polymarket whales, 89 Perps funding rates, and unsigned CLOB V2 orders without API keys."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true

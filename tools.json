@@ -2327,6 +2327,19 @@
     "pick_when": "You need high-performance serving with structured generation."
   },
   {
+    "name": "sharp-poly-cli",
+    "url": "https://github.com/adityawirawan002/sharp-poly-cli",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Zero-dependency MIT CLI and 11-tool stdio MCP server for Polymarket CLOB V2 whales, UMA disputes, and 89 Perps markets.",
+    "pick_when": "You want AI agents to query live Polymarket whales, 89 Perps funding rates, and unsigned CLOB V2 orders without API keys."
+  },
+  {
     "name": "Skyvern",
     "url": "https://github.com/Skyvern-AI/skyvern",
     "category": "browser-agents",
