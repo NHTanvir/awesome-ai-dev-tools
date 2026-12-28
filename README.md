@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**207 tools.** Links last checked on 2026-12-14.
+**208 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -126,6 +126,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [SafeCLI](https://safecli.org/docs/agents) - Hosted MCP server that checks public DNS and website entry and reports when each website check ran. Pick it when you need to tell whether the observation in a release report predates your deployment. closed source, freemium, maintainer.
 - [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) - Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data. Pick it when you want an agent to read public web data as JSON through one API key instead of running scrapers. open source, freemium, maintainer.
 - [Superaligned](https://github.com/superaligned-to/superaligned) - Memory that Claude Code, Codex, Cursor and other tools share over MCP, stored on your own machine. Pick it when you want what you tell one coding agent to be known by the others, and old facts replaced when they change. open source, self-hostable, freemium, maintainer.
+- [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp) - Zero-auth read-only MCP server comparing 17-model LLM API rates, >272K context cliffs, cache breakevens, and 28 error codes. Pick it when you want coding agents to audit live token costs, context-cliff exposure, and HTTP 400/429/529 provider errors without API keys or external dependencies. open source, self-hostable, free, maintainer.
 - [Taskade CLI](https://github.com/taskade/cli) - CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection. Pick it when you want to connect a coding client to Taskade with one command and see the change before it is made. open source, freemium, maintainer.
 - [traxy MCP](https://github.com/traxy-ai/traxy-plugin) - Hosted OAuth MCP server and agent plugin for traxy, an AI GTM engine for B2B prospecting, lead discovery and outbound. Pick it when you want your AI agent to find qualified B2B leads, manage ICP scoring, and run LinkedIn and email outbound via MCP. closed source, freemium, maintainer.
 - [ZeroLog Payment Monitor MCP](https://payment-monitor.zerolog.ch/) - Hosted read-only MCP server tracking live Swiss and European payment rail status (TWINT, SIC, SEPA, T2, TIPS). Pick it when you want an agent to check live Swiss or European payment outages from official status feeds without an API key. closed source, free, maintainer.

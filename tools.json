@@ -2353,6 +2353,19 @@
     "pick_when": "You want to compare rerankers, retriever configs or prompts without relevance labels and see where the judge cannot tell them apart."
   },
   {
+    "name": "SuZhe AI Pricing MCP",
+    "url": "https://github.com/suzhe-ai/ai-pricing-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Zero-auth read-only MCP server comparing 17-model LLM API rates, >272K context cliffs, cache breakevens, and 28 error codes.",
+    "pick_when": "You want coding agents to audit live token costs, context-cliff exposure, and HTTP 400/429/529 provider errors without API keys or external dependencies."
+  },
+  {
     "name": "SWE-agent",
     "url": "https://github.com/SWE-agent/SWE-agent",
     "category": "coding-agents",

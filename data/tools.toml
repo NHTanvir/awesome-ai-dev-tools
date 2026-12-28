@@ -2276,3 +2276,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "SuZhe AI Pricing MCP"
+url = "https://github.com/suzhe-ai/ai-pricing-mcp"
+category = "mcp"
+blurb = "Zero-auth read-only MCP server comparing 17-model LLM API rates, >272K context cliffs, cache breakevens, and 28 error codes."
+pick_when = "You want coding agents to audit live token costs, context-cliff exposure, and HTTP 400/429/529 provider errors without API keys or external dependencies."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
