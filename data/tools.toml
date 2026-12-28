@@ -2364,3 +2364,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "LLM Skill Factory"
+url = "https://github.com/Mine-FNL/LLM-Skill-Factory-Tool"
+category = "evals-and-red-teaming"
+blurb = "Local studio and CLI that writes SKILL.md files and measures whether each skill beats the base model on a held-out prompt set."
+pick_when = "You want a bootstrap confidence interval on a skill's lift before you ship it."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true

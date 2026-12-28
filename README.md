@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**215 tools.** Links last checked on 2026-12-14.
+**216 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -215,6 +215,7 @@ Measure model and application quality, and test them for weaknesses.
 - [Giskard](https://github.com/Giskard-AI/giskard-oss) - Open source library for testing and scanning models and LLM agents. Pick it when you want automated scans for hallucination and bias. Apache-2.0, self-hostable, free.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) - Framework from the UK AI Security Institute for evaluating models and agents. Pick it when you want a well-structured eval framework with agent support. MIT, self-hostable, free.
 - [lighteval](https://github.com/huggingface/lighteval) - Hugging Face's toolkit for evaluating language models. Pick it when you want a fast, flexible evaluation toolkit. MIT, self-hostable, free.
+- [LLM Skill Factory](https://github.com/Mine-FNL/LLM-Skill-Factory-Tool) - Local studio and CLI that writes SKILL.md files and measures whether each skill beats the base model on a held-out prompt set. Pick it when you want a bootstrap confidence interval on a skill's lift before you ship it. open source, self-hostable, free, maintainer.
 - [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) - Standard framework for running language models on many benchmarks. Pick it when you want to compare models on established benchmarks. MIT, self-hostable, free.
 - [OpenAI Evals](https://github.com/openai/evals) - Framework and registry for evaluating language models. Pick it when you want a ready set of eval patterns to adapt. custom license, free.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Tool for testing prompts and models and red teaming applications from the command line. Pick it when you want repeatable prompt tests that run in CI. MIT, self-hostable, free.

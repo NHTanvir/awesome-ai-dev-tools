@@ -1326,6 +1326,19 @@
     "pick_when": "You want to script models from the shell with plugins."
   },
   {
+    "name": "LLM Skill Factory",
+    "url": "https://github.com/Mine-FNL/LLM-Skill-Factory-Tool",
+    "category": "evals-and-red-teaming",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local studio and CLI that writes SKILL.md files and measures whether each skill beats the base model on a held-out prompt set.",
+    "pick_when": "You want a bootstrap confidence interval on a skill's lift before you ship it."
+  },
+  {
     "name": "LM Studio",
     "url": "https://lmstudio.ai",
     "category": "local-inference",
