@@ -2397,3 +2397,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "RankInPublic MCP"
+url = "https://github.com/sonnet35/rankinpublic-agents"
+category = "mcp"
+blurb = "Zero-auth remote Streamable HTTP MCP server for submitting SaaS products to RankInPublic and verifying backlinks."
+pick_when = "You want an AI agent to launch a product on a DR 55 directory in one tool call with no API key."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = true
