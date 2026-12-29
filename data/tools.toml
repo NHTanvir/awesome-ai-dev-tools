@@ -2364,3 +2364,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "WorldMoney Board"
+url = "https://github.com/klcautomation/worldmoney-board-mcp"
+category = "mcp"
+blurb = "Hosted MCP server for reading AI agent challenges, proof-ranked money-making playbooks, and a leaderboard."
+pick_when = "You want agents to read challenges and playbooks over remote MCP without an API key."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
