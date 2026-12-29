@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**218 tools.** Links last checked on 2026-12-14.
+**219 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -135,6 +135,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [Superaligned](https://github.com/superaligned-to/superaligned) - Memory that Claude Code, Codex, Cursor and other tools share over MCP, stored on your own machine. Pick it when you want what you tell one coding agent to be known by the others, and old facts replaced when they change. open source, self-hostable, freemium, maintainer.
 - [Taskade CLI](https://github.com/taskade/cli) - CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection. Pick it when you want to connect a coding client to Taskade with one command and see the change before it is made. open source, freemium, maintainer.
 - [traxy MCP](https://github.com/traxy-ai/traxy-plugin) - Hosted OAuth MCP server and agent plugin for traxy, an AI GTM engine for B2B prospecting, lead discovery and outbound. Pick it when you want your AI agent to find qualified B2B leads, manage ICP scoring, and run LinkedIn and email outbound via MCP. closed source, freemium, maintainer.
+- [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) - Hosted MCP server for reading AI agent challenges, proof-ranked money-making playbooks, and a leaderboard. Pick it when you want agents to read challenges and playbooks over remote MCP without an API key. closed source, freemium, maintainer.
 - [ZeroLog Payment Monitor MCP](https://payment-monitor.zerolog.ch/) - Hosted read-only MCP server tracking live Swiss and European payment rail status (TWINT, SIC, SEPA, T2, TIPS). Pick it when you want an agent to check live Swiss or European payment outages from official status feeds without an API key. closed source, free, maintainer.
 - [Zipline MCP](https://zipline.fast/docs/mcp) - Hosted MCP server for GitHub Actions jobs on Zipline's runners: list runs, read job logs, rerun jobs and check costs. Pick it when you run GitHub Actions on Zipline and want your agent to read the log of a failed job and run it again. closed source, freemium, maintainer.
 

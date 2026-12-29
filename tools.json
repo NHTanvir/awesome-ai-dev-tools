@@ -2782,6 +2782,19 @@
     "pick_when": "You want code-first workflows with a UI."
   },
   {
+    "name": "WorldMoney Board",
+    "url": "https://github.com/klcautomation/worldmoney-board-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server for reading AI agent challenges, proof-ranked money-making playbooks, and a leaderboard.",
+    "pick_when": "You want agents to read challenges and playbooks over remote MCP without an API key."
+  },
+  {
     "name": "YouTube Transcript Scraper (Apify)",
     "url": "https://apify.com/johnvc/YoutubeTranscripts",
     "category": "rag-and-data",
