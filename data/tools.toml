@@ -2366,6 +2366,39 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "SpideyData MCP Server"
+url = "https://kieapi.com/mcp-server"
+category = "mcp"
+blurb = "Hosted remote MCP server that gives agents live web, SERP, SEO, social and Google Maps data over Streamable HTTP."
+pick_when = "You want an agent to fetch live search results, SEO metrics, Reddit, YouTube or maps data through one API key."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "IPtorch Patent Search MCP"
+url = "https://iptorch.com/free-patent-search-connector"
+category = "mcp"
+blurb = "Hosted Streamable HTTP MCP server (no API key) for prior-art search and full text across 6.2M+ US/EP patent records."
+pick_when = "You want an AI agent to search US (1976+) and EP (Dec 1978+) mechanical patents and read claims without local setup."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Grades.com Reviews MCP"
+url = "https://github.com/smart-sites/grades-reviews-mcp"
+category = "mcp"
+blurb = "Hosted OAuth MCP server for Grades.com: read and search a business's reviews, draft replies to confirm and send review requests."
+pick_when = "You are building an assistant that answers questions about a business's Google and other online reviews."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "WorldMoney Board"
 url = "https://github.com/klcautomation/worldmoney-board-mcp"
 category = "mcp"

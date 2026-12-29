@@ -884,6 +884,19 @@
     "pick_when": "You want local chat without a GPU."
   },
   {
+    "name": "Grades.com Reviews MCP",
+    "url": "https://github.com/smart-sites/grades-reviews-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OAuth MCP server for Grades.com: read and search a business's reviews, draft replies to confirm and send review requests.",
+    "pick_when": "You are building an assistant that answers questions about a business's Google and other online reviews."
+  },
+  {
     "name": "Groundsocial",
     "url": "https://groundsocial.dev",
     "category": "rag-and-data",
@@ -1038,6 +1051,19 @@
     "health": "ok",
     "blurb": "Rule-based guardrails and analysis for agent traces and tool use.",
     "pick_when": "You want to enforce rules on what an agent may do."
+  },
+  {
+    "name": "IPtorch Patent Search MCP",
+    "url": "https://iptorch.com/free-patent-search-connector",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted Streamable HTTP MCP server (no API key) for prior-art search and full text across 6.2M+ US/EP patent records.",
+    "pick_when": "You want an AI agent to search US (1976+) and EP (Dec 1978+) mechanical patents and read claims without local setup."
   },
   {
     "name": "Jan",
@@ -2364,6 +2390,19 @@
     "health": "unchecked",
     "blurb": "Social media data API that returns public profiles, posts, comments and transcripts as JSON.",
     "pick_when": "You want live public social media data for an agent or app, with no scrapers to run."
+  },
+  {
+    "name": "SpideyData MCP Server",
+    "url": "https://kieapi.com/mcp-server",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server that gives agents live web, SERP, SEO, social and Google Maps data over Streamable HTTP.",
+    "pick_when": "You want an agent to fetch live search results, SEO metrics, Reddit, YouTube or maps data through one API key."
   },
   {
     "name": "Stagehand",
