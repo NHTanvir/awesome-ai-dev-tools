@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**218 tools.** Links last checked on 2026-12-14.
+**219 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -131,6 +131,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd. Pick it when you want your coding agent to look up what you saw on screen earlier while working. open source, self-hostable, free, maintainer.
 - [SafeCLI](https://safecli.org/docs/agents) - Hosted MCP server that checks public DNS and website entry and reports when each website check ran. Pick it when you need to tell whether the observation in a release report predates your deployment. closed source, freemium, maintainer.
 - [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) - Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data. Pick it when you want an agent to read public web data as JSON through one API key instead of running scrapers. open source, freemium, maintainer.
+- [Shuka Price](https://github.com/xwdeshenghuo/shuka-price) - Read-only MCP server comparing AI subscription prices across Chinese market samples. Pick it when you want current ChatGPT Plus, Claude Pro or Gemini street prices in China. open source, self-hostable, free, maintainer.
 - [SpideyData MCP Server](https://kieapi.com/mcp-server) - Hosted remote MCP server that gives agents live web, SERP, SEO, social and Google Maps data over Streamable HTTP. Pick it when you want an agent to fetch live search results, SEO metrics, Reddit, YouTube or maps data through one API key. closed source, freemium, maintainer.
 - [Superaligned](https://github.com/superaligned-to/superaligned) - Memory that Claude Code, Codex, Cursor and other tools share over MCP, stored on your own machine. Pick it when you want what you tell one coding agent to be known by the others, and old facts replaced when they change. open source, self-hostable, freemium, maintainer.
 - [Taskade CLI](https://github.com/taskade/cli) - CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection. Pick it when you want to connect a coding client to Taskade with one command and see the change before it is made. open source, freemium, maintainer.

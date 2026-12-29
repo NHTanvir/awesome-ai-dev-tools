@@ -2397,3 +2397,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Shuka Price"
+url = "https://github.com/xwdeshenghuo/shuka-price"
+category = "mcp"
+blurb = "Read-only MCP server comparing AI subscription prices across Chinese market samples."
+pick_when = "You want current ChatGPT Plus, Claude Pro or Gemini street prices in China."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
