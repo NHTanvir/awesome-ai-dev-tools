@@ -386,6 +386,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "Altworthy"
+url = "https://altworthy.com/agents"
+category = "mcp"
+blurb = "Hosted MCP server for finding alternatives to Big Tech apps and checking product ownership."
+pick_when = "You want your agent to compare pricing, licensing and owners against dated sources."
+pricing = "free"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "MCP Servers"
 url = "https://github.com/modelcontextprotocol/servers"
 category = "mcp"

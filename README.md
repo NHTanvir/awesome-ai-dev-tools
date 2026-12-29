@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**218 tools.** Links last checked on 2026-12-14.
+**219 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -89,6 +89,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [AI Fusion One](https://theaiworldnetwork.com) - Hosted remote MCP server and pay-per-call API with 366 live services for company and product lookups, supplier checks and public data. Pick it when you want an agent to pull sourced company, supplier or public-data evidence through one remote MCP endpoint. closed source, freemium, maintainer.
 - [All AI Data API](https://allai-api.allaihq.workers.dev) - Hosted remote MCP server and API with 1,000+ tools for PDF and Word documents, invoices, quotes and small-business calculators. Pick it when you want an agent to produce finished documents, invoices or quotes, with a free daily trial and prepaid credits. closed source, freemium, maintainer.
 - [ALL AI FORMS](https://allaiforms.com) - Hosted remote MCP server and free read-only API for 7,727 blank U.S. government and court forms, templates and guides. Pick it when you want an agent to find the right blank U.S. form or template and its official source. closed source, freemium, maintainer.
+- [Altworthy](https://altworthy.com/agents) - Hosted MCP server for finding alternatives to Big Tech apps and checking product ownership. Pick it when you want your agent to compare pricing, licensing and owners against dated sources. closed source, free, maintainer.
 - [Appcanto MCP](https://github.com/Younkyum/appcanto-mcp) - Remote Streamable HTTP MCP server (21 tools, Bearer auth) querying App Store Connect, Google Play, AdMob, AdSense and GA4. Pick it when you ship iOS or Android apps and want Claude Code or Cursor to query unified store sales, ad revenue and GA4 metrics. closed source, freemium, maintainer.
 - [Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp) - Hosted MCP server for B2B sales outreach: account research, verified contact enrichment and multichannel sequences, over OAuth. Pick it when you want an AI assistant to query account research, enrich leads, draft outbound sequences, and manage CRM records with human approval before anything is sent. closed source, freemium, maintainer.
 - [BlenderAPI](https://blenderapi.com/mcp) - Hosted MCP server that renders .blend files with Blender Cycles on NVIDIA GPUs, with free quotes and a hard spend cap. Pick it when you want a coding agent to render a finished Blender scene without running a GPU yourself, and to stop at a quoted spending limit. closed source, paid, maintainer.

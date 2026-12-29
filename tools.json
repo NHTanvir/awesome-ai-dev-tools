@@ -195,6 +195,19 @@
     "pick_when": "You want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox."
   },
   {
+    "name": "Altworthy",
+    "url": "https://altworthy.com/agents",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server for finding alternatives to Big Tech apps and checking product ownership.",
+    "pick_when": "You want your agent to compare pricing, licensing and owners against dated sources."
+  },
+  {
     "name": "Appcanto MCP",
     "url": "https://github.com/Younkyum/appcanto-mcp",
     "category": "mcp",
