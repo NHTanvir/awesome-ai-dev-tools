@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**218 tools.** Links last checked on 2026-12-14.
+**219 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -102,6 +102,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [Enhanciar](https://github.com/enhanciar/enhanciar-mcp) - Hosted MCP server for a company brain that answers from Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link. Pick it when you want Claude or Cursor to ask what your team already decided and get the thread or PR behind it. closed source, paid, maintainer.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - High-level Python framework for building MCP servers quickly. Pick it when you want the shortest path to a Python MCP server. Apache-2.0, self-hostable, free.
 - [FinHot](https://finhot.wangdada8208.xyz/en/agent) - Hosted read-only MCP server and OpenAPI 3.1 API for bilingual (EN/ZH) financial news, event timelines, and periodic briefings. Pick it when you want agents to pull current bilingual financial news and briefings anonymously with zero API keys. closed source, free, maintainer.
+- [FlashAlpha MCP](https://flashalpha.com/docs/mcp) - Hosted MCP server for options analytics on US stocks, ETFs and CME futures: gamma exposure, key levels, volatility surfaces and Greeks. Pick it when you want an agent to query options exposure, key levels or volatility surfaces over Streamable HTTP. closed source, freemium, maintainer.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for repositories, issues and pull requests. Pick it when you want an agent to work with GitHub through MCP. MIT, self-hostable, free.
 - [Grades.com Reviews MCP](https://github.com/smart-sites/grades-reviews-mcp) - Hosted OAuth MCP server for Grades.com: read and search a business's reviews, draft replies to confirm and send review requests. Pick it when you are building an assistant that answers questions about a business's Google and other online reviews. closed source, paid, maintainer.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth health MCP server and 5 agent skills covering WHO Asia-Pacific cutoffs, clinical calculators, and Vietnam provider lookups. Pick it when you want an agent to check Asia-Pacific clinical metrics or Vietnam care info over Remote MCP without API keys. open source, free, maintainer.

@@ -2397,3 +2397,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "FlashAlpha MCP"
+url = "https://flashalpha.com/docs/mcp"
+category = "mcp"
+blurb = "Hosted MCP server for options analytics on US stocks, ETFs and CME futures: gamma exposure, key levels, volatility surfaces and Greeks."
+pick_when = "You want an agent to query options exposure, key levels or volatility surfaces over Streamable HTTP."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
