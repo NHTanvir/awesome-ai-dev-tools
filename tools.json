@@ -1183,6 +1183,19 @@
     "pick_when": "You want a self-hosted gateway with hard or soft budgets, roles, and audit logs."
   },
   {
+    "name": "Keenable",
+    "url": "https://keenable.ai",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Web search API for AI agents, with page fetch to Markdown and a hosted MCP server that works without an API key.",
+    "pick_when": "You want an agent to search the live web and read pages, and to try it before signing up."
+  },
+  {
     "name": "Kilo Code",
     "url": "https://github.com/Kilo-Org/kilocode",
     "category": "coding-agents",

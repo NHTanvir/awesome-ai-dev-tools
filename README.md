@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**233 tools.** Links last checked on 2026-12-14.
+**234 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -199,6 +199,7 @@ Vector search, document parsing, crawling and memory for retrieval.
 - [Forgetless](https://github.com/pzzaworks/forgetless) - Rust library, HTTP server and MCP server that ranks and chunks files, PDFs and code to fit a token budget. Pick it when you need to fit large documents into a fixed context budget without calling a hosted API. open source, self-hostable, free, maintainer.
 - [GetYouTubeTranscript](https://getyoutubetranscript.com) - YouTube transcript API and hosted MCP server: timestamped captions in any available language, plus YouTube search and channel listings. Pick it when you need YouTube video transcripts and video search in an agent or RAG pipeline through one API key. closed source, freemium, maintainer.
 - [Groundsocial](https://groundsocial.dev) - Social and web data API with a hosted MCP server: public posts, comments and profiles from Reddit, X, TikTok and 80+ platforms as JSON. Pick it when you want an agent to read public social data over MCP or REST with one key and pay-per-call credits. closed source, freemium, maintainer.
+- [Keenable](https://keenable.ai) - Web search API for AI agents, with page fetch to Markdown and a hosted MCP server that works without an API key. Pick it when you want an agent to search the live web and read pages, and to try it before signing up. closed source, freemium, maintainer.
 - [LanceDB](https://github.com/lancedb/lancedb) - Embedded vector database built on the Lance data format. Pick it when you want an embedded store that works on local files. Apache-2.0, self-hostable, free.
 - [LightRAG](https://github.com/HKUDS/LightRAG) - Graph-based retrieval-augmented generation that is simple and fast. Pick it when you want retrieval that uses a knowledge graph. MIT, self-hostable, free.
 - [Marker](https://github.com/datalab-to/marker) - Converts PDFs and images to Markdown or JSON with good layout handling. Pick it when you want high-quality PDF to Markdown conversion. Apache-2.0, self-hostable, free.
