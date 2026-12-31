@@ -2626,6 +2626,19 @@
     "pick_when": "You want what you tell one coding agent to be known by the others, and old facts replaced when they change."
   },
   {
+    "name": "SuperToken",
+    "url": "https://supertoken.id",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Prepaid multi-model AI API with OpenAI- and Anthropic-compatible endpoints and one key for 20 models.",
+    "pick_when": "You want one prepaid key for several model families, paid once with QRIS, Indonesian virtual accounts or USDC."
+  },
+  {
     "name": "Supposing",
     "url": "https://github.com/simulplatform-ai/supposing",
     "category": "evals-and-red-teaming",

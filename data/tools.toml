@@ -2311,6 +2311,17 @@ self_hostable = true
 maintainer = true
 
 [[tool]]
+name = "SuperToken"
+url = "https://supertoken.id"
+category = "llm-gateways"
+blurb = "Prepaid multi-model AI API with OpenAI- and Anthropic-compatible endpoints and one key for 20 models."
+pick_when = "You want one prepaid key for several model families, paid once with QRIS, Indonesian virtual accounts or USDC."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "Appcanto MCP"
 url = "https://github.com/Younkyum/appcanto-mcp"
 category = "mcp"

@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**233 tools.** Links last checked on 2026-12-14.
+**234 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -164,6 +164,7 @@ One interface for many model providers, with routing, keys and budgets.
 - [OpenRouter](https://openrouter.ai) - Hosted API that gives access to many models with one key. Pick it when you want to try many models quickly without separate accounts. closed source, freemium.
 - [Outrun AI](https://outrun.to) - Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription. Pick it when you want one prepaid key for many text, image, video, and speech models without a monthly subscription. closed source, paid, maintainer.
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) - Open source AI gateway with routing, fallbacks and guardrails. Pick it when you want routing and fallbacks across providers. MIT, self-hostable, free.
+- [SuperToken](https://supertoken.id) - Prepaid multi-model AI API with OpenAI- and Anthropic-compatible endpoints and one key for 20 models. Pick it when you want one prepaid key for several model families, paid once with QRIS, Indonesian virtual accounts or USDC. closed source, paid, maintainer.
 
 ## Local Inference
 
