@@ -2562,3 +2562,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Google Jobs Scraper (Apify)"
+url = "https://apify.com/johnvc/google-jobs-scraper"
+category = "mcp"
+blurb = "Unofficial Google Jobs scraper with a hosted MCP endpoint: listings with title, company, location, salary and apply links as JSON."
+pick_when = "You want an agent to search job listings by keyword and location without running its own scraper."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
