@@ -584,6 +584,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "GoModel"
+url = "https://github.com/ENTERPILOT/GoModel"
+category = "llm-gateways"
+blurb = "Self-hosted AI gateway written in Go with OpenAI-, Anthropic- and Gemini-compatible APIs, budgets and cost tracking."
+pick_when = "You want one self-hosted gateway that OpenAI, Anthropic and Gemini clients can all call."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "LLM"
 url = "https://github.com/simonw/llm"
 category = "llm-gateways"

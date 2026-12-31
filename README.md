@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**233 tools.** Links last checked on 2026-12-14.
+**234 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -155,6 +155,7 @@ One interface for many model providers, with routing, keys and budgets.
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway written in Go that exposes OpenAI- and Anthropic-compatible endpoints, with upstream key pooling and failover. Pick it when you want to run your own gateway with key pools, rate limits, and prepaid usage billing. open source, self-hostable, free, maintainer.
 - [Bifrost](https://github.com/maximhq/bifrost) - Fast gateway written in Go that unifies access to many model providers. Pick it when you want a low-overhead gateway you run yourself. Apache-2.0, self-hostable, free.
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Hosted gateway that adds caching, rate limits and analytics to model calls. Pick it when you already use Cloudflare and want caching and analytics. closed source, freemium.
+- [GoModel](https://github.com/ENTERPILOT/GoModel) - Self-hosted AI gateway written in Go with OpenAI-, Anthropic- and Gemini-compatible APIs, budgets and cost tracking. Pick it when you want one self-hosted gateway that OpenAI, Anthropic and Gemini clients can all call. open source, self-hostable, free, maintainer.
 - [Heli](https://getheli.ru/) - Hosted OpenAI-compatible API for more than 450 models, usable from Russia without a VPN, plus free models at getheli.ru/free. Pick it when you want one OpenAI-compatible key billed in rubles, usable from Russia without a VPN, with free models for tests and prototypes. closed source, paid, maintainer.
 - [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted MIT Rust AI gateway. Apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change the base URL and key. Pick it when you want a self-hosted gateway with hard or soft budgets, roles, and audit logs. open source, self-hostable, free, maintainer.
 - [Kunavo](https://kunavo.com/) - Prepaid gateway for GPT and Claude with OpenAI Chat Completions and Anthropic Messages endpoints. Pick it when you use both the OpenAI and Anthropic SDKs and want to share one prepaid balance. closed source, paid, maintainer.

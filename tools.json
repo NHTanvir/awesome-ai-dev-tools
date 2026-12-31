@@ -910,6 +910,19 @@
     "pick_when": "You want to stop secrets from reaching your repository."
   },
   {
+    "name": "GoModel",
+    "url": "https://github.com/ENTERPILOT/GoModel",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Self-hosted AI gateway written in Go with OpenAI-, Anthropic- and Gemini-compatible APIs, budgets and cost tracking.",
+    "pick_when": "You want one self-hosted gateway that OpenAI, Anthropic and Gemini clients can all call."
+  },
+  {
     "name": "Google ADK",
     "url": "https://github.com/google/adk-python",
     "category": "agent-frameworks",
