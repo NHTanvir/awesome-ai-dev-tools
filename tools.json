@@ -2470,6 +2470,19 @@
     "pick_when": "You want a coding agent to retrieve notes or work context from the remio desktop app."
   },
   {
+    "name": "RemMap",
+    "url": "https://github.com/remmapai/remmap",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Audits MCP configurations and AI agent skills for security issues and checks prompts and tool schemas for optimization opportunities.",
+    "pick_when": "You want to check AI agent and MCP configurations locally, in pre-commit, or in CI."
+  },
+  {
     "name": "ReMynd MCP",
     "url": "https://github.com/move37-com/remynd-mcp",
     "category": "mcp",

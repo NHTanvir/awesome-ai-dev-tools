@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**241 tools.** Links last checked on 2026-12-14.
+**242 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -140,6 +140,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [Offhand MCP](https://offhandapp.com/mcp) - Free MCP server that lets AI agents work together like a team, handing tasks to each other from Muse, ChatGPT, Claude, Gemini or Codex. Pick it when you want the coding agents you already use to hand work to each other and report back through one hosted MCP server. closed source, free, maintainer.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server that lets a model control a browser through Playwright. Pick it when you want an agent to browse and test web pages. Apache-2.0, self-hostable, free.
 - [Portkey Admin MCP](https://github.com/CodesWhat/portkey-admin-mcp) - MCP server for managing Portkey prompts, configs, keys, analytics and governance. Pick it when you run Portkey and want an agent to administer it. open source, self-hostable, free, maintainer.
+- [RemMap](https://github.com/remmapai/remmap) - Audits MCP configurations and AI agent skills for security issues and checks prompts and tool schemas for optimization opportunities. Pick it when you want to check AI agent and MCP configurations locally, in pre-commit, or in CI. open source, self-hostable, free, maintainer.
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd. Pick it when you want your coding agent to look up what you saw on screen earlier while working. open source, self-hostable, free, maintainer.
 - [SafeCLI](https://safecli.org/docs/agents) - Hosted MCP server that checks public DNS and website entry and reports when each website check ran. Pick it when you need to tell whether the observation in a release report predates your deployment. closed source, freemium, maintainer.
 - [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) - Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data. Pick it when you want an agent to read public web data as JSON through one API key instead of running scrapers. open source, freemium, maintainer.
