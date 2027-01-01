@@ -2617,3 +2617,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Treecreeper"
+url = "https://github.com/treecreeper-dev/check"
+category = "guardrails-and-privacy"
+blurb = "Checks agent skills, plugins and MCP servers against a hosted change history. The client is MIT."
+pick_when = "You want to know when a skill or MCP server you use has changed."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = true
