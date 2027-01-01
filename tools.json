@@ -2808,6 +2808,19 @@
     "pick_when": "You want an agent to use a mobile app or a Mac, not only a web page."
   },
   {
+    "name": "TheGitAI",
+    "url": "https://thegit.ai/",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Multimodal AI coding agent: CLI, desktop app, optional Chrome extension and computer use on Linux (Wayland and X11), macOS and Windows 11.",
+    "pick_when": "You want models from several labs, with MCP, skills, memory, undo and voice dictation."
+  },
+  {
     "name": "torchtune",
     "url": "https://github.com/meta-pytorch/torchtune",
     "category": "fine-tuning",
