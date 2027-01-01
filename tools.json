@@ -2587,6 +2587,19 @@
     "pick_when": "You need high-performance serving with structured generation."
   },
   {
+    "name": "Shelf Travel",
+    "url": "https://github.com/CYSCYS14/seoulshelf-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server that plans day-by-day trips in Korea and 21 other countries, with course times, cost estimates and duty-free rules.",
+    "pick_when": "You want an assistant to plan a Korea or overseas trip from ready-made courses, compare cost estimates, or check duty-free rules."
+  },
+  {
     "name": "Skyvern",
     "url": "https://github.com/Skyvern-AI/skyvern",
     "category": "browser-agents",
