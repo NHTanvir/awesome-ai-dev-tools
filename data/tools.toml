@@ -2639,3 +2639,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Hireable Agents"
+url = "https://github.com/summersalt827/hireable-agents"
+category = "evals-and-red-teaming"
+blurb = "Evidence-cited trust and readiness checker for agentic websites: 11 checks, a score out of 100, runs in the browser."
+pick_when = "You want reproducible, evidence-cited screening before your agent calls another agentic site."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true

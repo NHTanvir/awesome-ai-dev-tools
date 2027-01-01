@@ -1092,6 +1092,19 @@
     "pick_when": "You want request logging with a proxy and a dashboard."
   },
   {
+    "name": "Hireable Agents",
+    "url": "https://github.com/summersalt827/hireable-agents",
+    "category": "evals-and-red-teaming",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Evidence-cited trust and readiness checker for agentic websites: 11 checks, a score out of 100, runs in the browser.",
+    "pick_when": "You want reproducible, evidence-cited screening before your agent calls another agentic site."
+  },
+  {
     "name": "HobStack",
     "url": "https://github.com/HobStack/hobstack",
     "category": "coding-agents",
