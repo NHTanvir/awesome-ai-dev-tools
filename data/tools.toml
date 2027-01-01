@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Keenable"
+url = "https://keenable.ai"
+category = "rag-and-data"
+blurb = "Web search API for AI agents, with page fetch to Markdown and a hosted MCP server that works without an API key."
+pick_when = "You want an agent to search the live web and read pages, and to try it before signing up."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
