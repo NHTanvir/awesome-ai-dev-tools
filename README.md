@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**241 tools.** Links last checked on 2026-12-14.
+**242 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -100,6 +100,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [BlenderAPI](https://blenderapi.com/mcp) - Hosted MCP server that renders .blend files with Blender Cycles on NVIDIA GPUs, with free quotes and a hard spend cap. Pick it when you want a coding agent to render a finished Blender scene without running a GPU yourself, and to stop at a quoted spending limit. closed source, paid, maintainer.
 - [BulkPublish](https://www.bulkpublish.com) - Hosted MCP server that schedules and publishes social media posts to 15 networks and reads their analytics. Pick it when you want an AI assistant to draft, schedule and publish social posts and check how they performed. closed source, freemium, maintainer.
 - [Can MCP](https://can.zeeland.studio/mcp) - Local-first infinite canvas for notes, mind maps, and flowcharts with a built-in MCP server and React SDK. Pick it when you want coding agents to read selected cards, create notes, and arrange visual flowcharts or mind maps on a local canvas. closed source, free, maintainer.
+- [ChronoVM](https://chronovm.com) - Bare-metal Linux KVM microVM cloud and hosted MCP server for parallel AI agent swarms with live CoW forks and $0/hr idle. Pick it when you want isolated Linux microVM sandboxes over MCP or Python/TypeScript SDKs for parallel coding, browser, or research swarms. closed source, freemium, maintainer.
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search. Pick it when you want lessons your coding agents save to stay tied to the code and get flagged when that code changes. open source, self-hostable, free, maintainer.
 - [Content Distributor by ZHITONG](https://github.com/HUHANWEN09/zhitong-agent-plugins) - Hosted Streamable HTTP MCP server and single-file CLI for publishing videos and posts to social platforms via their official APIs. Pick it when you want AI coding agents to draft, dryRun, and schedule multi-platform social publishing with human approval. closed source, freemium, maintainer.
 - [Context7](https://github.com/upstash/context7) - MCP server that gives agents up-to-date library documentation. Pick it when you want agents to read current docs instead of relying on memory. MIT, free.

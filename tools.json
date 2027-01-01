@@ -403,6 +403,19 @@
     "pick_when": "You want a simple vector store for a prototype."
   },
   {
+    "name": "ChronoVM",
+    "url": "https://chronovm.com",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Bare-metal Linux KVM microVM cloud and hosted MCP server for parallel AI agent swarms with live CoW forks and $0/hr idle.",
+    "pick_when": "You want isolated Linux microVM sandboxes over MCP or Python/TypeScript SDKs for parallel coding, browser, or research swarms."
+  },
+  {
     "name": "Claude Agent SDK",
     "url": "https://github.com/anthropics/claude-agent-sdk-python",
     "category": "agent-frameworks",
