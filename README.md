@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**241 tools.** Links last checked on 2026-12-14.
+**242 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -187,6 +187,7 @@ Run open models on your own machine or servers.
 - [MLX](https://github.com/ml-explore/mlx) - Array framework for machine learning on Apple silicon. Pick it when you run and tune models on a Mac. MIT, self-hostable, free.
 - [Ollama](https://github.com/ollama/ollama) - Runs open models locally behind an OpenAI-compatible API. Pick it when you want local models with one command. MIT, self-hostable, free.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted web interface for Ollama and OpenAI-compatible servers. Pick it when you want a shared chat interface for local models. custom license, self-hostable, free.
+- [quantized.uk](https://quantized.uk/tools/) - Free VRAM calculator that checks whether a quantized model fits a GPU or Mac at a given context length and suggests launch commands. Pick it when you want to know which quantized models fit your GPU or Mac before downloading them. closed source, free, maintainer.
 - [SGLang](https://github.com/sgl-project/sglang) - Fast serving framework for large language and multimodal models. Pick it when you need high-performance serving with structured generation. Apache-2.0, self-hostable, free.
 - [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) - NVIDIA's library for fast model inference on its GPUs. Pick it when you deploy on NVIDIA GPUs and need top speed. custom license, self-hostable, free.
 - [vLLM](https://github.com/vllm-project/vllm) - High-throughput serving engine for large language models. Pick it when you serve models to many users on GPUs. Apache-2.0, self-hostable, free.
