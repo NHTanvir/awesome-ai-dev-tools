@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "UnoOne Power"
+url = "https://github.com/inbharatai/UnoOne-Power"
+category = "local-inference"
+blurb = "Windows workspace that runs compatible GGUF models locally and checks hardware resources before loading them."
+pick_when = "You want a Windows desktop workspace that keeps encrypted memory and skills when switching local models."
+pricing = "free"
+open_source = false
+self_hostable = true
+maintainer = true
