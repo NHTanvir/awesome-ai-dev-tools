@@ -338,6 +338,19 @@
     "pick_when": "You want a coding agent to render a finished Blender scene without running a GPU yourself, and to stop at a quoted spending limit."
   },
   {
+    "name": "Boat factory",
+    "url": "https://github.com/zozo123/boat-factory",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": false,
+    "health": "unchecked",
+    "blurb": "CLI that runs Codex or Claude Code in disposable VMs and independently tests each patch before human approval.",
+    "pick_when": "You want coding agents to run parallel tasks in separate VMs and approve only tested changes."
+  },
+  {
     "name": "Browser Use",
     "url": "https://github.com/browser-use/browser-use",
     "category": "browser-agents",

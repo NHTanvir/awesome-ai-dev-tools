@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**241 tools.** Links last checked on 2026-12-14.
+**242 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -33,6 +33,7 @@ Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https:/
 Assistants and agents that read, edit and run code in your terminal or editor.
 
 - [Aider](https://github.com/Aider-AI/aider) - Terminal pair programmer that edits files in your git repository using an LLM. Pick it when you want AI edits as clean git commits from the terminal. Apache-2.0, self-hostable, free.
+- [Boat factory](https://github.com/zozo123/boat-factory) - CLI that runs Codex or Claude Code in disposable VMs and independently tests each patch before human approval. Pick it when you want coding agents to run parallel tasks in separate VMs and approve only tested changes. open source, freemium.
 - [Claude Code](https://github.com/anthropics/claude-code) - Anthropic's terminal coding agent with subagents, hooks and MCP support. Pick it when you use Claude models and want an agent that works in your repository. closed source, paid.
 - [Cline](https://github.com/cline/cline) - Coding agent for VS Code that asks before it edits files or runs commands. Pick it when you want an agent inside VS Code with a step-by-step approval flow. Apache-2.0, self-hostable, free.
 - [Codex CLI](https://github.com/openai/codex) - OpenAI's coding agent for the terminal. Pick it when you use OpenAI models and want an agent in the terminal. Apache-2.0, free.
