@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**241 tools.** Links last checked on 2026-12-14.
+**242 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -51,6 +51,7 @@ Assistants and agents that read, edit and run code in your terminal or editor.
 - [PzzaCode](https://github.com/pzzaworks/pzza-code) - Desktop app for macOS that runs 29 coding agents side by side in tmux-backed terminals, with git worktree tasks and diff review. Pick it when you run several coding agents at once on a Mac and want them to keep running when the app closes. open source, self-hostable, free, maintainer.
 - [Superagent](https://github.com/pungme/superagent-desktop) - Desktop app that runs Claude Code, Codex and Antigravity agents in parallel Git worktrees, with a built-in browser they can drive. Pick it when you want one chat to split a job across several coding agents on macOS, or on Windows in beta. open source, free, maintainer.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent that fixes issues in GitHub repositories and is used on SWE-bench. Pick it when you want to study or reproduce an issue-fixing agent. MIT, self-hostable, free.
+- [TheGitAI](https://thegit.ai/) - Multimodal AI coding agent: CLI, desktop app, optional Chrome extension and computer use on Linux (Wayland and X11), macOS and Windows 11. Pick it when you want models from several labs, with MCP, skills, memory, undo and voice dictation. closed source, paid, maintainer.
 - [Vesper](https://github.com/Kernel-Hunter/vesper) - Terminal coding agent with a desktop app that plans before it acts, saves every session and can undo its own edits. Pick it when you want one agent that works with 17 model providers or local Ollama models and keeps a log of what it did. open source, self-hostable, free, maintainer.
 - [Zed](https://github.com/zed-industries/zed) - Fast code editor with built-in AI assistant and agent features. Pick it when you want a native, fast editor with AI built in. custom license, free.
 - [ZHITONG Desktop Panel](https://zhitong.xingyuzhitong.com/en/) - Cross-platform desktop workspace (macOS and Windows) for orchestrating parallel Claude Code, Codex, and Gemini threads. Pick it when you run multiple AI coding agent threads side by side across projects on macOS or Windows. closed source, freemium, maintainer.
