@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "quantized.uk"
+url = "https://quantized.uk/tools/"
+category = "local-inference"
+blurb = "Free VRAM calculator that checks whether a quantized model fits a GPU or Mac at a given context length and suggests launch commands."
+pick_when = "You want to know which quantized models fit your GPU or Mac before downloading them."
+pricing = "free"
+open_source = false
+self_hostable = false
+maintainer = true

@@ -2392,6 +2392,19 @@
     "pick_when": "You need fast vector search with metadata filters."
   },
   {
+    "name": "quantized.uk",
+    "url": "https://quantized.uk/tools/",
+    "category": "local-inference",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Free VRAM calculator that checks whether a quantized model fits a GPU or Mac at a given context length and suggests launch commands.",
+    "pick_when": "You want to know which quantized models fit your GPU or Mac before downloading them."
+  },
+  {
     "name": "Ragas",
     "url": "https://github.com/vibrantlabsai/ragas",
     "category": "evals-and-red-teaming",
