@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Sumlator MCP"
+url = "https://github.com/sumlator/sumlator-mcp"
+category = "mcp"
+blurb = "Zero-auth remote Streamable HTTP and stdio MCP server with 20 tools for tech stacks, DNS/TLS/DMARC posture, web CVEs, and backlinks."
+pick_when = "You want an AI agent to inspect domain security, tech stacks, or backlinks over MCP without API keys or signup."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = true
