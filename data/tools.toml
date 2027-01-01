@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Boat factory"
+url = "https://github.com/zozo123/boat-factory"
+category = "coding-agents"
+blurb = "CLI that runs Codex or Claude Code in disposable VMs and independently tests each patch before human approval."
+pick_when = "You want coding agents to run parallel tasks in separate VMs and approve only tested changes."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = false
