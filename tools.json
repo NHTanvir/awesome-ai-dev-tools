@@ -2977,6 +2977,19 @@
     "pick_when": "You train models with reinforcement learning at scale."
   },
   {
+    "name": "Verpeak Remote MCP",
+    "url": "https://verpeak.com/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted read-only Remote MCP server exposing 6 AI-search visibility, competitor share, pricing truth, and /llms.txt tools.",
+    "pick_when": "You want Claude Code, Cursor, or Codex to query AI visibility metrics, detect pricing hallucinations, and generate /llms.txt or /pricing.md fixes."
+  },
+  {
     "name": "Vesper",
     "url": "https://github.com/Kernel-Hunter/vesper",
     "category": "coding-agents",

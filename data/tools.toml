@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Verpeak Remote MCP"
+url = "https://verpeak.com/mcp"
+category = "mcp"
+blurb = "Hosted read-only Remote MCP server exposing 6 AI-search visibility, competitor share, pricing truth, and /llms.txt tools."
+pick_when = "You want Claude Code, Cursor, or Codex to query AI visibility metrics, detect pricing hallucinations, and generate /llms.txt or /pricing.md fixes."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
