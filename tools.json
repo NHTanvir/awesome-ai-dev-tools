@@ -1911,6 +1911,19 @@
     "pick_when": "You want coding agents to trigger AI video generation with native audio over Streamable HTTP MCP instead of custom job-polling scripts."
   },
   {
+    "name": "MyAgents",
+    "url": "https://github.com/hAcKlyc/MyAgents",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Apache-2.0 Tauri 2 desktop workbench for macOS and Windows with multi-harness handoff, script-gated tasks, MCP, and Team AI.",
+    "pick_when": "You want one native local-first workbench for Claude Code, Codex, DeepSeek Harness, and Antigravity with zero-idle-token triggers."
+  },
+  {
     "name": "n8n",
     "url": "https://github.com/n8n-io/n8n",
     "category": "workflows",
