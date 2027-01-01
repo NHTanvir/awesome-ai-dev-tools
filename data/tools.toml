@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "ChronoVM"
+url = "https://chronovm.com"
+category = "mcp"
+blurb = "Bare-metal Linux KVM microVM cloud and hosted MCP server for parallel AI agent swarms with live CoW forks and $0/hr idle."
+pick_when = "You want isolated Linux microVM sandboxes over MCP or Python/TypeScript SDKs for parallel coding, browser, or research swarms."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
