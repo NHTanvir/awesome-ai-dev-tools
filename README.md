@@ -54,6 +54,7 @@ Assistants and agents that read, edit and run code in your terminal or editor.
 - [Vesper](https://github.com/Kernel-Hunter/vesper) - Terminal coding agent with a desktop app that plans before it acts, saves every session and can undo its own edits. Pick it when you want one agent that works with 17 model providers or local Ollama models and keeps a log of what it did. open source, self-hostable, free, maintainer.
 - [Zed](https://github.com/zed-industries/zed) - Fast code editor with built-in AI assistant and agent features. Pick it when you want a native, fast editor with AI built in. custom license, free.
 - [ZHITONG Desktop Panel](https://zhitong.xingyuzhitong.com/en/) - Cross-platform desktop workspace (macOS and Windows) for orchestrating parallel Claude Code, Codex, and Gemini threads. Pick it when you run multiple AI coding agent threads side by side across projects on macOS or Windows. closed source, freemium, maintainer.
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension that extracts DESIGN.md specs, color/font tokens, and Tailwind v4 variables from any webpage for AI coding agents.
 
 ## Agent Frameworks and SDKs
 
