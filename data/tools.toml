@@ -551,6 +551,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "Infron"
+url = "https://infron.ai"
+category = "llm-gateways"
+blurb = "Hosted gateway that lets developers look up the provider, token usage and cost of a chat request by ID."
+pick_when = "You need to reconcile the usage your app reports with the charge in your billing logs."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "OpenRouter"
 url = "https://openrouter.ai"
 category = "llm-gateways"
