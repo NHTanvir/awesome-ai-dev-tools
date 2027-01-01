@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Pengby"
+url = "https://github.com/pengby-ai/pengby"
+category = "coding-agents"
+blurb = "AI agent with a CLI, terminal UI and desktop app that runs on Claude Code, Codex, Antigravity, ACP agents or any model provider."
+pick_when = "You want one agent for code, browser and research tasks that can run on the coding agents you already use."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true

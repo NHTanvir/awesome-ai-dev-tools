@@ -2223,6 +2223,19 @@
     "pick_when": "You want to adapt a large model with few trainable parameters."
   },
   {
+    "name": "Pengby",
+    "url": "https://github.com/pengby-ai/pengby",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "AI agent with a CLI, terminal UI and desktop app that runs on Claude Code, Codex, Antigravity, ACP agents or any model provider.",
+    "pick_when": "You want one agent for code, browser and research tasks that can run on the coding agents you already use."
+  },
+  {
     "name": "pgvector",
     "url": "https://github.com/pgvector/pgvector",
     "category": "rag-and-data",
