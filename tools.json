@@ -2873,6 +2873,19 @@
     "pick_when": "You train models with reinforcement learning at scale."
   },
   {
+    "name": "Veselo AI",
+    "url": "https://github.com/KOLAYDER69/veselo-ai",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OpenAI- and Anthropic-compatible API for text, image, video and speech models, with an OAuth MCP server and MIT SDKs.",
+    "pick_when": "You want one pay-as-you-go USD key for text, image, video and speech models."
+  },
+  {
     "name": "Vesper",
     "url": "https://github.com/Kernel-Hunter/vesper",
     "category": "coding-agents",

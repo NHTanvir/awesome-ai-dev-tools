@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**233 tools.** Links last checked on 2026-12-14.
+**234 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -82,7 +82,6 @@ Libraries for building agents, calling models and getting structured output.
 - [smolagents](https://github.com/huggingface/smolagents) - Small library from Hugging Face for agents that write and run code. Pick it when you want a minimal agent library you can read in an afternoon. Apache-2.0, self-hostable, free.
 - [Strands Agents](https://github.com/strands-agents/harness-sdk) - Python SDK for building agents with a model-driven loop and tools. Pick it when you want a simple agent loop that works with several providers. Apache-2.0, self-hostable, free.
 - [Vercel AI SDK](https://github.com/vercel/ai) - TypeScript toolkit for streaming chat, tool calls and structured output. Pick it when you build AI features in a TypeScript web app. custom license, free.
-- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) - Unified OpenAI & Anthropic API gateway (306+ live models), zero-dependency TS/Python/Go/PHP SDKs, OpenCode/Claude Code CLI helper, and OAuth 2.1 remote MCP server.
 
 ## Model Context Protocol
 
@@ -165,6 +164,7 @@ One interface for many model providers, with routing, keys and budgets.
 - [OpenRouter](https://openrouter.ai) - Hosted API that gives access to many models with one key. Pick it when you want to try many models quickly without separate accounts. closed source, freemium.
 - [Outrun AI](https://outrun.to) - Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription. Pick it when you want one prepaid key for many text, image, video, and speech models without a monthly subscription. closed source, paid, maintainer.
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) - Open source AI gateway with routing, fallbacks and guardrails. Pick it when you want routing and fallbacks across providers. MIT, self-hostable, free.
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) - Hosted OpenAI- and Anthropic-compatible API for text, image, video and speech models, with an OAuth MCP server and MIT SDKs. Pick it when you want one pay-as-you-go USD key for text, image, video and speech models. closed source, paid, maintainer.
 
 ## Local Inference
 
