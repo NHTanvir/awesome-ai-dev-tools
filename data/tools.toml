@@ -2641,6 +2641,17 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "Shelf Travel"
+url = "https://github.com/CYSCYS14/seoulshelf-mcp"
+category = "mcp"
+blurb = "Hosted MCP server that plans day-by-day trips in Korea and 21 other countries, with course times, cost estimates and duty-free rules."
+pick_when = "You want an assistant to plan a Korea or overseas trip from ready-made courses, compare cost estimates, or check duty-free rules."
+pricing = "free"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "Hireable Agents"
 url = "https://github.com/summersalt827/hireable-agents"
 category = "evals-and-red-teaming"
