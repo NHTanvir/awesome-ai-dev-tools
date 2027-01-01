@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "VideoTranslator.org MCP"
+url = "https://videotranslator.org/docs/mcp"
+category = "mcp"
+blurb = "Hosted OAuth 2.1 Streamable HTTP MCP server (14 tools) to transcribe, translate subtitles, burn MP4s, and AI-dub 2h videos in 31 languages."
+pick_when = "You want an agent to automate long-form video subtitle translation or 31-language AI dubbing over Remote MCP without managing FFmpeg."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true

@@ -2990,6 +2990,19 @@
     "pick_when": "You want one agent that works with 17 model providers or local Ollama models and keeps a log of what it did."
   },
   {
+    "name": "VideoTranslator.org MCP",
+    "url": "https://videotranslator.org/docs/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OAuth 2.1 Streamable HTTP MCP server (14 tools) to transcribe, translate subtitles, burn MP4s, and AI-dub 2h videos in 31 languages.",
+    "pick_when": "You want an agent to automate long-form video subtitle translation or 31-language AI dubbing over Remote MCP without managing FFmpeg."
+  },
+  {
     "name": "vLLM",
     "url": "https://github.com/vllm-project/vllm",
     "category": "local-inference",
