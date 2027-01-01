@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**241 tools.** Links last checked on 2026-12-14.
+**242 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -189,6 +189,7 @@ Run open models on your own machine or servers.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted web interface for Ollama and OpenAI-compatible servers. Pick it when you want a shared chat interface for local models. custom license, self-hostable, free.
 - [SGLang](https://github.com/sgl-project/sglang) - Fast serving framework for large language and multimodal models. Pick it when you need high-performance serving with structured generation. Apache-2.0, self-hostable, free.
 - [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) - NVIDIA's library for fast model inference on its GPUs. Pick it when you deploy on NVIDIA GPUs and need top speed. custom license, self-hostable, free.
+- [UnoOne Power](https://github.com/inbharatai/UnoOne-Power) - Windows workspace that runs compatible GGUF models locally and checks hardware resources before loading them. Pick it when you want a Windows desktop workspace that keeps encrypted memory and skills when switching local models. closed source, self-hostable, free, maintainer.
 - [vLLM](https://github.com/vllm-project/vllm) - High-throughput serving engine for large language models. Pick it when you serve models to many users on GPUs. Apache-2.0, self-hostable, free.
 
 ## RAG and Data

@@ -2925,6 +2925,19 @@
     "pick_when": "You want search, embeddings and pipelines in one library."
   },
   {
+    "name": "UnoOne Power",
+    "url": "https://github.com/inbharatai/UnoOne-Power",
+    "category": "local-inference",
+    "license": null,
+    "open_source": false,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Windows workspace that runs compatible GGUF models locally and checks hardware resources before loading them.",
+    "pick_when": "You want a Windows desktop workspace that keeps encrypted memory and skills when switching local models."
+  },
+  {
     "name": "Unsloth",
     "url": "https://github.com/unslothai/unsloth",
     "category": "fine-tuning",
