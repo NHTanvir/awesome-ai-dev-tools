@@ -2925,6 +2925,19 @@
     "pick_when": "You want search, embeddings and pipelines in one library."
   },
   {
+    "name": "Unhidea Research MCP",
+    "url": "https://unhidea.com/en/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Strictly read-only remote Streamable HTTP MCP v2.0 server with 11 tools for Wall Street equity research and live market intelligence.",
+    "pick_when": "You want Claude, Cursor, or ChatGPT agents to retrieve institutional research commentary, briefings, and market feeds without write risk."
+  },
+  {
     "name": "Unsloth",
     "url": "https://github.com/unslothai/unsloth",
     "category": "fine-tuning",
