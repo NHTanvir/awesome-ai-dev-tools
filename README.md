@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**239 tools.** Links last checked on 2026-12-14.
+**240 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -112,6 +112,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - High-level Python framework for building MCP servers quickly. Pick it when you want the shortest path to a Python MCP server. Apache-2.0, self-hostable, free.
 - [FinHot](https://finhot.wangdada8208.xyz/en/agent) - Hosted read-only MCP server and OpenAPI 3.1 API for bilingual (EN/ZH) financial news, event timelines, and periodic briefings. Pick it when you want agents to pull current bilingual financial news and briefings anonymously with zero API keys. closed source, free, maintainer.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for repositories, issues and pull requests. Pick it when you want an agent to work with GitHub through MCP. MIT, self-hostable, free.
+- [Google Jobs Scraper (Apify)](https://apify.com/johnvc/google-jobs-scraper) - Unofficial Google Jobs scraper with a hosted MCP endpoint: listings with title, company, location, salary and apply links as JSON. Pick it when you want an agent to search job listings by keyword and location without running its own scraper. closed source, freemium, maintainer.
 - [Grades.com Reviews MCP](https://github.com/smart-sites/grades-reviews-mcp) - Hosted OAuth MCP server for Grades.com: read and search a business's reviews, draft replies to confirm and send review requests. Pick it when you are building an assistant that answers questions about a business's Google and other online reviews. closed source, paid, maintainer.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth health MCP server and 5 agent skills covering WHO Asia-Pacific cutoffs, clinical calculators, and Vietnam provider lookups. Pick it when you want an agent to check Asia-Pacific clinical metrics or Vietnam care info over Remote MCP without API keys. open source, free, maintainer.
 - [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted OAuth MCP server that lets AI clients query marketing data from a connected Improvado workspace. Pick it when you are building an assistant that compares campaign data across connected ad and analytics sources. closed source, paid, maintainer.
