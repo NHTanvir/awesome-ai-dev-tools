@@ -1222,6 +1222,19 @@
     "pick_when": "You want a terminal agent that works with any OpenAI-compatible model provider."
   },
   {
+    "name": "Jobs API",
+    "url": "https://github.com/thejobsapi/mcp-server",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local MCP server for job search, city suggestions and advertised salary data.",
+    "pick_when": "You want to test a job search agent on a daily US sample before connecting a live account."
+  },
+  {
     "name": "Kaeso",
     "url": "https://github.com/logicplanes/kaeso",
     "category": "llm-gateways",

@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Jobs API"
+url = "https://github.com/thejobsapi/mcp-server"
+category = "mcp"
+blurb = "Local MCP server for job search, city suggestions and advertised salary data."
+pick_when = "You want to test a job search agent on a daily US sample before connecting a live account."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
