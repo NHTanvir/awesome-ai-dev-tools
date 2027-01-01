@@ -584,17 +584,6 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
-name = "GoModel"
-url = "https://github.com/ENTERPILOT/GoModel"
-category = "llm-gateways"
-blurb = "Self-hosted AI gateway written in Go with OpenAI-, Anthropic- and Gemini-compatible APIs, budgets and cost tracking."
-pick_when = "You want one self-hosted gateway that OpenAI, Anthropic and Gemini clients can all call."
-pricing = "free"
-open_source = true
-self_hostable = true
-maintainer = true
-
-[[tool]]
 name = "LLM"
 url = "https://github.com/simonw/llm"
 category = "llm-gateways"
@@ -2569,6 +2558,61 @@ url = "https://github.com/omnidocai/PP-DocLayoutV4"
 category = "rag-and-data"
 blurb = "Cross-platform document layout analysis port (ONNX Runtime, OpenVINO, PaddlePaddle, Rust) with 25 classes and reading order."
 pick_when = "You want Apache-2.0 PDF layout detection and reading order on any CPU or GPU before chunking documents for RAG."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "next-vibe"
+url = "https://github.com/techfreaque/next-vibe"
+category = "agent-frameworks"
+blurb = "TypeScript framework where one endpoint definition becomes an MCP tool, an agent tool, a CLI command and a web page."
+pick_when = "You want one codebase to serve a web app, its CLI and the tools its agents call."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "remio CLI"
+url = "https://www.remio.ai/user-guide/agent-booster-and-remote-access"
+category = "rag-and-data"
+blurb = "Command-line access to the remio desktop knowledge base for search, retrieval, and note actions."
+pick_when = "You want a coding agent to retrieve notes or work context from the remio desktop app."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "NuboTrip"
+url = "https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp"
+category = "mcp"
+blurb = "Zero-auth Remote MCP server and travel dossier for bilateral visa rules, arrival cards, eSIM vs roaming math, and EU261 rights."
+pick_when = "You want AI agents to query read-only visa, arrival portal, eSIM, and flight delay compensation rules over JSON-RPC 2.0 MCP."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "EazyReader"
+url = "https://eazyreader.ai"
+category = "mcp"
+blurb = "Hosted MCP server that shows Markdown in a reading view and makes reading links."
+pick_when = "You want an agent to hand a long Markdown document to a person in a reading view."
+pricing = "free"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "GoModel"
+url = "https://github.com/ENTERPILOT/GoModel"
+category = "llm-gateways"
+blurb = "Self-hosted AI gateway written in Go with OpenAI-, Anthropic- and Gemini-compatible APIs, budgets and cost tracking."
+pick_when = "You want one self-hosted gateway that OpenAI, Anthropic and Gemini clients can all call."
 pricing = "free"
 open_source = true
 self_hostable = true

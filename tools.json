@@ -715,6 +715,19 @@
     "pick_when": "You want to optimise prompts against a metric instead of editing by hand."
   },
   {
+    "name": "EazyReader",
+    "url": "https://eazyreader.ai",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server that shows Markdown in a reading view and makes reading links.",
+    "pick_when": "You want an agent to hand a long Markdown document to a person in a reading view."
+  },
+  {
     "name": "Enhanciar",
     "url": "https://github.com/enhanciar/enhanciar-mcp",
     "category": "mcp",
@@ -1937,6 +1950,19 @@
     "pick_when": "You want an agent to extract hardcoded subtitles or text from videos and batches of screenshots."
   },
   {
+    "name": "next-vibe",
+    "url": "https://github.com/techfreaque/next-vibe",
+    "category": "agent-frameworks",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "TypeScript framework where one endpoint definition becomes an MCP tool, an agent tool, a CLI command and a web page.",
+    "pick_when": "You want one codebase to serve a web app, its CLI and the tools its agents call."
+  },
+  {
     "name": "NodeHelix",
     "url": "https://nodehelix.io/",
     "category": "llm-gateways",
@@ -1948,6 +1974,19 @@
     "health": "unchecked",
     "blurb": "Hosted OpenAI-compatible API for DeepSeek, GLM and Seed chat models, plus Seedream images and Seedance video, on one prepaid key.",
     "pick_when": "You want DeepSeek, GLM and Seed on one pay-per-use key, topped up by card, QRIS or Indonesian bank transfer."
+  },
+  {
+    "name": "NuboTrip",
+    "url": "https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Zero-auth Remote MCP server and travel dossier for bilateral visa rules, arrival cards, eSIM vs roaming math, and EU261 rights.",
+    "pick_when": "You want AI agents to query read-only visa, arrival portal, eSIM, and flight delay compensation rules over JSON-RPC 2.0 MCP."
   },
   {
     "name": "Nuttle",
@@ -2390,6 +2429,19 @@
     "health": "unchecked",
     "blurb": "Browser-local PII and secret redactor for AI prompts, logs, CSVs, and .env files with reversible placeholder restore.",
     "pick_when": "You need to strip secrets and PII locally before pasting logs or prompts into an LLM without installing anything."
+  },
+  {
+    "name": "remio CLI",
+    "url": "https://www.remio.ai/user-guide/agent-booster-and-remote-access",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Command-line access to the remio desktop knowledge base for search, retrieval, and note actions.",
+    "pick_when": "You want a coding agent to retrieve notes or work context from the remio desktop app."
   },
   {
     "name": "ReMynd MCP",
