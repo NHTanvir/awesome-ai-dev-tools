@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**241 tools.** Links last checked on 2026-12-14.
+**242 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -48,6 +48,7 @@ Assistants and agents that read, edit and run code in your terminal or editor.
 - [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) - MIT-licensed .spec/ framework and agent plugin that shares rules, decisions, and review gates across Claude Code, Codex, and Cursor. Pick it when you switch between coding agents and want project rules, context, and review gates stored in the repo. open source, self-hostable, free, maintainer.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open platform for software engineering agents that work inside a sandbox. Pick it when you want an agent that takes on whole tasks and runs code safely. MIT, self-hostable, free.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop app that coordinates coding agents such as Claude Code, Codex and OpenCode alongside its own agents. Pick it when you want several agents working on one project from a single desktop app. open source, freemium.
+- [Pengby](https://github.com/pengby-ai/pengby) - AI agent with a CLI, terminal UI and desktop app that runs on Claude Code, Codex, Antigravity, ACP agents or any model provider. Pick it when you want one agent for code, browser and research tasks that can run on the coding agents you already use. open source, self-hostable, freemium, maintainer.
 - [PzzaCode](https://github.com/pzzaworks/pzza-code) - Desktop app for macOS that runs 29 coding agents side by side in tmux-backed terminals, with git worktree tasks and diff review. Pick it when you run several coding agents at once on a Mac and want them to keep running when the app closes. open source, self-hostable, free, maintainer.
 - [Superagent](https://github.com/pungme/superagent-desktop) - Desktop app that runs Claude Code, Codex and Antigravity agents in parallel Git worktrees, with a built-in browser they can drive. Pick it when you want one chat to split a job across several coding agents on macOS, or on Windows in beta. open source, free, maintainer.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent that fixes issues in GitHub repositories and is used on SWE-bench. Pick it when you want to study or reproduce an issue-fixing agent. MIT, self-hostable, free.
