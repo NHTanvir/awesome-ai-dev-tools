@@ -715,6 +715,19 @@
     "pick_when": "You want to optimise prompts against a metric instead of editing by hand."
   },
   {
+    "name": "EazyReader",
+    "url": "https://eazyreader.ai",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server that shows Markdown in a reading view and makes reading links.",
+    "pick_when": "You want an agent to hand a long Markdown document to a person in a reading view."
+  },
+  {
     "name": "Enhanciar",
     "url": "https://github.com/enhanciar/enhanciar-mcp",
     "category": "mcp",
