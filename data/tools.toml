@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Unhidea Research MCP"
+url = "https://unhidea.com/en/mcp"
+category = "mcp"
+blurb = "Strictly read-only remote Streamable HTTP MCP v2.0 server with 11 tools for Wall Street equity research and live market intelligence."
+pick_when = "You want Claude, Cursor, or ChatGPT agents to retrieve institutional research commentary, briefings, and market feeds without write risk."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
