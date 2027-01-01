@@ -82,6 +82,7 @@ Libraries for building agents, calling models and getting structured output.
 - [smolagents](https://github.com/huggingface/smolagents) - Small library from Hugging Face for agents that write and run code. Pick it when you want a minimal agent library you can read in an afternoon. Apache-2.0, self-hostable, free.
 - [Strands Agents](https://github.com/strands-agents/harness-sdk) - Python SDK for building agents with a model-driven loop and tools. Pick it when you want a simple agent loop that works with several providers. Apache-2.0, self-hostable, free.
 - [Vercel AI SDK](https://github.com/vercel/ai) - TypeScript toolkit for streaming chat, tool calls and structured output. Pick it when you build AI features in a TypeScript web app. custom license, free.
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) - Unified OpenAI & Anthropic API gateway (306+ live models), zero-dependency TS/Python/Go/PHP SDKs, OpenCode/Claude Code CLI helper, and OAuth 2.1 remote MCP server.
 
 ## Model Context Protocol
 
