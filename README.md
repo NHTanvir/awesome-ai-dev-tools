@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**241 tools.** Links last checked on 2026-12-14.
+**242 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -106,6 +106,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [CorpusIQ](https://corpusiq.io) - Hosted remote MCP server for business data: 40+ sources like QuickBooks, Shopify and Gmail, source-cited answers, 30-day free trial. Pick it when you want ChatGPT, Claude or Perplexity to answer from your live business systems and show the records behind each number. closed source, paid, maintainer.
 - [Cublet](https://github.com/Undertone0809/Cublet) - Open-source macOS disk space analyzer and rebuildable cache cleaner with a standalone Rust MCP server. Pick it when you want Claude Code, Cursor, or Codex to inspect APFS disk growth and safely reclaim Xcode, Docker, and AI tool caches. open source, self-hostable, free, maintainer.
 - [Depot MCP](https://depot.dev/docs/mcp) - Hosted MCP server for Depot builds and CI: investigate failed builds, inspect CI runs, compare usage and search the docs. Pick it when you use Depot and want your agent to find out why a build or CI run failed. closed source, paid, maintainer.
+- [Diaphano Data MCP](https://diaphano.us/mcp) - Hosted Streamable HTTP MCP server exposing live Polymarket/Kalshi spreads, perp funding arbs, SEC filings, SAM.gov RFPs, and YC data. Pick it when you want zero-auth live financial, prediction-market, and US public-record tools inside your agent. closed source, freemium, maintainer.
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Docker's gateway for running and managing MCP servers in containers. Pick it when you want MCP servers isolated in containers. MIT, self-hostable, free.
 - [EazyReader](https://eazyreader.ai) - Hosted MCP server that shows Markdown in a reading view and makes reading links. Pick it when you want an agent to hand a long Markdown document to a person in a reading view. closed source, free, maintainer.
 - [Enhanciar](https://github.com/enhanciar/enhanciar-mcp) - Hosted MCP server for a company brain that answers from Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link. Pick it when you want Claude or Cursor to ask what your team already decided and get the thread or PR behind it. closed source, paid, maintainer.

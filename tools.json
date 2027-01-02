@@ -663,6 +663,19 @@
     "pick_when": "You use Depot and want your agent to find out why a build or CI run failed."
   },
   {
+    "name": "Diaphano Data MCP",
+    "url": "https://diaphano.us/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted Streamable HTTP MCP server exposing live Polymarket/Kalshi spreads, perp funding arbs, SEC filings, SAM.gov RFPs, and YC data.",
+    "pick_when": "You want zero-auth live financial, prediction-market, and US public-record tools inside your agent."
+  },
+  {
     "name": "Dify",
     "url": "https://github.com/langgenius/dify",
     "category": "workflows",
