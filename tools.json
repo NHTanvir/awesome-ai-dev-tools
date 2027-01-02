@@ -1209,6 +1209,19 @@
     "pick_when": "You want an open source desktop chat app for local models."
   },
   {
+    "name": "Jarbird",
+    "url": "https://jarbird.com",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "OpenRouter and native Anthropic LLM router at 0% beta markup capped at list, with Base/Polygon/Arbitrum USDC from $1 and per-request ZDR.",
+    "pick_when": "You want lower LLM bills without changing SDKs, or want to fund agent inference with Base USDC at 0% deposit fee."
+  },
+  {
     "name": "Jiva",
     "url": "https://github.com/KarmaloopAI/Jiva",
     "category": "agent-frameworks",

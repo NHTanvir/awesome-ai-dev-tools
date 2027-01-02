@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Jarbird"
+url = "https://jarbird.com"
+category = "llm-gateways"
+blurb = "OpenRouter and native Anthropic LLM router at 0% beta markup capped at list, with Base/Polygon/Arbitrum USDC from $1 and per-request ZDR."
+pick_when = "You want lower LLM bills without changing SDKs, or want to fund agent inference with Base USDC at 0% deposit fee."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
