@@ -2522,6 +2522,19 @@
     "pick_when": "You need to tell whether the observation in a release report predates your deployment."
   },
   {
+    "name": "SCOUT MCP",
+    "url": "https://github.com/anzy-renlab-ai/scout-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted Streamable HTTP MCP server and Agent Skill that stress-test SaaS pricing pages and copy against skeptical US buyer panels.",
+    "pick_when": "You want coding agents to surface concrete buyer pricing and copy objections before shipping."
+  },
+  {
     "name": "ScrapingRabbit MCP",
     "url": "https://github.com/scrapingrabbit/scrapingrabbit-mcp",
     "category": "mcp",

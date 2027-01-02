@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "SCOUT MCP"
+url = "https://github.com/anzy-renlab-ai/scout-mcp"
+category = "mcp"
+blurb = "Hosted Streamable HTTP MCP server and Agent Skill that stress-test SaaS pricing pages and copy against skeptical US buyer panels."
+pick_when = "You want coding agents to surface concrete buyer pricing and copy objections before shipping."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = true
