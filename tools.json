@@ -260,6 +260,19 @@
     "pick_when": "You build agents in TypeScript and want memory and delegation backed by SQLite or PostgreSQL."
   },
   {
+    "name": "Autark",
+    "url": "https://github.com/teydra/OpenAutark",
+    "category": "workflows",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Desktop app where a manager agent hands work to specialist agents on Claude Code or Codex, with tasks and schedules, on your computer.",
+    "pick_when": "You want several coding agents to work as one team with tasks and schedules."
+  },
+  {
     "name": "autoevals",
     "url": "https://github.com/braintrustdata/autoevals",
     "category": "evals-and-red-teaming",
