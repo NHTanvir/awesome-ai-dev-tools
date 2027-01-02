@@ -143,6 +143,19 @@
     "pick_when": "You want to run your own gateway with key pools, rate limits, and prepaid usage billing."
   },
   {
+    "name": "Aident Loadout",
+    "url": "https://aident.ai",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server that connects Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ Skills through one setup.",
+    "pick_when": "You want one setup that lets several agents reuse connected apps and 400+ Skills."
+  },
+  {
     "name": "Aider",
     "url": "https://github.com/Aider-AI/aider",
     "category": "coding-agents",
