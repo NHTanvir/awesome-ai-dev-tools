@@ -533,6 +533,19 @@
     "pick_when": "You want chat and autocomplete in your editor with your own models."
   },
   {
+    "name": "CoopRank Game Server MCP",
+    "url": "https://github.com/YANW-RGB/game-server-ram-benchmarks",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Zero-auth read-only remote MCP server for Docker-verified game server RAM formulas, TCP/UDP ports & 73-game benchmarks.",
+    "pick_when": "You want AI agents to query verified game server RAM sizing, firewall ports, and setup configs over JSON-RPC 2.0 MCP."
+  },
+  {
     "name": "CorpusIQ",
     "url": "https://corpusiq.io",
     "category": "mcp",

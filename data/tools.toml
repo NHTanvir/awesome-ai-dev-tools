@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "CoopRank Game Server MCP"
+url = "https://github.com/YANW-RGB/game-server-ram-benchmarks"
+category = "mcp"
+blurb = "Zero-auth read-only remote MCP server for Docker-verified game server RAM formulas, TCP/UDP ports & 73-game benchmarks."
+pick_when = "You want AI agents to query verified game server RAM sizing, firewall ports, and setup configs over JSON-RPC 2.0 MCP."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = true
