@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "superblood"
+url = "https://github.com/yanstd888/superblood"
+category = "coding-agents"
+blurb = "Pre-alpha coding agent harness written in Blood that treats request/RPM quota as a hard limit, falls back on HTTP 429, locks each task to a declared scope, and redacts secrets from tool output."
+pick_when = "You run a coding agent on metered API quota and want quota, scope, and secret handling enforced by the harness instead of by prompt discipline. Pre-alpha: not yet safe for real API keys."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
