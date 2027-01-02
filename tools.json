@@ -338,6 +338,19 @@
     "pick_when": "You want a coding agent to render a finished Blender scene without running a GPU yourself, and to stop at a quoted spending limit."
   },
   {
+    "name": "Bowmark",
+    "url": "https://bowmark.ai",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server and API that lets an agent search, read and act on live websites through tested functions.",
+    "pick_when": "You want your agent to get current information from a site, or complete a task on one, without writing the scraper yourself."
+  },
+  {
     "name": "Browser Use",
     "url": "https://github.com/browser-use/browser-use",
     "category": "browser-agents",

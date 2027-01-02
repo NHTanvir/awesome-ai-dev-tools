@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**241 tools.** Links last checked on 2026-12-14.
+**242 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -98,6 +98,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [AskSERP](https://askserp.com) - Hosted remote MCP server for your own Google Search Console, GA4 and Bing Webmaster data. Pick it when you want your coding agent to check how your site does in search; 15 free lookups, then a one-time payment. closed source, freemium, maintainer.
 - [Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp) - Hosted MCP server for B2B sales outreach: account research, verified contact enrichment and multichannel sequences, over OAuth. Pick it when you want an AI assistant to query account research, enrich leads, draft outbound sequences, and manage CRM records with human approval before anything is sent. closed source, freemium, maintainer.
 - [BlenderAPI](https://blenderapi.com/mcp) - Hosted MCP server that renders .blend files with Blender Cycles on NVIDIA GPUs, with free quotes and a hard spend cap. Pick it when you want a coding agent to render a finished Blender scene without running a GPU yourself, and to stop at a quoted spending limit. closed source, paid, maintainer.
+- [Bowmark](https://bowmark.ai) - Hosted MCP server and API that lets an agent search, read and act on live websites through tested functions. Pick it when you want your agent to get current information from a site, or complete a task on one, without writing the scraper yourself. closed source, freemium, maintainer.
 - [BulkPublish](https://www.bulkpublish.com) - Hosted MCP server that schedules and publishes social media posts to 15 networks and reads their analytics. Pick it when you want an AI assistant to draft, schedule and publish social posts and check how they performed. closed source, freemium, maintainer.
 - [Can MCP](https://can.zeeland.studio/mcp) - Local-first infinite canvas for notes, mind maps, and flowcharts with a built-in MCP server and React SDK. Pick it when you want coding agents to read selected cards, create notes, and arrange visual flowcharts or mind maps on a local canvas. closed source, free, maintainer.
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search. Pick it when you want lessons your coding agents save to stay tied to the code and get flagged when that code changes. open source, self-hostable, free, maintainer.
