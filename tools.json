@@ -1560,6 +1560,19 @@
     "pick_when": "You want one tool for app and LLM traces in Python."
   },
   {
+    "name": "Lukas Labs Vibe-Security & RLS Auditor",
+    "url": "https://github.com/oneguo-boop/lukaslabs-vibe-security-mcp",
+    "category": "guardrails-and-privacy",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MIT stdio MCP bridge (hosted Apify Actor) and browser checker for Supabase RLS exposure, leaked service_role JWTs, and slopsquatting.",
+    "pick_when": "You want an AI coding agent to audit Supabase RLS policies, leaked client secrets, and slopsquatted packages without logging PII."
+  },
+  {
     "name": "LumioAgentSpec",
     "url": "https://github.com/LumioGames/LumioAgentSpec",
     "category": "coding-agents",
