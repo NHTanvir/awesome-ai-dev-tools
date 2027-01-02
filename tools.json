@@ -390,6 +390,19 @@
     "pick_when": "You want coding agents to read selected cards, create notes, and arrange visual flowcharts or mind maps on a local canvas."
   },
   {
+    "name": "CarsXE MCP Server",
+    "url": "https://carsxe.com/?source=nhtanvir_ai_dev_tools",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MCP server for AI assistants to decode VINs and license plates and look up vehicle specs, history and recalls.",
+    "pick_when": "You want AI assistants to retrieve vehicle data such as history, recalls, market values and images."
+  },
+  {
     "name": "Chroma",
     "url": "https://github.com/chroma-core/chroma",
     "category": "rag-and-data",
