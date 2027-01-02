@@ -455,6 +455,19 @@
     "pick_when": "You want an agent inside VS Code with a step-by-step approval flow."
   },
   {
+    "name": "CloneLab",
+    "url": "https://github.com/HediBannour/clonelab",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local MCP server that turns a HAR recording into an OpenAPI contract, a typed client, a mock server and contract tests.",
+    "pick_when": "You want your agent to get a typed client and a test backend for an API that has no documentation."
+  },
+  {
     "name": "Cloudflare AI Gateway",
     "url": "https://developers.cloudflare.com/ai-gateway/",
     "category": "llm-gateways",
@@ -2585,6 +2598,19 @@
     "health": "ok",
     "blurb": "Fast serving framework for large language and multimodal models.",
     "pick_when": "You need high-performance serving with structured generation."
+  },
+  {
+    "name": "Sillage Research",
+    "url": "https://github.com/HediBannour/sillage-research",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MCP server for an MIT catalog of React components, WebGL effects, CSS transitions, SaaS sites and starter apps.",
+    "pick_when": "You want an agent to choose an interface piece by need, read its sheet and receive the code."
   },
   {
     "name": "Skyvern",
