@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Autark"
+url = "https://github.com/teydra/OpenAutark"
+category = "workflows"
+blurb = "Desktop app where a manager agent hands work to specialist agents on Claude Code or Codex, with tasks and schedules, on your computer."
+pick_when = "You want several coding agents to work as one team with tasks and schedules."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
