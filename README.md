@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**241 tools.** Links last checked on 2026-12-14.
+**242 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -103,6 +103,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search. Pick it when you want lessons your coding agents save to stay tied to the code and get flagged when that code changes. open source, self-hostable, free, maintainer.
 - [Content Distributor by ZHITONG](https://github.com/HUHANWEN09/zhitong-agent-plugins) - Hosted Streamable HTTP MCP server and single-file CLI for publishing videos and posts to social platforms via their official APIs. Pick it when you want AI coding agents to draft, dryRun, and schedule multi-platform social publishing with human approval. closed source, freemium, maintainer.
 - [Context7](https://github.com/upstash/context7) - MCP server that gives agents up-to-date library documentation. Pick it when you want agents to read current docs instead of relying on memory. MIT, free.
+- [CoopRank Game Server MCP](https://github.com/YANW-RGB/game-server-ram-benchmarks) - Zero-auth read-only remote MCP server for Docker-verified game server RAM formulas, TCP/UDP ports & 73-game benchmarks. Pick it when you want AI agents to query verified game server RAM sizing, firewall ports, and setup configs over JSON-RPC 2.0 MCP. open source, free, maintainer.
 - [CorpusIQ](https://corpusiq.io) - Hosted remote MCP server for business data: 40+ sources like QuickBooks, Shopify and Gmail, source-cited answers, 30-day free trial. Pick it when you want ChatGPT, Claude or Perplexity to answer from your live business systems and show the records behind each number. closed source, paid, maintainer.
 - [Cublet](https://github.com/Undertone0809/Cublet) - Open-source macOS disk space analyzer and rebuildable cache cleaner with a standalone Rust MCP server. Pick it when you want Claude Code, Cursor, or Codex to inspect APFS disk growth and safely reclaim Xcode, Docker, and AI tool caches. open source, self-hostable, free, maintainer.
 - [Depot MCP](https://depot.dev/docs/mcp) - Hosted MCP server for Depot builds and CI: investigate failed builds, inspect CI runs, compare usage and search the docs. Pick it when you use Depot and want your agent to find out why a build or CI run failed. closed source, paid, maintainer.
