@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Diaphano Data MCP"
+url = "https://diaphano.us/mcp"
+category = "mcp"
+blurb = "Hosted Streamable HTTP MCP server exposing live Polymarket/Kalshi spreads, perp funding arbs, SEC filings, SAM.gov RFPs, and YC data."
+pick_when = "You want zero-auth live financial, prediction-market, and US public-record tools inside your agent."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
