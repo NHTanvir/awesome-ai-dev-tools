@@ -2650,3 +2650,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Aident Loadout"
+url = "https://aident.ai"
+category = "mcp"
+blurb = "Hosted remote MCP server that connects Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ Skills through one setup."
+pick_when = "You want one setup that lets several agents reuse connected apps and 400+ Skills."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
